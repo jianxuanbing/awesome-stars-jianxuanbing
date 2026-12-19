@@ -7,7 +7,7 @@
 [![Repository Stars](https://img.shields.io/github/stars/jianxuanbing/awesome-stars-jianxuanbing?logo=github)](https://github.com/jianxuanbing/awesome-stars-jianxuanbing/stargazers)
 [![License](https://img.shields.io/github/license/jianxuanbing/awesome-stars-jianxuanbing)](https://github.com/jianxuanbing/awesome-stars-jianxuanbing/blob/main/LICENSE)
 [![Total](https://img.shields.io/badge/Total-4277-green.svg)](./data.json)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-18-blue.svg)](./data.json)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-19-blue.svg)](./data.json)
 
 🤩 我的 GitHub Star 列表，每天自动更新。
 
@@ -27,14 +27,14 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 | 语言分类 | 62 |
 | README 展示数量 | 836 |
 | 每类最多展示 | 50 |
-| 最后更新 | 2026-12-18 03:09:40 |
+| 最后更新 | 2026-12-19 03:02:39 |
 
 ## 🏠 分类目录
 
-* [TypeScript（332）](#language-54-79-70-65-53-63-72-69-70-74)
-* [Go（193）](#language-47-6f)
-* [Rust（27）](#language-52-75-73-74)
-* [Python（174）](#language-50-79-74-68-6f-6e)
+* [TypeScript（331）](#language-54-79-70-65-53-63-72-69-70-74)
+* [Go（194）](#language-47-6f)
+* [Rust（28）](#language-52-75-73-74)
+* [Python（175）](#language-50-79-74-68-6f-6e)
 * [JavaScript（555）](#language-4a-61-76-61-53-63-72-69-70-74)
 * [miscellaneous（251）](#language-6d-69-73-63-65-6c-6c-61-6e-65-6f-75-73)
 * [C（39）](#language-43)
@@ -45,7 +45,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 * [C#（1880）](#language-43-23)
 * [PHP（62）](#language-50-48-50)
 * [Java（320）](#language-4a-61-76-61)
-* [Vue（94）](#language-56-75-65)
+* [Vue（93）](#language-56-75-65)
 * [Groovy（1）](#language-47-72-6f-6f-76-79)
 * [XSLT（2）](#language-58-53-4c-54)
 * [C++（41）](#language-43-2b-2b)
@@ -53,7 +53,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 * [CSS（22）](#language-43-53-53)
 * [Dockerfile（14）](#language-44-6f-63-6b-65-72-66-69-6c-65)
 * [Swift（4）](#language-53-77-69-66-74)
-* [Dart（14）](#language-44-61-72-74)
+* [Dart（13）](#language-44-61-72-74)
 * [Svelte（2）](#language-53-76-65-6c-74-65)
 * [PowerShell（12）](#language-50-6f-77-65-72-53-68-65-6c-6c)
 * [Inno Setup（1）](#language-49-6e-6e-6f-20-53-65-74-75-70)
@@ -98,65 +98,65 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 <a id="language-54-79-70-65-53-63-72-69-70-74"></a>
 
-## TypeScript（332）
+## TypeScript（331）
 
 > 当前按 Star 数量和更新时间展示前
 > 50 条，
-> 还有 282 条未在 README 中展开。
+> 还有 281 条未在 README 中展开。
 > [查看完整数据](./data.json)
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 🔥 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | ⭐ 503036 | `agent-skills` `ai` `android` `claude-code` `cli` | 2026-12-18 03:07:48 |
-| 2 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 🔥 freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | ⭐ 460345 | `careers` `certification` `community` `curriculum` `d3` | 2026-12-18 03:00:59 |
-| 3 | [microsoft/vscode](https://github.com/microsoft/vscode) | 🔥 Visual Studio Code | ⭐ 194492 | `editor` `electron` `microsoft` `typescript` `visual-studio-code` | 2026-12-18 02:56:20 |
-| 4 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔥 A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience | ⭐ 165480 | `clash` `clash-meta` `clash-verge` `linux` `mac` | 2026-12-18 03:06:41 |
-| 5 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | 🔥 Collection of publicly available IPTV channels from all over the world | ⭐ 147052 | `iptv` `m3u` `playlist` `streams` `tv` | 2026-12-18 03:05:12 |
-| 6 | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 🔥 Curated coding interview preparation materials for busy software engineers | ⭐ 144017 | `algorithm` `algorithm-interview` `algorithm-interview-questions` `algorithms` `behavioral-interviews` | 2026-12-18 02:28:19 |
-| 7 | [earendil-works/pi](https://github.com/earendil-works/pi) | 🔥 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI | ⭐ 127575 |  | 2026-12-18 02:54:43 |
-| 8 | [immich-app/immich](https://github.com/immich-app/immich) | 🔥 High performance self-hosted photo and video management solution. | ⭐ 121734 | `backup-tool` `flutter` `google-photos` `google-photos-alternative` `javascript` | 2026-12-18 03:02:48 |
-| 9 | [angular/angular](https://github.com/angular/angular) | 🔥 Deliver web apps with confidence 🚀 | ⭐ 101582 | `angular` `javascript` `pwa` `typescript` `web` | 2026-12-18 02:54:53 |
-| 10 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | 🔥 An enterprise-class UI design language and React UI library | ⭐ 100639 | `ant-design` `antd` `design-systems` `react` `typescript` | 2026-12-18 02:40:08 |
-| 11 | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 🔥 #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | ⭐ 99098 | `docker` `hacktoberfest` `java` `pdf` `pdf-converter` | 2026-12-18 03:01:21 |
-| 12 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 🔥 Model Context Protocol Reference Servers | ⭐ 92978 |  | 2026-12-18 02:27:36 |
-| 13 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 🔥 Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia | ⭐ 81133 | `api` `api-client` `api-rest` `api-testing` `developer-tools` | 2026-12-17 21:58:05 |
-| 14 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 🔥 Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — … | ⭐ 80382 |  | 2026-12-18 02:46:58 |
-| 15 | [coder/code-server](https://github.com/coder/code-server) | 🔥 VS Code in the browser | ⭐ 80101 | `browser-ide` `dev-tools` `development-environment` `ide` `remote-work` | 2026-12-18 02:33:25 |
-| 16 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 🔥 Spec-driven development (SDD) for AI coding assistants. | ⭐ 77319 | `ai` `context-engineering` `engineering` `planning` `prd` | 2026-12-18 02:39:41 |
-| 17 | [nestjs/nest](https://github.com/nestjs/nest) | 🔥 A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 | ⭐ 77241 | `framework` `hacktoberfest` `javascript` `javascript-framework` `microservices` | 2026-12-18 02:53:30 |
-| 18 | [nocodb/nocodb](https://github.com/nocodb/nocodb) | 🔥 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative | ⭐ 65751 | `airtable` `airtable-alternative` `automatic-api` `hacktoberfest` `low-code` | 2026-12-18 02:50:43 |
-| 19 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 🔥 The open alternative to Salesforce, designed for AI. | ⭐ 62366 | `crm` `crm-system` `customer` `good-first-issue` `graphql` | 2026-12-18 02:41:07 |
-| 20 | [nuxt/nuxt](https://github.com/nuxt/nuxt) | 🔥 The full-stack Vue framework. | ⭐ 61136 | `csr` `framework` `full-stack` `hacktoberfest` `hybrid` | 2026-12-17 14:25:51 |
-| 21 | [agalwood/Motrix](https://github.com/agalwood/Motrix) | 🔥 A full-featured download manager. | ⭐ 59768 | `aria2` `bt` `download` `electron` `linux` | 2026-12-18 03:06:57 |
-| 22 | [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 🔥 一个基于 Electron 的音乐软件 | ⭐ 56487 | `electron` `javascript` `music-player` `vue` | 2026-12-18 02:44:28 |
-| 23 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | 🔥 Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK. | ⭐ 51891 | `canvas` `collaboration` `design` `diagram` `drawing` | 2026-12-18 02:49:08 |
-| 24 | [DefinitelyTyped/DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | 🔥 The repository for high quality TypeScript type definitions. | ⭐ 51528 | `definition` `dts` `hacktoberfest` `types` `typescript` | 2026-12-18 01:43:19 |
-| 25 | [justjavac/wechat-miniapp-radar](https://github.com/justjavac/wechat-miniapp-radar) | 🔥 :traffic\_light:小程序雷达：AI 驱动的小程序技术选型、趋势追踪和迁移诊断工具 | ⭐ 51127 | `minapp` `miniprogram` `wechat` `wechat-weapp` `wxapp` | 2026-12-17 12:20:34 |
-| 26 | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 🔥 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Art… | ⭐ 48335 | `agentic-ai` `ai` `ai-agents` `anthropic` `artificial-intelligence` | 2026-12-18 03:03:54 |
-| 27 | [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 🔥 An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 | ⭐ 47734 | `ai-agent` `knowledge-base` `local-first` `markdown` `mcp` | 2026-12-18 02:41:47 |
-| 28 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | 🔥 🧡 Everything is RSSible | ⭐ 47706 | `bilibili` `douban` `dribbble` `instagram` `lofter` | 2026-12-18 02:32:50 |
-| 29 | [tabler/tabler](https://github.com/tabler/tabler) | 🔥 Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL. | ⭐ 42276 | `admin-dashboard` `adminpanel` `boilerplate-template` `bootstrap` `bootstrap4-theme` | 2026-12-18 02:12:03 |
-| 30 | [hexojs/hexo](https://github.com/hexojs/hexo) | 🔥 A fast, simple & powerful blog framework, powered by Node.js. | ⭐ 41790 | `hacktoberfest` `hexo` `javascript` `nodejs` `static-site-generator` | 2026-12-17 00:53:09 |
-| 31 | [ZuodaoTech/everyone-can-use-english](https://github.com/ZuodaoTech/everyone-can-use-english) | 🔥 人人都能用英语 | ⭐ 40109 |  | 2026-12-18 02:57:14 |
-| 32 | [ant-design/ant-design-pro](https://github.com/ant-design/ant-design-pro) | 🔥 👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro! | ⭐ 39035 | `admin` `ant-design` `antd` `antv` `boilerplate` | 2026-12-18 02:05:05 |
-| 33 | [portainer/portainer](https://github.com/portainer/portainer) | 🔥 Making Docker and Kubernetes management easy. | ⭐ 39007 | `docker` `docker-compose` `docker-container` `docker-deployment` `docker-image` | 2026-12-18 00:29:11 |
-| 34 | [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) | 🔥 One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control. | ⭐ 38627 |  | 2026-12-18 03:05:57 |
-| 35 | [NervJS/taro](https://github.com/NervJS/taro) | 🔥 开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。 | ⭐ 37784 | `javascript` `jquery` `nerv` `nervjs` `react` | 2026-12-18 01:47:16 |
-| 36 | [typeorm/typeorm](https://github.com/typeorm/typeorm) | 🔥 TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more. | ⭐ 36702 | `active-record` `cockroachdb` `data-mapper` `database` `hacktoberfest` | 2026-12-18 00:42:24 |
-| 37 | [nativefier/nativefier](https://github.com/nativefier/nativefier) | 🔥 Make any web page a desktop application | ⭐ 35165 | `desktop-application` `electron` `linux` `macos` `nodejs` | 2026-12-17 08:21:05 |
-| 38 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 🔥 Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you … | ⭐ 34912 | `acp` `agent-team` `ai` `ai-agent` `chat` | 2026-12-18 02:37:19 |
-| 39 | [vbenjs/vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | 🔥 A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monorepo. It's fast! | ⭐ 33952 | `admin-template` `ant-design` `element-plus` `monorepo` `naive-ui` | 2026-12-18 01:58:40 |
-| 40 | [ianstormtaylor/slate](https://github.com/ianstormtaylor/slate) | 🔥 A completely customizable framework for building rich text editors. (Currently in beta.) | ⭐ 31764 | `browser` `editor` `framework` `javascript` `react` | 2026-12-18 02:27:00 |
-| 41 | [ReactiveX/rxjs](https://github.com/ReactiveX/rxjs) | 🔥 A reactive programming library for JavaScript | ⭐ 31739 | `javascript` `rxjs` | 2026-12-17 20:10:37 |
-| 42 | [transloadit/uppy](https://github.com/transloadit/uppy) | 🔥 The next open source file uploader for web browsers :dog: | ⭐ 31115 | `dropbox` `encoding` `file-uploader` `file-uploads` `files` | 2026-12-18 00:42:15 |
-| 43 | [labring/FastGPT](https://github.com/labring/FastGPT) | 🔥 FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, an… | ⭐ 30218 | `agent` `claude` `deepseek` `llm` `mcp` | 2026-12-17 23:28:47 |
-| 44 | [getredash/redash](https://github.com/getredash/redash) | 🔥 Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. | ⭐ 28922 | `analytics` `athena` `bi` `bigquery` `business-intelligence` | 2026-12-17 18:18:27 |
-| 45 | [element-plus/element-plus](https://github.com/element-plus/element-plus) | 🔥 🎉 A Vue.js 3 UI Library made by Element team | ⭐ 27902 | `component-library` `element-plus` `element-ui` `vue` `vue-components` | 2026-12-18 02:28:42 |
-| 46 | [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party) | 🔥 :electron: Another Mihomo GUI. | ⭐ 27612 | `clash` `clash-meta` `electron` `mihomo` | 2026-12-18 02:12:11 |
-| 47 | [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | 🔥 :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services (S3, GitHub, Cloudflare R2,… | ⭐ 27578 | `aliyun-oss` `cloudflare-r2` `dsh-plugin` `electron` `electron-app` | 2026-12-17 19:07:02 |
-| 48 | [oldj/SwitchHosts](https://github.com/oldj/SwitchHosts) | 🔥 Switch hosts quickly! | ⭐ 27570 | `electron` `hosts` `hostseditor` `hostsfile` `switch-hosts` | 2026-12-18 02:58:01 |
-| 49 | [readest/readest](https://github.com/readest/readest) | 🔥 Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to… | ⭐ 27446 | `calibre` `calibre-plugin` `cross-platform` `crosspoint-plugin` `ebook` | 2026-12-18 02:43:23 |
-| 50 | [OI-wiki/OI-wiki](https://github.com/OI-wiki/OI-wiki) | 🔥 :star2: Wiki of OI / ICPC for everyone. （某大型游戏线上攻略，内含炫酷算术魔法） | ⭐ 27340 | `acm-icpc` `acm-icpc-handbook` `algorithms` `competitive-programming` `data-structures` | 2026-12-17 15:48:29 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 🔥 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | ⭐ 504043 | `agent-skills` `ai` `android` `claude-code` `cli` | 2026-12-19 03:00:33 |
+| 2 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 🔥 freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | ⭐ 460349 | `careers` `certification` `community` `curriculum` `d3` | 2026-12-19 02:26:01 |
+| 3 | [microsoft/vscode](https://github.com/microsoft/vscode) | 🔥 Visual Studio Code | ⭐ 194535 | `editor` `electron` `microsoft` `typescript` `visual-studio-code` | 2026-12-19 02:50:35 |
+| 4 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | 🔥 Collection of publicly available IPTV channels from all over the world | ⭐ 147103 | `iptv` `m3u` `playlist` `streams` `tv` | 2026-12-19 02:59:11 |
+| 5 | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 🔥 Curated coding interview preparation materials for busy software engineers | ⭐ 144012 | `algorithm` `algorithm-interview` `algorithm-interview-questions` `algorithms` `behavioral-interviews` | 2026-12-19 02:26:24 |
+| 6 | [earendil-works/pi](https://github.com/earendil-works/pi) | 🔥 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI | ⭐ 127694 |  | 2026-12-19 02:50:10 |
+| 7 | [immich-app/immich](https://github.com/immich-app/immich) | 🔥 High performance self-hosted photo and video management solution. | ⭐ 121875 | `backup-tool` `flutter` `google-photos` `google-photos-alternative` `javascript` | 2026-12-19 02:34:48 |
+| 8 | [angular/angular](https://github.com/angular/angular) | 🔥 Deliver web apps with confidence 🚀 | ⭐ 101601 | `angular` `javascript` `pwa` `typescript` `web` | 2026-12-19 02:54:30 |
+| 9 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | 🔥 An enterprise-class UI design language and React UI library | ⭐ 100662 | `ant-design` `antd` `design-systems` `react` `typescript` | 2026-12-19 02:34:31 |
+| 10 | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 🔥 #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | ⭐ 99157 | `docker` `hacktoberfest` `java` `pdf` `pdf-converter` | 2026-12-19 02:48:46 |
+| 11 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 🔥 Model Context Protocol Reference Servers | ⭐ 93001 |  | 2026-12-19 02:18:54 |
+| 12 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 🔥 Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia | ⭐ 81147 | `api` `api-client` `api-rest` `api-testing` `developer-tools` | 2026-12-19 00:08:08 |
+| 13 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 🔥 Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — … | ⭐ 80429 |  | 2026-12-19 02:51:32 |
+| 14 | [coder/code-server](https://github.com/coder/code-server) | 🔥 VS Code in the browser | ⭐ 80115 | `browser-ide` `dev-tools` `development-environment` `ide` `remote-work` | 2026-12-19 01:19:37 |
+| 15 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 🔥 Spec-driven development (SDD) for AI coding assistants. | ⭐ 77390 | `ai` `context-engineering` `engineering` `planning` `prd` | 2026-12-18 23:18:22 |
+| 16 | [nestjs/nest](https://github.com/nestjs/nest) | 🔥 A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 | ⭐ 77277 | `framework` `hacktoberfest` `javascript` `javascript-framework` `microservices` | 2026-12-19 02:04:38 |
+| 17 | [nocodb/nocodb](https://github.com/nocodb/nocodb) | 🔥 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative | ⭐ 65754 | `airtable` `airtable-alternative` `automatic-api` `hacktoberfest` `low-code` | 2026-12-18 23:27:37 |
+| 18 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 🔥 The open alternative to Salesforce, designed for AI. | ⭐ 62421 | `crm` `crm-system` `customer` `good-first-issue` `graphql` | 2026-12-19 02:24:24 |
+| 19 | [nuxt/nuxt](https://github.com/nuxt/nuxt) | 🔥 The full-stack Vue framework. | ⭐ 61135 | `csr` `framework` `full-stack` `hacktoberfest` `hybrid` | 2026-12-19 02:20:54 |
+| 20 | [agalwood/Motrix](https://github.com/agalwood/Motrix) | 🔥 A full-featured download manager. | ⭐ 59801 | `aria2` `bt` `download` `electron` `linux` | 2026-12-19 02:38:58 |
+| 21 | [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 🔥 一个基于 Electron 的音乐软件 | ⭐ 56513 | `electron` `javascript` `music-player` `vue` | 2026-12-19 02:50:31 |
+| 22 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | 🔥 Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK. | ⭐ 51896 | `canvas` `collaboration` `design` `diagram` `drawing` | 2026-12-19 01:53:55 |
+| 23 | [DefinitelyTyped/DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | 🔥 The repository for high quality TypeScript type definitions. | ⭐ 51531 | `definition` `dts` `hacktoberfest` `types` `typescript` | 2026-12-18 21:46:11 |
+| 24 | [justjavac/wechat-miniapp-radar](https://github.com/justjavac/wechat-miniapp-radar) | 🔥 :traffic\_light:小程序雷达：AI 驱动的小程序技术选型、趋势追踪和迁移诊断工具 | ⭐ 51125 | `minapp` `miniprogram` `wechat` `wechat-weapp` `wxapp` | 2026-12-18 17:46:18 |
+| 25 | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 🔥 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Art… | ⭐ 48361 | `agentic-ai` `ai` `ai-agents` `anthropic` `artificial-intelligence` | 2026-12-19 02:51:08 |
+| 26 | [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 🔥 An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 | ⭐ 47743 | `ai-agent` `knowledge-base` `local-first` `markdown` `mcp` | 2026-12-19 02:07:10 |
+| 27 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | 🔥 🧡 Everything is RSSible | ⭐ 47720 | `bilibili` `douban` `dribbble` `instagram` `lofter` | 2026-12-19 02:30:03 |
+| 28 | [tabler/tabler](https://github.com/tabler/tabler) | 🔥 Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL. | ⭐ 42278 | `admin-dashboard` `adminpanel` `boilerplate-template` `bootstrap` `bootstrap4-theme` | 2026-12-19 02:29:28 |
+| 29 | [hexojs/hexo](https://github.com/hexojs/hexo) | 🔥 A fast, simple & powerful blog framework, powered by Node.js. | ⭐ 41787 | `hacktoberfest` `hexo` `javascript` `nodejs` `static-site-generator` | 2026-12-19 02:30:38 |
+| 30 | [ZuodaoTech/everyone-can-use-english](https://github.com/ZuodaoTech/everyone-can-use-english) | 🔥 人人都能用英语 | ⭐ 40120 |  | 2026-12-19 02:48:30 |
+| 31 | [ant-design/ant-design-pro](https://github.com/ant-design/ant-design-pro) | 🔥 👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro! | ⭐ 39035 | `admin` `ant-design` `antd` `antv` `boilerplate` | 2026-12-19 02:13:26 |
+| 32 | [portainer/portainer](https://github.com/portainer/portainer) | 🔥 Making Docker and Kubernetes management easy. | ⭐ 39010 | `docker` `docker-compose` `docker-container` `docker-deployment` `docker-image` | 2026-12-19 02:41:07 |
+| 33 | [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) | 🔥 One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control. | ⭐ 38638 |  | 2026-12-19 02:24:29 |
+| 34 | [NervJS/taro](https://github.com/NervJS/taro) | 🔥 开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。 | ⭐ 37782 | `javascript` `jquery` `nerv` `nervjs` `react` | 2026-12-19 02:29:31 |
+| 35 | [typeorm/typeorm](https://github.com/typeorm/typeorm) | 🔥 TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more. | ⭐ 36704 | `active-record` `cockroachdb` `data-mapper` `database` `hacktoberfest` | 2026-12-19 02:05:05 |
+| 36 | [nativefier/nativefier](https://github.com/nativefier/nativefier) | 🔥 Make any web page a desktop application | ⭐ 35165 | `desktop-application` `electron` `linux` `macos` `nodejs` | 2026-12-17 08:21:05 |
+| 37 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 🔥 Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you … | ⭐ 34927 | `acp` `agent-team` `ai` `ai-agent` `chat` | 2026-12-19 02:50:36 |
+| 38 | [vbenjs/vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | 🔥 A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monorepo. It's fast! | ⭐ 33955 | `admin-template` `ant-design` `element-plus` `monorepo` `naive-ui` | 2026-12-19 01:55:56 |
+| 39 | [ianstormtaylor/slate](https://github.com/ianstormtaylor/slate) | 🔥 A completely customizable framework for building rich text editors. (Currently in beta.) | ⭐ 31760 | `browser` `editor` `framework` `javascript` `react` | 2026-12-19 01:57:48 |
+| 40 | [ReactiveX/rxjs](https://github.com/ReactiveX/rxjs) | 🔥 A reactive programming library for JavaScript | ⭐ 31738 | `javascript` `rxjs` | 2026-12-19 02:27:22 |
+| 41 | [transloadit/uppy](https://github.com/transloadit/uppy) | 🔥 The next open source file uploader for web browsers :dog: | ⭐ 31113 | `dropbox` `encoding` `file-uploader` `file-uploads` `files` | 2026-12-19 02:25:29 |
+| 42 | [labring/FastGPT](https://github.com/labring/FastGPT) | 🔥 FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, an… | ⭐ 30213 | `agent` `claude` `deepseek` `llm` `mcp` | 2026-12-19 02:49:03 |
+| 43 | [getredash/redash](https://github.com/getredash/redash) | 🔥 Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. | ⭐ 28921 | `analytics` `athena` `bi` `bigquery` `business-intelligence` | 2026-12-19 02:29:42 |
+| 44 | [element-plus/element-plus](https://github.com/element-plus/element-plus) | 🔥 🎉 A Vue.js 3 UI Library made by Element team | ⭐ 27900 | `component-library` `element-plus` `element-ui` `vue` `vue-components` | 2026-12-18 17:55:37 |
+| 45 | [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party) | 🔥 :electron: Another Mihomo GUI. | ⭐ 27617 | `clash` `clash-meta` `electron` `mihomo` | 2026-12-19 02:39:55 |
+| 46 | [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | 🔥 :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services (S3, GitHub, Cloudflare R2,… | ⭐ 27577 | `aliyun-oss` `cloudflare-r2` `dsh-plugin` `electron` `electron-app` | 2026-12-19 02:32:27 |
+| 47 | [oldj/SwitchHosts](https://github.com/oldj/SwitchHosts) | 🔥 Switch hosts quickly! | ⭐ 27570 | `electron` `hosts` `hostseditor` `hostsfile` `switch-hosts` | 2026-12-19 02:30:38 |
+| 48 | [readest/readest](https://github.com/readest/readest) | 🔥 Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to… | ⭐ 27464 | `calibre` `calibre-plugin` `cross-platform` `crosspoint-plugin` `ebook` | 2026-12-19 02:56:57 |
+| 49 | [OI-wiki/OI-wiki](https://github.com/OI-wiki/OI-wiki) | 🔥 :star2: Wiki of OI / ICPC for everyone. （某大型游戏线上攻略，内含炫酷算术魔法） | ⭐ 27340 | `acm-icpc` `acm-icpc-handbook` `algorithms` `competitive-programming` `data-structures` | 2026-12-19 01:58:34 |
+| 50 | [akveo/ngx-admin](https://github.com/akveo/ngx-admin) | 🔥 Customizable admin dashboard template based on Angular 10+ | ⭐ 25654 | `admin` `admin-dashboard` `admin-template` `admin-ui` `angular-dashboard-template` | 2026-12-18 11:27:11 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -164,65 +164,65 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 <a id="language-47-6f"></a>
 
-## Go（193）
+## Go（194）
 
 > 当前按 Star 数量和更新时间展示前
 > 50 条，
-> 还有 143 条未在 README 中展开。
+> 还有 144 条未在 README 中展开。
 > [查看完整数据](./data.json)
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 🔥 A curated list of awesome Go frameworks, libraries and software | ⭐ 200152 | `awesome` `awesome-list` `go` `golang` `golang-library` | 2026-12-18 03:06:41 |
-| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 🔥 Production-Grade Container Scheduling and Management | ⭐ 127776 | `cncf` `containers` `go` `kubernetes` | 2026-12-18 02:41:18 |
-| 3 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 🔥 TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | ⭐ 112079 | `javascript` `language` `typechecker` `typescript` | 2026-12-18 02:34:42 |
-| 4 | [fatedier/frp](https://github.com/fatedier/frp) | 🔥 A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | ⭐ 111189 | `expose` `firewall` `frp` `go` `http-proxy` | 2026-12-17 19:25:23 |
-| 5 | [grafana/grafana](https://github.com/grafana/grafana) | 🔥 The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elastic… | ⭐ 78597 | `alerting` `analytics` `business-intelligence` `dashboard` `data-visualization` | 2026-12-18 03:01:42 |
-| 6 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | 🔥 The Prometheus monitoring system and time series database. | ⭐ 68420 | `alerting` `graphing` `hacktoberfest` `metrics` `monitoring` | 2026-12-18 03:01:46 |
-| 7 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | 🔥 Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry a… | ⭐ 59688 | `bitbucket` `cicd` `devops` `docker-registry-v2` `git` | 2026-12-18 03:00:51 |
-| 8 | [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | 🔥 Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG) | ⭐ 51798 | `ech` `fail2ban` `http` `hysteria2` `mixed` | 2026-12-18 03:01:46 |
-| 9 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 🔥 Go implementation of the Ethereum protocol | ⭐ 51506 | `blockchain` `ethereum` `geth` `go` `p2p` | 2026-12-17 22:09:00 |
-| 10 | [AlistGo/alist](https://github.com/AlistGo/alist) | 🔥 🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。 | ⭐ 50539 | `file-server` `gin` `golang` `onedrive` `solidjs` | 2026-12-18 01:52:37 |
-| 11 | [yetone/magpie](https://github.com/yetone/magpie) | 🔥 Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… Wh… | ⭐ 49934 | `ai-agents` `chatgpt` `claude` `claude-code` `codex` | 2026-12-18 03:05:41 |
-| 12 | [gogs/gogs](https://github.com/gogs/gogs) | 🔥 The painless way to host your own Git service | ⭐ 48053 | `agent-orchestration` `agentic-ai` `agentic-workflow` `docker` `git` | 2026-12-17 20:41:43 |
-| 13 | [v2ray/v2ray-core](https://github.com/v2ray/v2ray-core) | 🔥 A platform for building proxies to bypass network restrictions. | ⭐ 46895 | `golang` `http-proxy` `proxy` `shadowsocks` `socks` | 2026-12-17 19:10:59 |
-| 14 | [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 🔥 A golang ebook intro how to build a web with golang | ⭐ 43823 |  | 2026-12-17 07:27:35 |
-| 15 | [pingcap/tidb](https://github.com/pingcap/tidb) | 🔥 TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data si… | ⭐ 40844 | `agent` `agent-context` `agent-memory` `agentic` `ai` | 2026-12-18 00:59:54 |
-| 16 | [istio/istio](https://github.com/istio/istio) | 🔥 Connect, secure, control, and observe services. | ⭐ 38601 | `api-management` `circuit-breaker` `consul` `enforce-policies` `envoy` | 2026-12-17 09:31:42 |
-| 17 | [hashicorp/vault](https://github.com/hashicorp/vault) | 🔥 A tool for secrets management, encryption as a service, and privileged access management | ⭐ 36646 | `go` `secrets` `vault` | 2026-12-17 20:05:04 |
-| 18 | [unknwon/the-way-to-go\_ZH\_CN](https://github.com/unknwon/the-way-to-go_ZH_CN) | 🔥 《The Way to Go》中文译本，中文正式名《Go 入门指南》 | ⭐ 34972 | `book` `go` `translation` `tutorial` | 2026-12-17 10:42:18 |
-| 19 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | 🔥 Lightweight Kubernetes | ⭐ 34740 | `k8s` `kubernetes` | 2026-12-18 02:13:31 |
-| 20 | [ehang-io/nps](https://github.com/ehang-io/nps) | 🔥 一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, po… | ⭐ 34266 | `dns` `firewall` `go` `gzip` `http` | 2026-12-18 03:07:06 |
-| 21 | [halfrost/LeetCode-Go](https://github.com/halfrost/LeetCode-Go) | 🔥 ✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% | LeetCode 题解 | ⭐ 33801 | `acm-icpc` `algorithm` `algorithm-competitions` `algorithms` `algorithms-and-data-structures` | 2026-12-18 02:27:39 |
-| 22 | [zeromicro/go-zero](https://github.com/zeromicro/go-zero) | 🔥 A cloud-native Go microservices framework with cli tool for productivity. | ⭐ 33479 | `ai-native` `ai-native-development` `cloud-native` `code-generation` `framework` | 2026-12-18 00:00:41 |
-| 23 | [iawia002/lux](https://github.com/iawia002/lux) | 🔥 👾 Fast and simple video download library and CLI tool written in Go | ⭐ 31877 | `bilibili` `crawler` `download` `downloader` `go` | 2026-12-18 02:54:41 |
-| 24 | [goharbor/harbor](https://github.com/goharbor/harbor) | 🔥 Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control,… | ⭐ 30220 | `cloud-native` `cncf` `cncf-project` `container` `container-management` | 2026-12-18 02:41:05 |
-| 25 | [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) | 🔥 🌩 Self-hosted file management and sharing system, supports multiple storage providers | ⭐ 29092 | `cloud` `cloud-storage` `cloudreve` `file` `file-manager` | 2026-12-17 17:21:33 |
-| 26 | [dapr/dapr](https://github.com/dapr/dapr) | 🔥 Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, act… | ⭐ 26250 | `actor-model` `agentic-ai` `ai-agents` `cloud-native` `cncf` | 2026-12-17 22:42:18 |
-| 27 | [go-kratos/kratos](https://github.com/go-kratos/kratos) | 🔥 Your ultimate Go microservices framework for the cloud-native era. | ⭐ 26062 | `ai` `architecture` `cloud-native` `framework` `generate` | 2026-12-18 02:12:53 |
-| 28 | [nsqio/nsq](https://github.com/nsqio/nsq) | 🔥 A realtime distributed messaging platform | ⭐ 25780 | `distributed-systems` `go` `message-queue` `messaging` `nsq` | 2026-12-17 16:28:13 |
-| 29 | [kataras/iris](https://github.com/kataras/iris) | 🔥 The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket: | ⭐ 25548 | `dependency-injection` `go` `golang` `http2` `iris` | 2026-12-17 18:24:11 |
-| 30 | [navidrome/navidrome](https://github.com/navidrome/navidrome) | 🔥 🎧 Your Personal Streaming Service | ⭐ 25393 | `airsonic` `madsonic` `media-server` `music` `music-server` | 2026-12-17 21:29:18 |
-| 31 | [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 🔥 The most customisable and low-latency cross platform/shell prompt renderer | ⭐ 23887 | `bash` `cmd` `fish` `fish-shell` `git` | 2026-12-17 22:03:47 |
-| 32 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 🔥 CNCF Jaeger, a Distributed Tracing Platform | ⭐ 23533 | `cncf` `distributed-tracing` `hacktoberfest` `jaeger` `observability` | 2026-12-18 01:13:01 |
-| 33 | [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | 🔥 Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC. | ⭐ 21280 | `gcp` `gke` `google-cloud` `grpc` `istio` | 2026-12-18 03:05:03 |
-| 34 | [chai2010/advanced-go-programming-book](https://github.com/chai2010/advanced-go-programming-book) | 🔥 :books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿) | ⭐ 20079 | `asm` `book` `cgo` `cloud` `go` | 2026-12-17 19:14:14 |
-| 35 | [lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region) | 🔥 Ip2region is an offline IP-to-Region localization library and IP data management framework with both IPv4 and IPv6 supports, 10-microsecond level query efficie… | ⭐ 20063 | `ip-address` `ip-address-database` `ip-address-location` `ip-location` `ip-lookup` | 2026-12-18 02:34:48 |
-| 36 | [google/cadvisor](https://github.com/google/cadvisor) | 🔥 Analyzes resource usage and performance characteristics of running containers. | ⭐ 19597 |  | 2026-12-17 18:25:09 |
-| 37 | [influxdata/telegraf](https://github.com/influxdata/telegraf) | 🔥 Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. | ⭐ 17962 | `golang` `hacktoberfest` `influxdb` `json` `kafka` | 2026-12-17 19:58:21 |
-| 38 | [kubesphere/kubesphere](https://github.com/kubesphere/kubesphere) | 🔥 The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️ | ⭐ 17108 | `agent-skills` `ai` `cloud-native` `cncf` `devops` | 2026-12-17 13:31:09 |
-| 39 | [openimsdk/open-im-server](https://github.com/openimsdk/open-im-server) | 🔥 IM Chat OpenClaw | ⭐ 16820 | `chat` `im` `messaging` `messenger` `openclaw` | 2026-12-18 01:43:16 |
-| 40 | [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | 🔥 BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: http… | ⭐ 16557 | `dovecot` `email` `email-marketing` `mail` `mailserver` | 2026-12-17 23:39:01 |
-| 41 | [kgretzky/evilginx2](https://github.com/kgretzky/evilginx2) | 🔥 Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication | ⭐ 16079 |  | 2026-12-17 22:58:04 |
-| 42 | [dgraph-io/badger](https://github.com/dgraph-io/badger) | 🔥 Fast key-value DB in Go. | ⭐ 15904 | `database` `document-database` `go` `golang` `key-value` | 2026-12-17 16:26:17 |
-| 43 | [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 🔥 Kubernetes IN Docker - local clusters for testing Kubernetes | ⭐ 15701 | `docker` `golang` `k8s-sig-testing` `kubeadm` `kubernetes` | 2026-12-17 13:56:38 |
-| 44 | [fish2018/pansou](https://github.com/fish2018/pansou) | 🔥 PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv | ⭐ 15625 |  | 2026-12-18 02:24:34 |
-| 45 | [coredns/coredns](https://github.com/coredns/coredns) | 🔥 CoreDNS is a DNS server that chains plugins | ⭐ 14527 | `cncf` `coredns` `dns-server` `go` `plugin` | 2026-12-18 02:48:28 |
-| 46 | [thanos-io/thanos](https://github.com/thanos-io/thanos) | 🔥 Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project. | ⭐ 14316 | `cncf` `go` `google-cloud-storage` `hacktoberfest` `high-availability` | 2026-12-18 03:07:27 |
-| 47 | [ccfos/nightingale](https://github.com/ccfos/nightingale) | 🔥 Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | ⭐ 13591 | `aiops` `alerting` `alertmanager` `clickhouse` `golang` | 2026-12-18 02:17:28 |
-| 48 | [golang/dep](https://github.com/golang/dep) | 🔥 Go dependency management tool experiment (deprecated) | ⭐ 12718 | `dependency-manager` `golang` `package-manager` `toolchain` | 2026-12-17 02:15:28 |
-| 49 | [shirou/gopsutil](https://github.com/shirou/gopsutil) | 🔥 psutil for golang | ⭐ 11952 | `go` `golang` `system-information` | 2026-12-17 04:35:22 |
-| 50 | [grafana/pyroscope](https://github.com/grafana/pyroscope) | 🔥 Continuous Profiling Platform. Debug performance issues down to a single line of code | ⭐ 11762 | `continuous-profiling` `developer-tools` `devops` `find-bottlenecks` `golang` | 2026-12-17 21:39:35 |
+| 1 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 🔥 A curated list of awesome Go frameworks, libraries and software | ⭐ 200346 | `awesome` `awesome-list` `go` `golang` `golang-library` | 2026-12-19 02:58:35 |
+| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 🔥 Production-Grade Container Scheduling and Management | ⭐ 127799 | `cncf` `containers` `go` `kubernetes` | 2026-12-19 02:08:16 |
+| 3 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 🔥 TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | ⭐ 112080 | `javascript` `language` `typechecker` `typescript` | 2026-12-19 02:51:37 |
+| 4 | [fatedier/frp](https://github.com/fatedier/frp) | 🔥 A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | ⭐ 111194 | `expose` `firewall` `frp` `go` `http-proxy` | 2026-12-19 02:09:28 |
+| 5 | [grafana/grafana](https://github.com/grafana/grafana) | 🔥 The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elastic… | ⭐ 78607 | `alerting` `analytics` `business-intelligence` `dashboard` `data-visualization` | 2026-12-19 02:58:43 |
+| 6 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | 🔥 The Prometheus monitoring system and time series database. | ⭐ 68423 | `alerting` `graphing` `hacktoberfest` `metrics` `monitoring` | 2026-12-19 01:50:33 |
+| 7 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | 🔥 Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry a… | ⭐ 59703 | `bitbucket` `cicd` `devops` `docker-registry-v2` `git` | 2026-12-19 02:50:09 |
+| 8 | [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | 🔥 Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG) | ⭐ 51848 | `ech` `fail2ban` `http` `hysteria2` `mixed` | 2026-12-19 02:58:22 |
+| 9 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 🔥 Go implementation of the Ethereum protocol | ⭐ 51504 | `blockchain` `ethereum` `geth` `go` `p2p` | 2026-12-18 22:36:13 |
+| 10 | [AlistGo/alist](https://github.com/AlistGo/alist) | 🔥 🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。 | ⭐ 50543 | `file-server` `gin` `golang` `onedrive` `solidjs` | 2026-12-18 23:46:36 |
+| 11 | [yetone/magpie](https://github.com/yetone/magpie) | 🔥 Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… Wh… | ⭐ 50246 | `ai-agents` `chatgpt` `claude` `claude-code` `codex` | 2026-12-19 02:58:50 |
+| 12 | [gogs/gogs](https://github.com/gogs/gogs) | 🔥 The painless way to host your own Git service | ⭐ 48052 | `agent-orchestration` `agentic-ai` `agentic-workflow` `docker` `git` | 2026-12-19 01:02:37 |
+| 13 | [v2ray/v2ray-core](https://github.com/v2ray/v2ray-core) | 🔥 A platform for building proxies to bypass network restrictions. | ⭐ 46891 | `golang` `http-proxy` `proxy` `shadowsocks` `socks` | 2026-12-19 01:48:42 |
+| 14 | [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 🔥 A golang ebook intro how to build a web with golang | ⭐ 43821 |  | 2026-12-18 10:27:55 |
+| 15 | [pingcap/tidb](https://github.com/pingcap/tidb) | 🔥 TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data si… | ⭐ 40840 | `agent` `agent-context` `agent-memory` `agentic` `ai` | 2026-12-19 02:25:07 |
+| 16 | [istio/istio](https://github.com/istio/istio) | 🔥 Connect, secure, control, and observe services. | ⭐ 38601 | `api-management` `circuit-breaker` `consul` `enforce-policies` `envoy` | 2026-12-19 02:28:52 |
+| 17 | [hashicorp/vault](https://github.com/hashicorp/vault) | 🔥 A tool for secrets management, encryption as a service, and privileged access management | ⭐ 36647 | `go` `secrets` `vault` | 2026-12-19 02:23:18 |
+| 18 | [unknwon/the-way-to-go\_ZH\_CN](https://github.com/unknwon/the-way-to-go_ZH_CN) | 🔥 《The Way to Go》中文译本，中文正式名《Go 入门指南》 | ⭐ 34970 | `book` `go` `translation` `tutorial` | 2026-12-18 05:07:13 |
+| 19 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | 🔥 Lightweight Kubernetes | ⭐ 34742 | `k8s` `kubernetes` | 2026-12-19 02:12:14 |
+| 20 | [ehang-io/nps](https://github.com/ehang-io/nps) | 🔥 一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, po… | ⭐ 34266 | `dns` `firewall` `go` `gzip` `http` | 2026-12-18 14:00:03 |
+| 21 | [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 🔥 All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. | ⭐ 34092 | `desktop-app` `emby` `flutter` `javascript` `jellyfin` | 2026-12-19 02:26:40 |
+| 22 | [halfrost/LeetCode-Go](https://github.com/halfrost/LeetCode-Go) | 🔥 ✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% | LeetCode 题解 | ⭐ 33796 | `acm-icpc` `algorithm` `algorithm-competitions` `algorithms` `algorithms-and-data-structures` | 2026-12-19 02:56:20 |
+| 23 | [zeromicro/go-zero](https://github.com/zeromicro/go-zero) | 🔥 A cloud-native Go microservices framework with cli tool for productivity. | ⭐ 33479 | `ai-native` `ai-native-development` `cloud-native` `code-generation` `framework` | 2026-12-19 02:53:46 |
+| 24 | [iawia002/lux](https://github.com/iawia002/lux) | 🔥 👾 Fast and simple video download library and CLI tool written in Go | ⭐ 31876 | `bilibili` `crawler` `download` `downloader` `go` | 2026-12-19 02:03:41 |
+| 25 | [goharbor/harbor](https://github.com/goharbor/harbor) | 🔥 Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control,… | ⭐ 30223 | `cloud-native` `cncf` `cncf-project` `container` `container-management` | 2026-12-19 01:52:20 |
+| 26 | [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) | 🔥 🌩 Self-hosted file management and sharing system, supports multiple storage providers | ⭐ 29097 | `cloud` `cloud-storage` `cloudreve` `file` `file-manager` | 2026-12-19 01:43:56 |
+| 27 | [dapr/dapr](https://github.com/dapr/dapr) | 🔥 Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, act… | ⭐ 26251 | `actor-model` `agentic-ai` `ai-agents` `cloud-native` `cncf` | 2026-12-19 02:19:57 |
+| 28 | [go-kratos/kratos](https://github.com/go-kratos/kratos) | 🔥 Your ultimate Go microservices framework for the cloud-native era. | ⭐ 26060 | `ai` `architecture` `cloud-native` `framework` `generate` | 2026-12-19 02:19:57 |
+| 29 | [nsqio/nsq](https://github.com/nsqio/nsq) | 🔥 A realtime distributed messaging platform | ⭐ 25780 | `distributed-systems` `go` `message-queue` `messaging` `nsq` | 2026-12-19 02:15:54 |
+| 30 | [kataras/iris](https://github.com/kataras/iris) | 🔥 The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket: | ⭐ 25545 | `dependency-injection` `go` `golang` `http2` `iris` | 2026-12-19 01:53:36 |
+| 31 | [navidrome/navidrome](https://github.com/navidrome/navidrome) | 🔥 🎧 Your Personal Streaming Service | ⭐ 25414 | `airsonic` `madsonic` `media-server` `music` `music-server` | 2026-12-19 02:45:12 |
+| 32 | [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 🔥 The most customisable and low-latency cross platform/shell prompt renderer | ⭐ 23889 | `bash` `cmd` `fish` `fish-shell` `git` | 2026-12-19 01:52:20 |
+| 33 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 🔥 CNCF Jaeger, a Distributed Tracing Platform | ⭐ 23536 | `cncf` `distributed-tracing` `hacktoberfest` `jaeger` `observability` | 2026-12-19 03:00:00 |
+| 34 | [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) | 🔥 Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC. | ⭐ 21278 | `gcp` `gke` `google-cloud` `grpc` `istio` | 2026-12-19 01:57:12 |
+| 35 | [chai2010/advanced-go-programming-book](https://github.com/chai2010/advanced-go-programming-book) | 🔥 :books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿) | ⭐ 20076 | `asm` `book` `cgo` `cloud` `go` | 2026-12-19 01:51:24 |
+| 36 | [lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region) | 🔥 Ip2region is an offline IP-to-Region localization library and IP data management framework with both IPv4 and IPv6 supports, 10-microsecond level query efficie… | ⭐ 20064 | `ip-address` `ip-address-database` `ip-address-location` `ip-location` `ip-lookup` | 2026-12-19 01:39:48 |
+| 37 | [google/cadvisor](https://github.com/google/cadvisor) | 🔥 Analyzes resource usage and performance characteristics of running containers. | ⭐ 19601 |  | 2026-12-19 02:16:52 |
+| 38 | [influxdata/telegraf](https://github.com/influxdata/telegraf) | 🔥 Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. | ⭐ 17960 | `golang` `hacktoberfest` `influxdb` `json` `kafka` | 2026-12-19 02:14:38 |
+| 39 | [kubesphere/kubesphere](https://github.com/kubesphere/kubesphere) | 🔥 The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️ | ⭐ 17107 | `agent-skills` `ai` `cloud-native` `cncf` `devops` | 2026-12-19 01:47:18 |
+| 40 | [openimsdk/open-im-server](https://github.com/openimsdk/open-im-server) | 🔥 IM Chat OpenClaw | ⭐ 16816 | `chat` `im` `messaging` `messenger` `openclaw` | 2026-12-19 02:03:25 |
+| 41 | [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | 🔥 BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: http… | ⭐ 16558 | `dovecot` `email` `email-marketing` `mail` `mailserver` | 2026-12-19 02:15:40 |
+| 42 | [kgretzky/evilginx2](https://github.com/kgretzky/evilginx2) | 🔥 Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication | ⭐ 16079 |  | 2026-12-19 01:49:33 |
+| 43 | [dgraph-io/badger](https://github.com/dgraph-io/badger) | 🔥 Fast key-value DB in Go. | ⭐ 15903 | `database` `document-database` `go` `golang` `key-value` | 2026-12-19 01:27:23 |
+| 44 | [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 🔥 Kubernetes IN Docker - local clusters for testing Kubernetes | ⭐ 15701 | `docker` `golang` `k8s-sig-testing` `kubeadm` `kubernetes` | 2026-12-19 00:50:54 |
+| 45 | [fish2018/pansou](https://github.com/fish2018/pansou) | 🔥 PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv | ⭐ 15634 |  | 2026-12-19 02:30:49 |
+| 46 | [coredns/coredns](https://github.com/coredns/coredns) | 🔥 CoreDNS is a DNS server that chains plugins | ⭐ 14523 | `cncf` `coredns` `dns-server` `go` `plugin` | 2026-12-19 02:22:46 |
+| 47 | [thanos-io/thanos](https://github.com/thanos-io/thanos) | 🔥 Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project. | ⭐ 14316 | `cncf` `go` `google-cloud-storage` `hacktoberfest` `high-availability` | 2026-12-19 01:05:14 |
+| 48 | [ccfos/nightingale](https://github.com/ccfos/nightingale) | 🔥 Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | ⭐ 13590 | `aiops` `alerting` `alertmanager` `clickhouse` `golang` | 2026-12-19 02:19:45 |
+| 49 | [golang/dep](https://github.com/golang/dep) | 🔥 Go dependency management tool experiment (deprecated) | ⭐ 12718 | `dependency-manager` `golang` `package-manager` `toolchain` | 2026-12-17 02:15:28 |
+| 50 | [shirou/gopsutil](https://github.com/shirou/gopsutil) | 🔥 psutil for golang | ⭐ 11952 | `go` `golang` `system-information` | 2026-12-18 22:32:15 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -230,39 +230,40 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 <a id="language-52-75-73-74"></a>
 
-## Rust（27）
+## Rust（28）
 
-> 当前分类共 27 条，已全部展示。
+> 当前分类共 28 条，已全部展示。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🔥 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io | ⭐ 162186 | `ai-tools` `claude-code` `codex` `deepseek-harness` `desktop-app` | 2026-12-18 03:07:13 |
-| 2 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🔥 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | ⭐ 136092 | `android` `anydesk` `dart` `flatpak` `flutter` | 2026-12-18 02:53:02 |
-| 3 | [denoland/deno](https://github.com/denoland/deno) | 🔥 A modern runtime for JavaScript and TypeScript. | ⭐ 109148 | `deno` `javascript` `rust` `typescript` | 2026-12-18 02:28:01 |
-| 4 | [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) | 🔥 The zero configuration build tool for the web. 📦🚀 | ⭐ 44036 | `assets` `build-tool` `commonjs` `compiler` `css` | 2026-12-17 21:20:28 |
-| 5 | [t8y2/dbx](https://github.com/t8y2/dbx) | 🔥 lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI… | ⭐ 33807 | `ai` `cli` `clickhouse` `database` `database-client` | 2026-12-18 03:06:36 |
-| 6 | [libracoder/kiri](https://github.com/libracoder/kiri) | 🔥 Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers | ⭐ 18293 | `containers` `docker` `kubernetes` `linux` `macos` | 2026-12-18 02:46:40 |
-| 7 | [redox-os/redox](https://github.com/redox-os/redox) | 🔥 Mirror of https://gitlab.redox-os.org/redox-os/redox | ⭐ 16818 | `bsd` `freebsd` `gnu` `gnu-hurd` `linux` | 2026-12-17 17:17:13 |
-| 8 | [rust-lang/cargo](https://github.com/rust-lang/cargo) | 🔥 The Rust package manager | ⭐ 15937 | `cargo` `package-manager` `rust` | 2026-12-18 02:30:20 |
-| 9 | [libnyanpasu/clash-nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) | 🔥 Clash Nyanpasu～(∠・ω< )⌒☆​ | ⭐ 13399 | `clash` `clash-meta` `clash-nyanpasu` `clash-rs` `material-expressive` | 2026-12-18 02:31:29 |
-| 10 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | 🔥 A data visualization and analytics component, especially well-suited for large and/or streaming datasets. | ⭐ 12099 | `analytics` `apache-arrow` `bi` `business-intelligence` `charts` | 2026-12-17 19:03:21 |
-| 11 | [kata-containers/kata-containers](https://github.com/kata-containers/kata-containers) | 🔥 Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform … | ⭐ 9357 | `containers` `cri` `cri-o` `docker` `firecracker` | 2026-12-18 02:42:39 |
-| 12 | [visioncortex/vtracer](https://github.com/visioncortex/vtracer) | 🔥 Raster to Vector Graphics Converter | ⭐ 7802 | `image-procesing` `rust` `svg` `vector-graphics` | 2026-12-18 01:18:46 |
-| 13 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 🔥 The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on th… | ⭐ 7638 | `agent` `agent-team` `ai` `claude` `claude-code` | 2026-12-18 02:20:23 |
-| 14 | [RediSearch/RediSearch](https://github.com/RediSearch/RediSearch) | 🔥 A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations. | ⭐ 6252 | `fulltext` `geospatial` `gis` `inverted-index` `redis` | 2026-12-17 13:36:17 |
-| 15 | [quinn-rs/quinn](https://github.com/quinn-rs/quinn) | 🔥 Async-friendly QUIC implementation in Rust | ⭐ 5387 | `hacktoberfest` `protocol` `quic` `rust` | 2026-12-17 14:40:40 |
-| 16 | [ArroyoSystems/arroyo](https://github.com/ArroyoSystems/arroyo) | 🔥 Distributed stream processing engine in Rust | ⭐ 5106 | `data` `data-stream-processing` `dev-tools` `infrastructure` `kafka` | 2026-12-16 19:29:18 |
-| 17 | [spacering-net/codeg](https://github.com/spacering-net/codeg) | 🔥 Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted serve… | ⭐ 5027 | `acp` `ade` `agent` `agy` `antigravity-cli` | 2026-12-18 02:00:06 |
-| 18 | [onsager-ai/kirzner](https://github.com/onsager-ai/kirzner) | 🔥 Article publishing platform that automatically distributes your articles to various media channels | ⭐ 3196 | `article` `article-publisher` `csdn` `docker` `media` | 2026-12-16 07:46:08 |
-| 19 | [Keats/jsonwebtoken](https://github.com/Keats/jsonwebtoken) | 🔥 JWT lib in rust | ⭐ 2114 | `jsonwebtoken` `jwt` `rust` | 2026-12-16 17:05:43 |
-| 20 | [tarka/xcp](https://github.com/tarka/xcp) | 🔥 An extended `cp` | ⭐ 939 | `command-line` `copy-files` `linux` `solid-state-disks` `sparse-files` | 2026-12-10 02:14:45 |
-| 21 | [NIyueeE/ds-free-api](https://github.com/NIyueeE/ds-free-api) | 🔥 DeepSeek网页端API代理，支持OpenAI与Anthropic兼容接口 | OpenAI & Anthropic compatible API proxy for DeepSeek web | ⭐ 887 | `api` `api-proxy` `claude-api` `deepseek-api` `freeapi` | 2026-12-17 16:52:39 |
-| 22 | [dontpanic92/OpenPAL3](https://github.com/dontpanic92/OpenPAL3) | 🔥 仙三开源版 - The efforts to create an open-source implementation of Chinese Paladin 3 | ⭐ 591 | `game` `game-engine` `open-source` `pal` `pal3` | 2026-12-15 13:42:28 |
-| 23 | [wuxiran/cc-pane](https://github.com/wuxiran/cc-pane) | 🔥 Desktop command center for parallel AI coding: run Claude Code, Codex, Gemini and other CLI agents side by side, orchestrate master/worker sessions, and follow… | ⭐ 570 | `ai-agents` `ai-coding` `claude-code` `codex` `coding-agents` | 2026-12-10 01:22:46 |
-| 24 | [glademiller/openapiv3](https://github.com/glademiller/openapiv3) | Rust Open API v3 Structs and Enums for easy deserialization with serde | ⭐ 204 |  | 2026-10-24 19:55:02 |
-| 25 | [Matthias247/futures-intrusive](https://github.com/Matthias247/futures-intrusive) | 🔥 Synchronization primitives for Futures and async/await based on intrusive collections | ⭐ 192 | `async` `async-await` `futures-rs` `multithreading` `rust` | 2026-11-22 13:32:03 |
-| 26 | [shaipe/china-areas](https://github.com/shaipe/china-areas) | 中华人民共和国行政区数据 | ⭐ 63 |  | 2025-11-16 03:26:20 |
-| 27 | [mydotey/scf](https://github.com/mydotey/scf) | SCF separates code from outer configuration. Make code use a property and not care where/how it is configured! | ⭐ 34 |  | 2025-10-09 23:17:06 |
+| 1 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔥 A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience | ⭐ 165744 | `clash` `clash-meta` `clash-verge` `linux` `mac` | 2026-12-19 03:00:59 |
+| 2 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🔥 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io | ⭐ 162408 | `ai-tools` `claude-code` `codex` `deepseek-harness` `desktop-app` | 2026-12-19 02:57:01 |
+| 3 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🔥 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | ⭐ 136260 | `android` `anydesk` `dart` `flatpak` `flutter` | 2026-12-19 02:59:16 |
+| 4 | [denoland/deno](https://github.com/denoland/deno) | 🔥 A modern runtime for JavaScript and TypeScript. | ⭐ 109141 | `deno` `javascript` `rust` `typescript` | 2026-12-19 02:52:00 |
+| 5 | [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) | 🔥 The zero configuration build tool for the web. 📦🚀 | ⭐ 44032 | `assets` `build-tool` `commonjs` `compiler` `css` | 2026-12-19 01:51:19 |
+| 6 | [t8y2/dbx](https://github.com/t8y2/dbx) | 🔥 lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI… | ⭐ 33924 | `ai` `cli` `clickhouse` `database` `database-client` | 2026-12-19 02:35:16 |
+| 7 | [libracoder/kiri](https://github.com/libracoder/kiri) | 🔥 Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers | ⭐ 18378 | `containers` `docker` `kubernetes` `linux` `macos` | 2026-12-19 02:59:03 |
+| 8 | [redox-os/redox](https://github.com/redox-os/redox) | 🔥 Mirror of https://gitlab.redox-os.org/redox-os/redox | ⭐ 16822 | `bsd` `freebsd` `gnu` `gnu-hurd` `linux` | 2026-12-19 02:01:31 |
+| 9 | [rust-lang/cargo](https://github.com/rust-lang/cargo) | 🔥 The Rust package manager | ⭐ 15945 | `cargo` `package-manager` `rust` | 2026-12-18 22:34:46 |
+| 10 | [libnyanpasu/clash-nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) | 🔥 Clash Nyanpasu～(∠・ω< )⌒☆​ | ⭐ 13398 | `clash` `clash-meta` `clash-nyanpasu` `clash-rs` `material-expressive` | 2026-12-19 01:36:03 |
+| 11 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | 🔥 A data visualization and analytics component, especially well-suited for large and/or streaming datasets. | ⭐ 12102 | `analytics` `apache-arrow` `bi` `business-intelligence` `charts` | 2026-12-19 02:24:33 |
+| 12 | [kata-containers/kata-containers](https://github.com/kata-containers/kata-containers) | 🔥 Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform … | ⭐ 9360 | `containers` `cri` `cri-o` `docker` `firecracker` | 2026-12-19 02:05:27 |
+| 13 | [visioncortex/vtracer](https://github.com/visioncortex/vtracer) | 🔥 Raster to Vector Graphics Converter | ⭐ 7806 | `image-procesing` `rust` `svg` `vector-graphics` | 2026-12-18 18:38:11 |
+| 14 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 🔥 The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on th… | ⭐ 7667 | `agent` `agent-team` `ai` `claude` `claude-code` | 2026-12-19 01:52:55 |
+| 15 | [RediSearch/RediSearch](https://github.com/RediSearch/RediSearch) | 🔥 A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations. | ⭐ 6253 | `fulltext` `geospatial` `gis` `inverted-index` `redis` | 2026-12-18 21:10:58 |
+| 16 | [quinn-rs/quinn](https://github.com/quinn-rs/quinn) | 🔥 Async-friendly QUIC implementation in Rust | ⭐ 5390 | `hacktoberfest` `protocol` `quic` `rust` | 2026-12-19 02:13:00 |
+| 17 | [ArroyoSystems/arroyo](https://github.com/ArroyoSystems/arroyo) | 🔥 Distributed stream processing engine in Rust | ⭐ 5106 | `data` `data-stream-processing` `dev-tools` `infrastructure` `kafka` | 2026-12-16 19:29:18 |
+| 18 | [spacering-net/codeg](https://github.com/spacering-net/codeg) | 🔥 Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted serve… | ⭐ 5029 | `acp` `ade` `agent` `agy` `antigravity-cli` | 2026-12-19 02:55:22 |
+| 19 | [onsager-ai/kirzner](https://github.com/onsager-ai/kirzner) | 🔥 Article publishing platform that automatically distributes your articles to various media channels | ⭐ 3196 | `article` `article-publisher` `csdn` `docker` `media` | 2026-12-16 07:46:08 |
+| 20 | [Keats/jsonwebtoken](https://github.com/Keats/jsonwebtoken) | 🔥 JWT lib in rust | ⭐ 2115 | `jsonwebtoken` `jwt` `rust` | 2026-12-19 00:20:57 |
+| 21 | [tarka/xcp](https://github.com/tarka/xcp) | 🔥 An extended `cp` | ⭐ 939 | `command-line` `copy-files` `linux` `solid-state-disks` `sparse-files` | 2026-12-10 02:14:45 |
+| 22 | [NIyueeE/ds-free-api](https://github.com/NIyueeE/ds-free-api) | 🔥 DeepSeek网页端API代理，支持OpenAI与Anthropic兼容接口 | OpenAI & Anthropic compatible API proxy for DeepSeek web | ⭐ 887 | `api` `api-proxy` `claude-api` `deepseek-api` `freeapi` | 2026-12-17 16:52:39 |
+| 23 | [dontpanic92/OpenPAL3](https://github.com/dontpanic92/OpenPAL3) | 🔥 仙三开源版 - The efforts to create an open-source implementation of Chinese Paladin 3 | ⭐ 591 | `game` `game-engine` `open-source` `pal` `pal3` | 2026-12-15 13:42:28 |
+| 24 | [wuxiran/cc-pane](https://github.com/wuxiran/cc-pane) | 🔥 Desktop command center for parallel AI coding: run Claude Code, Codex, Gemini and other CLI agents side by side, orchestrate master/worker sessions, and follow… | ⭐ 570 | `ai-agents` `ai-coding` `claude-code` `codex` `coding-agents` | 2026-12-10 01:22:46 |
+| 25 | [glademiller/openapiv3](https://github.com/glademiller/openapiv3) | Rust Open API v3 Structs and Enums for easy deserialization with serde | ⭐ 204 |  | 2026-10-24 19:55:02 |
+| 26 | [Matthias247/futures-intrusive](https://github.com/Matthias247/futures-intrusive) | 🔥 Synchronization primitives for Futures and async/await based on intrusive collections | ⭐ 192 | `async` `async-await` `futures-rs` `multithreading` `rust` | 2026-11-22 13:32:03 |
+| 27 | [shaipe/china-areas](https://github.com/shaipe/china-areas) | 中华人民共和国行政区数据 | ⭐ 63 |  | 2025-11-16 03:26:20 |
+| 28 | [mydotey/scf](https://github.com/mydotey/scf) | SCF separates code from outer configuration. Make code use a property and not care where/how it is configured! | ⭐ 34 |  | 2025-10-09 23:17:06 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -270,65 +271,65 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 <a id="language-50-79-74-68-6f-6e"></a>
 
-## Python（174）
+## Python（175）
 
 > 当前按 Star 数量和更新时间展示前
 > 50 条，
-> 还有 124 条未在 README 中展开。
+> 还有 125 条未在 README 中展开。
 > [查看完整数据](./data.json)
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 🔥 A collective list of free APIs | ⭐ 505320 | `api` `apis` `dataset` `development` `free` | 2026-12-18 03:06:25 |
-| 2 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 🔥 :books: Freely available programming books | ⭐ 403945 | `books` `education` `hacktoberfest` `list` `resource` | 2026-12-18 03:05:52 |
-| 3 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 🔥 Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. | ⭐ 380716 | `design` `design-patterns` `design-system` `development` `interview` | 2026-12-18 03:06:45 |
-| 4 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 🔥 A feature-rich command-line audio/video downloader | ⭐ 216325 | `cli` `downloader` `python` `sponsorblock` `youtube-dl` | 2026-12-18 03:04:42 |
-| 5 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🔥 :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub. | ⭐ 196000 | `awesome` `github` `hellogithub` `python` | 2026-12-18 03:00:41 |
-| 6 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 🔥 Stable Diffusion web UI | ⭐ 165437 | `ai` `ai-art` `deep-learning` `diffusion` `gradio` | 2026-12-18 02:40:50 |
-| 7 | [langgenius/dify](https://github.com/langgenius/dify) | 🔥 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move… | ⭐ 163256 | `agent` `agentic-ai` `agentic-framework` `agentic-workflow` `ai` | 2026-12-18 03:01:44 |
-| 8 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 🔥 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | ⭐ 149591 | `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` | 2026-12-18 02:44:17 |
-| 9 | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 🔥 Command-line program to download videos from YouTube.com and other video sites | ⭐ 141797 |  | 2026-12-18 01:49:39 |
-| 10 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 🔥 Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualiza… | ⭐ 87180 | `ansible` `aws` `azure` `coding` `containers` | 2026-12-18 02:59:04 |
-| 11 | [fighting41love/funNLP](https://github.com/fighting41love/funNLP) | 🔥 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种… | ⭐ 85104 |  | 2026-12-18 03:05:15 |
-| 12 | [apache/superset](https://github.com/apache/superset) | 🔥 Apache Superset is a Data Visualization and Data Exploration Platform | ⭐ 76008 | `analytics` `apache` `apache-superset` `asf` `bi` | 2026-12-18 01:35:40 |
-| 13 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 🔥 The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3 | ⭐ 67225 | `chatbot` `chatbots` `chatgpt` `chatgpt-4` `chatgpt-api` | 2026-12-18 02:10:34 |
-| 14 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 🔥 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | ⭐ 61704 | `agent` `agent-memory` `ai-agent` `book` `coding-agent` | 2026-12-18 03:01:01 |
-| 15 | [deepfakes/faceswap](https://github.com/deepfakes/faceswap) | 🔥 Deepfakes Software For All | ⭐ 57644 | `deep-face-swap` `deep-learning` `deep-neural-networks` `deepface` `deepfakes` | 2026-12-18 01:47:47 |
-| 16 | [soimort/you-get](https://github.com/soimort/you-get) | 🔥 :arrow\_double\_down: Dumb downloader that scrapes the web | ⭐ 56833 |  | 2026-12-17 13:55:15 |
-| 17 | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | 🔥 A community-supported supercharged document management system: scan, index and archive all your documents | ⭐ 49417 | `ai` `angular` `archiving` `django` `dms` | 2026-12-18 02:26:33 |
-| 18 | [vnpy/vnpy](https://github.com/vnpy/vnpy) | 🔥 基于Python的开源量化交易平台开发框架 | ⭐ 46795 | `algotrading` `finance` `fintech` `investment` `python` | 2026-12-17 23:12:52 |
-| 19 | [ziishaned/learn-regex](https://github.com/ziishaned/learn-regex) | 🔥 Learn regex the easy way | ⭐ 46017 | `learn-regex` `regex` `regular-expression` | 2026-12-18 01:47:47 |
-| 20 | [wshobson/agents](https://github.com/wshobson/agents) | 🔥 Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapt… | ⭐ 43896 | `agent-skills` `agentic-ai` `ai-agents` `anthropic` `antigravity` | 2026-12-18 02:58:46 |
-| 21 | [frappe/erpnext](https://github.com/frappe/erpnext) | 🔥 Free and Open Source Enterprise Resource Planning (ERP) | ⭐ 42244 | `accounting` `asset-management` `crm` `distribution` `erp` | 2026-12-18 02:00:06 |
-| 22 | [chubin/cheat.sh](https://github.com/chubin/cheat.sh) | 🔥 the only cheat sheet you need | ⭐ 41925 | `cheatsheet` `cli` `command-line` `curl` `documentation` | 2026-12-18 01:32:31 |
-| 23 | [zai-org/ChatGLM-6B](https://github.com/zai-org/ChatGLM-6B) | 🔥 ChatGLM-6B: An Open Bilingual Dialogue Language Model | 开源双语对话语言模型 | ⭐ 40797 |  | 2026-12-17 21:09:51 |
-| 24 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 🔥 Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 | Langchain-Chatchat (formerly langchain-ChatGLM), local know… | ⭐ 38719 | `chatbot` `chatchat` `chatglm` `chatgpt` `embedding` | 2026-12-18 02:48:00 |
-| 25 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) | 🔥 A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | ⭐ 36758 | `honkai-star-rail` `mihomo` `python` `star-rail-api` | 2026-12-18 03:08:03 |
-| 26 | [hankcs/HanLP](https://github.com/hankcs/HanLP) | 🔥 中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理 | ⭐ 36556 | `dependency-parser` `hanlp` `named-entity-recognition` `natural-language-processing` `nlp` | 2026-12-18 02:59:55 |
-| 27 | [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | 🔥 JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to sec… | ⭐ 32155 | `ai` `bastion-host` `codex` `cyberark` `django` | 2026-12-18 01:28:48 |
-| 28 | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | 🔥 :kissing\_heart: 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装） | ⭐ 30673 | `dns` `github` `hosts` | 2026-12-18 02:53:37 |
-| 29 | [titanwings/distilly](https://github.com/titanwings/distilly) | 🔥 Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）. | ⭐ 27230 | `agent-skills` `agentic-ai` `ai-agent` `ai-agents` `ai-assistants` | 2026-12-18 02:56:38 |
-| 30 | [Vonng/ddia](https://github.com/Vonng/ddia) | 🔥 《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译 | ⭐ 24064 | `book` `database` `ddia` `distributed-systems` | 2026-12-18 02:25:59 |
-| 31 | [jhao104/proxy\_pool](https://github.com/jhao104/proxy_pool) | 🔥 Python ProxyPool for web spider | ⭐ 23833 | `crawler` `http` `proxy` `redis` `spider` | 2026-12-18 02:25:47 |
-| 32 | [Zeyi-Lin/HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) | 🔥 ⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。 | ⭐ 21859 | `cnn` `demo` `docker` `face-recognition` `fastapi` | 2026-12-17 18:24:04 |
-| 33 | [LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) | 🔥 🆓免费的 ChatGPT 镜像网站列表，持续更新。List of free ChatGPT mirror sites, continuously updated. | ⭐ 21434 | `awesome` `awesome-list` `chat` `chatgpt` `free` | 2026-12-18 00:24:09 |
-| 34 | [tanweai/pua](https://github.com/tanweai/pua) | 🔥 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。 一个agent使用的高能动性的skill。 Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (… | ⭐ 20010 | `agency` `agent` `pip` `pua` | 2026-12-18 02:24:24 |
-| 35 | [Jack-Cherish/python-spider](https://github.com/Jack-Cherish/python-spider) | 🔥 :rainbow:Python3网络爬虫实战：淘宝、京东、网易云、B站、12306、抖音、笔趣阁、漫画小说下载、音乐电影下载等 | ⭐ 19898 | `python` `python-spider` `python3` `webspider` | 2026-12-17 13:50:56 |
-| 36 | [lss233/kirara-ai](https://github.com/lss233/kirara-ai) | 🔥 🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 | | ⭐ 19519 | `bard` `bot` `chatglm-6b` `chatgpt` `deepseek` | 2026-12-18 02:30:13 |
-| 37 | [tgbot-collection/YYeTsBot](https://github.com/tgbot-collection/YYeTsBot) | 🔥 🎬 人人影视 机器人和网站，包含人人影视全部资源以及众多网友的网盘分享 | ⭐ 16369 | `bot` `movies` `telegram-bot` `tv-shows` `yyets` | 2026-12-18 01:08:50 |
-| 38 | [Kr1s77/awesome-python-login-model](https://github.com/Kr1s77/awesome-python-login-model) | 🔥 😮python模拟登陆一些大型网站，还有一些简单的爬虫，希望对你们有所帮助❤️，如果喜欢记得给个star哦🌟 | ⭐ 16223 | `163mail-login` `bilibili-login` `douban-spider` `facebook-login` `github-login` | 2026-12-18 01:35:46 |
-| 39 | [peach-mitao/peach](https://github.com/peach-mitao/peach) | 🔥 Peach: Local-first video metadata scraper and media manager. | ⭐ 16091 | `local-first` `media-library` `media-manager` `python` `react` | 2026-12-18 01:02:00 |
-| 40 | [cockpit-project/cockpit](https://github.com/cockpit-project/cockpit) | 🔥 Cockpit is a web-based graphical interface for servers. | ⭐ 15538 | `cockpit` `javascript` `linux-servers` | 2026-12-18 01:56:00 |
-| 41 | [OpenEthan/SMSBoom](https://github.com/OpenEthan/SMSBoom) | 🔥 SMSBoom - Deprecate: Due to judicial reasons, the repository has been suspended! | ⭐ 15032 | `deprecated` | 2026-12-17 15:40:29 |
-| 42 | [pjialin/py12306](https://github.com/pjialin/py12306) | 🔥 🚂 12306 购票助手，支持集群，多账号，多任务购票以及 Web 页面管理 | ⭐ 14974 |  | 2026-12-17 19:04:19 |
-| 43 | [youfou/wxpy](https://github.com/youfou/wxpy) | 🔥 微信机器人 / 可能是最优雅的微信个人号 API ✨✨ | ⭐ 14244 | `api` `wechat` `weixin` | 2026-12-18 01:52:07 |
-| 44 | [MorvanZhou/tutorials](https://github.com/MorvanZhou/tutorials) | 🔥 机器学习相关教程 | ⭐ 13122 | `machine-learning` `multiprocessing` `neural-network` `numpy` `python` | 2026-12-16 10:31:35 |
-| 45 | [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) | 🔥 A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback supp… | ⭐ 12884 |  | 2026-12-18 02:56:55 |
-| 46 | [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) | 🔥 NAS媒体库自动化管理工具 | ⭐ 12319 |  | 2026-12-18 03:00:00 |
+| 1 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 🔥 A collective list of free APIs | ⭐ 505413 | `api` `apis` `dataset` `development` `free` | 2026-12-19 02:54:49 |
+| 2 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 🔥 :books: Freely available programming books | ⭐ 403960 | `books` `education` `hacktoberfest` `list` `resource` | 2026-12-19 02:27:14 |
+| 3 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 🔥 Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. | ⭐ 380739 | `design` `design-patterns` `design-system` `development` `interview` | 2026-12-19 02:55:00 |
+| 4 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 🔥 A feature-rich command-line audio/video downloader | ⭐ 216556 | `cli` `downloader` `python` `sponsorblock` `youtube-dl` | 2026-12-19 02:57:32 |
+| 5 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🔥 :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub. | ⭐ 196250 | `awesome` `github` `hellogithub` `python` | 2026-12-19 03:00:15 |
+| 6 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 🔥 Stable Diffusion web UI | ⭐ 165422 | `ai` `ai-art` `deep-learning` `diffusion` `gradio` | 2026-12-19 02:10:57 |
+| 7 | [langgenius/dify](https://github.com/langgenius/dify) | 🔥 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move… | ⭐ 163306 | `agent` `agentic-ai` `agentic-framework` `agentic-workflow` `ai` | 2026-12-19 02:55:37 |
+| 8 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 🔥 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | ⭐ 149718 | `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` | 2026-12-19 02:55:10 |
+| 9 | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 🔥 Command-line program to download videos from YouTube.com and other video sites | ⭐ 141802 |  | 2026-12-19 02:39:24 |
+| 10 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 🔥 Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualiza… | ⭐ 87185 | `ansible` `aws` `azure` `coding` `containers` | 2026-12-18 21:28:27 |
+| 11 | [fighting41love/funNLP](https://github.com/fighting41love/funNLP) | 🔥 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种… | ⭐ 85116 |  | 2026-12-19 01:13:00 |
+| 12 | [apache/superset](https://github.com/apache/superset) | 🔥 Apache Superset is a Data Visualization and Data Exploration Platform | ⭐ 76017 | `analytics` `apache` `apache-superset` `asf` `bi` | 2026-12-18 21:07:05 |
+| 13 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 🔥 The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3 | ⭐ 67228 | `chatbot` `chatbots` `chatgpt` `chatgpt-4` `chatgpt-api` | 2026-12-19 02:08:46 |
+| 14 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 🔥 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | ⭐ 61756 | `agent` `agent-memory` `ai-agent` `book` `coding-agent` | 2026-12-19 03:00:13 |
+| 15 | [deepfakes/faceswap](https://github.com/deepfakes/faceswap) | 🔥 Deepfakes Software For All | ⭐ 57645 | `deep-face-swap` `deep-learning` `deep-neural-networks` `deepface` `deepfakes` | 2026-12-18 16:30:31 |
+| 16 | [soimort/you-get](https://github.com/soimort/you-get) | 🔥 :arrow\_double\_down: Dumb downloader that scrapes the web | ⭐ 56835 |  | 2026-12-18 13:53:45 |
+| 17 | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | 🔥 A community-supported supercharged document management system: scan, index and archive all your documents | ⭐ 49444 | `ai` `angular` `archiving` `django` `dms` | 2026-12-19 02:28:19 |
+| 18 | [vnpy/vnpy](https://github.com/vnpy/vnpy) | 🔥 基于Python的开源量化交易平台开发框架 | ⭐ 46802 | `algotrading` `finance` `fintech` `investment` `python` | 2026-12-19 02:25:32 |
+| 19 | [ziishaned/learn-regex](https://github.com/ziishaned/learn-regex) | 🔥 Learn regex the easy way | ⭐ 46016 | `learn-regex` `regex` `regular-expression` | 2026-12-19 01:36:53 |
+| 20 | [wshobson/agents](https://github.com/wshobson/agents) | 🔥 Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapt… | ⭐ 43927 | `agent-skills` `agentic-ai` `ai-agents` `anthropic` `antigravity` | 2026-12-19 02:46:08 |
+| 21 | [frappe/erpnext](https://github.com/frappe/erpnext) | 🔥 Free and Open Source Enterprise Resource Planning (ERP) | ⭐ 42265 | `accounting` `asset-management` `crm` `distribution` `erp` | 2026-12-19 02:37:57 |
+| 22 | [chubin/cheat.sh](https://github.com/chubin/cheat.sh) | 🔥 the only cheat sheet you need | ⭐ 41925 | `cheatsheet` `cli` `command-line` `curl` `documentation` | 2026-12-19 01:53:18 |
+| 23 | [zai-org/ChatGLM-6B](https://github.com/zai-org/ChatGLM-6B) | 🔥 ChatGLM-6B: An Open Bilingual Dialogue Language Model | 开源双语对话语言模型 | ⭐ 40796 |  | 2026-12-18 07:16:10 |
+| 24 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 🔥 Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 | Langchain-Chatchat (formerly langchain-ChatGLM), local know… | ⭐ 38719 | `chatbot` `chatchat` `chatglm` `chatgpt` `embedding` | 2026-12-19 02:11:50 |
+| 25 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) | 🔥 A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | ⭐ 36787 | `honkai-star-rail` `mihomo` `python` `star-rail-api` | 2026-12-19 02:14:47 |
+| 26 | [hankcs/HanLP](https://github.com/hankcs/HanLP) | 🔥 中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理 | ⭐ 36554 | `dependency-parser` `hanlp` `named-entity-recognition` `natural-language-processing` `nlp` | 2026-12-19 02:10:02 |
+| 27 | [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | 🔥 JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to sec… | ⭐ 32158 | `ai` `bastion-host` `codex` `cyberark` `django` | 2026-12-19 02:04:12 |
+| 28 | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | 🔥 :kissing\_heart: 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装） | ⭐ 30687 | `dns` `github` `hosts` | 2026-12-19 02:17:39 |
+| 29 | [titanwings/distilly](https://github.com/titanwings/distilly) | 🔥 Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）. | ⭐ 27234 | `agent-skills` `agentic-ai` `ai-agent` `ai-agents` `ai-assistants` | 2026-12-19 02:04:01 |
+| 30 | [Vonng/ddia](https://github.com/Vonng/ddia) | 🔥 《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译 | ⭐ 24061 | `book` `database` `ddia` `distributed-systems` | 2026-12-19 01:49:32 |
+| 31 | [jhao104/proxy\_pool](https://github.com/jhao104/proxy_pool) | 🔥 Python ProxyPool for web spider | ⭐ 23829 | `crawler` `http` `proxy` `redis` `spider` | 2026-12-19 01:46:57 |
+| 32 | [Zeyi-Lin/HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) | 🔥 ⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。 | ⭐ 21860 | `cnn` `demo` `docker` `face-recognition` `fastapi` | 2026-12-19 02:30:15 |
+| 33 | [LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) | 🔥 🆓免费的 ChatGPT 镜像网站列表，持续更新。List of free ChatGPT mirror sites, continuously updated. | ⭐ 21424 | `awesome` `awesome-list` `chat` `chatgpt` `free` | 2026-12-19 02:01:19 |
+| 34 | [tanweai/pua](https://github.com/tanweai/pua) | 🔥 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。 一个agent使用的高能动性的skill。 Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (… | ⭐ 20013 | `agency` `agent` `pip` `pua` | 2026-12-19 02:20:51 |
+| 35 | [Jack-Cherish/python-spider](https://github.com/Jack-Cherish/python-spider) | 🔥 :rainbow:Python3网络爬虫实战：淘宝、京东、网易云、B站、12306、抖音、笔趣阁、漫画小说下载、音乐电影下载等 | ⭐ 19900 | `python` `python-spider` `python3` `webspider` | 2026-12-18 14:23:38 |
+| 36 | [lss233/kirara-ai](https://github.com/lss233/kirara-ai) | 🔥 🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 | | ⭐ 19572 | `bard` `bot` `chatglm-6b` `chatgpt` `deepseek` | 2026-12-19 02:13:03 |
+| 37 | [tgbot-collection/YYeTsBot](https://github.com/tgbot-collection/YYeTsBot) | 🔥 🎬 人人影视 机器人和网站，包含人人影视全部资源以及众多网友的网盘分享 | ⭐ 16371 | `bot` `movies` `telegram-bot` `tv-shows` `yyets` | 2026-12-19 00:43:49 |
+| 38 | [Kr1s77/awesome-python-login-model](https://github.com/Kr1s77/awesome-python-login-model) | 🔥 😮python模拟登陆一些大型网站，还有一些简单的爬虫，希望对你们有所帮助❤️，如果喜欢记得给个star哦🌟 | ⭐ 16225 | `163mail-login` `bilibili-login` `douban-spider` `facebook-login` `github-login` | 2026-12-18 17:33:21 |
+| 39 | [peach-mitao/peach](https://github.com/peach-mitao/peach) | 🔥 Peach: Local-first video metadata scraper and media manager. | ⭐ 16099 | `local-first` `media-library` `media-manager` `python` `react` | 2026-12-19 00:45:58 |
+| 40 | [cockpit-project/cockpit](https://github.com/cockpit-project/cockpit) | 🔥 Cockpit is a web-based graphical interface for servers. | ⭐ 15539 | `cockpit` `javascript` `linux-servers` | 2026-12-18 18:26:22 |
+| 41 | [OpenEthan/SMSBoom](https://github.com/OpenEthan/SMSBoom) | 🔥 SMSBoom - Deprecate: Due to judicial reasons, the repository has been suspended! | ⭐ 15029 | `deprecated` | 2026-12-18 17:16:44 |
+| 42 | [pjialin/py12306](https://github.com/pjialin/py12306) | 🔥 🚂 12306 购票助手，支持集群，多账号，多任务购票以及 Web 页面管理 | ⭐ 14973 |  | 2026-12-18 08:27:20 |
+| 43 | [youfou/wxpy](https://github.com/youfou/wxpy) | 🔥 微信机器人 / 可能是最优雅的微信个人号 API ✨✨ | ⭐ 14243 | `api` `wechat` `weixin` | 2026-12-18 05:40:58 |
+| 44 | [MorvanZhou/tutorials](https://github.com/MorvanZhou/tutorials) | 🔥 机器学习相关教程 | ⭐ 13120 | `machine-learning` `multiprocessing` `neural-network` `numpy` `python` | 2026-12-18 03:15:14 |
+| 45 | [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) | 🔥 A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback supp… | ⭐ 12890 |  | 2026-12-18 15:50:25 |
+| 46 | [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) | 🔥 NAS媒体库自动化管理工具 | ⭐ 12323 |  | 2026-12-18 18:15:50 |
 | 47 | [coleifer/peewee](https://github.com/coleifer/peewee) | 🔥 a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio | ⭐ 12019 | `asyncio` `dank` `fastapi` `flask` `gametight` | 2026-12-17 14:14:01 |
 | 48 | [meolu/walle-web](https://github.com/meolu/walle-web) | 🔥 walle - 瓦力 Devops开源项目代码部署平台 | ⭐ 11970 | `cd` `deployer` `devops` `devops-tools` `git` | 2026-12-17 12:24:47 |
 | 49 | [pwxcoo/chinese-xinhua](https://github.com/pwxcoo/chinese-xinhua) | 🔥 :orange\_book: 中华新华字典数据库。包括歇后语，成语，词语，汉字。 | ⭐ 11841 | `chinese` `chinese-characters` `chinese-language` `chinese-nlp` `chinese-simplified` | 2026-12-18 02:12:00 |
-| 50 | [yutiansut/QUANTAXIS](https://github.com/yutiansut/QUANTAXIS) | 🔥 QUANTAXIS 支持任务调度 分布式部署的 股票/期货/期权 数据/回测/模拟/交易/可视化/多账户 纯本地量化解决方案 | ⭐ 11431 | `quant` | 2026-12-17 16:36:25 |
+| 50 | [yutiansut/QUANTAXIS](https://github.com/yutiansut/QUANTAXIS) | 🔥 QUANTAXIS 支持任务调度 分布式部署的 股票/期货/期权 数据/回测/模拟/交易/可视化/多账户 纯本地量化解决方案 | ⭐ 11435 | `quant` | 2026-12-18 22:09:09 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -345,56 +346,56 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🔥 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | ⭐ 215490 | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` | 2026-12-18 03:07:40 |
-| 2 | [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | 🔥 :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 | ⭐ 186709 | `algorithm` `computer-science` `cpp` `interview` `java` | 2026-12-18 02:46:44 |
-| 3 | [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 🔥 Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 | ⭐ 159910 | `agent` `ai` `context-engineering` `deepseek` `interview` | 2026-12-18 02:48:42 |
-| 4 | [airbnb/javascript](https://github.com/airbnb/javascript) | 🔥 JavaScript Style Guide | ⭐ 148015 | `arrow-functions` `es2015` `es2016` `es2017` `es2018` | 2026-12-18 03:07:14 |
-| 5 | [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 🔥 Coding articles to level up your development skills | ⭐ 129771 | `astro` `awesome-list` `css` `education` `es6-javascript` | 2026-12-18 02:10:07 |
-| 6 | [axios/axios](https://github.com/axios/axios) | 🔥 Promise based HTTP client for the browser and node.js | ⭐ 109463 | `hacktoberfest` `http-client` `javascript` `nodejs` `promise` | 2026-12-18 02:09:09 |
-| 7 | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | 🔥 The iconic SVG, font, and CSS toolkit | ⭐ 77085 | `css` `font` `fontawesome` `icons` `svg-icons` | 2026-12-17 18:20:46 |
-| 8 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | 🔥 JavaScript animation engine | ⭐ 76055 | `animation` `anime` `canvas` `css` `javascript` | 2026-12-18 02:10:26 |
-| 9 | [typicode/json-server](https://github.com/typicode/json-server) | 🔥 Get a full fake REST API with zero coding in less than 30 seconds (seriously) | ⭐ 75751 | `api` `fake` `frontend` `json` `mock` | 2026-12-17 09:36:37 |
-| 10 | [byoungd/up](https://github.com/byoungd/up) | 🔥 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。 | ⭐ 71531 | `ai-literacy` `chinese` `english-learning` `lifelong-learning` `open-education` | 2026-12-18 02:23:41 |
-| 11 | [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | 🔥 Official electron build of draw.io | ⭐ 64494 | `diagram-editor` `electron-app` `graphics` `javascript-applications` | 2026-12-18 02:58:16 |
-| 12 | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | 🔥 Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending. | ⭐ 60236 |  | 2026-12-18 00:11:35 |
-| 13 | [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) | 🔥 深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。 未完待续............ 如有意合作，联系scutjy2015@163.com 版权所有，违权… | ⭐ 57744 |  | 2026-12-17 14:30:29 |
-| 14 | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 🔥 PDF Reader in JavaScript | ⭐ 54296 |  | 2026-12-18 02:37:02 |
-| 15 | [prettier/prettier](https://github.com/prettier/prettier) | 🔥 Prettier is an opinionated code formatter. | ⭐ 52818 | `angular` `ast` `css` `flow` `formatter` | 2026-12-17 19:51:23 |
-| 16 | [Semantic-Org/Semantic-UI](https://github.com/Semantic-Org/Semantic-UI) | 🔥 Semantic is a UI component framework based around useful principles from natural language. | ⭐ 50974 | `button` `css-framework` `dropdown` `flexbox` `popup` | 2026-12-17 11:48:56 |
-| 17 | [iamkun/dayjs](https://github.com/iamkun/dayjs) | 🔥 ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API | ⭐ 48618 | `date` `date-formatting` `datetime` `dayjs` `moment` | 2026-12-17 02:45:24 |
-| 18 | [microsoft/monaco-editor](https://github.com/microsoft/monaco-editor) | 🔥 A browser based code editor | ⭐ 47066 | `browser` `editor` `monaco-editor` `typescript` `vscode` | 2026-12-17 19:51:50 |
-| 19 | [GitSquared/edex-ui](https://github.com/GitSquared/edex-ui) | 🔥 A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support. | ⭐ 45032 | `desktop` `edex-ui` `electron` `linux` `macos` | 2026-12-17 04:35:41 |
-| 20 | [NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider) | 🔥 A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。 | ⭐ 44844 | `batch-processing` `batch-script` `code-free` `crawler` `data-collection` | 2026-12-18 02:32:12 |
-| 21 | [dcloudio/uni-app](https://github.com/dcloudio/uni-app) | 🔥 A cross-platform framework using Vue.js | ⭐ 41703 | `android` `cross-platform` `crossplatform` `hbuilderx` `ios` | 2026-12-17 12:07:34 |
+| 1 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🔥 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | ⭐ 216077 | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` | 2026-12-19 02:59:06 |
+| 2 | [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | 🔥 :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 | ⭐ 186712 | `algorithm` `computer-science` `cpp` `interview` `java` | 2026-12-19 02:15:39 |
+| 3 | [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 🔥 Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 | ⭐ 159919 | `agent` `ai` `context-engineering` `deepseek` `interview` | 2026-12-19 02:38:30 |
+| 4 | [airbnb/javascript](https://github.com/airbnb/javascript) | 🔥 JavaScript Style Guide | ⭐ 148010 | `arrow-functions` `es2015` `es2016` `es2017` `es2018` | 2026-12-18 21:23:08 |
+| 5 | [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 🔥 Coding articles to level up your development skills | ⭐ 129780 | `astro` `awesome-list` `css` `education` `es6-javascript` | 2026-12-18 20:34:27 |
+| 6 | [axios/axios](https://github.com/axios/axios) | 🔥 Promise based HTTP client for the browser and node.js | ⭐ 109496 | `hacktoberfest` `http-client` `javascript` `nodejs` `promise` | 2026-12-19 02:47:10 |
+| 7 | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | 🔥 The iconic SVG, font, and CSS toolkit | ⭐ 77090 | `css` `font` `fontawesome` `icons` `svg-icons` | 2026-12-19 02:51:32 |
+| 8 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | 🔥 JavaScript animation engine | ⭐ 76131 | `animation` `anime` `canvas` `css` `javascript` | 2026-12-19 02:42:15 |
+| 9 | [typicode/json-server](https://github.com/typicode/json-server) | 🔥 Get a full fake REST API with zero coding in less than 30 seconds (seriously) | ⭐ 75752 | `api` `fake` `frontend` `json` `mock` | 2026-12-18 22:49:42 |
+| 10 | [byoungd/up](https://github.com/byoungd/up) | 🔥 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。 | ⭐ 71551 | `ai-literacy` `chinese` `english-learning` `lifelong-learning` `open-education` | 2026-12-19 02:15:50 |
+| 11 | [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | 🔥 Official electron build of draw.io | ⭐ 64513 | `diagram-editor` `electron-app` `graphics` `javascript-applications` | 2026-12-19 02:59:18 |
+| 12 | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | 🔥 Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending. | ⭐ 60234 |  | 2026-12-18 19:04:41 |
+| 13 | [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) | 🔥 深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。 未完待续............ 如有意合作，联系scutjy2015@163.com 版权所有，违权… | ⭐ 57743 |  | 2026-12-19 00:43:05 |
+| 14 | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 🔥 PDF Reader in JavaScript | ⭐ 54297 |  | 2026-12-19 02:29:59 |
+| 15 | [prettier/prettier](https://github.com/prettier/prettier) | 🔥 Prettier is an opinionated code formatter. | ⭐ 52820 | `angular` `ast` `css` `flow` `formatter` | 2026-12-19 02:17:16 |
+| 16 | [Semantic-Org/Semantic-UI](https://github.com/Semantic-Org/Semantic-UI) | 🔥 Semantic is a UI component framework based around useful principles from natural language. | ⭐ 50974 | `button` `css-framework` `dropdown` `flexbox` `popup` | 2026-12-18 20:49:16 |
+| 17 | [iamkun/dayjs](https://github.com/iamkun/dayjs) | 🔥 ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API | ⭐ 48618 | `date` `date-formatting` `datetime` `dayjs` `moment` | 2026-12-18 15:49:00 |
+| 18 | [microsoft/monaco-editor](https://github.com/microsoft/monaco-editor) | 🔥 A browser based code editor | ⭐ 47071 | `browser` `editor` `monaco-editor` `typescript` `vscode` | 2026-12-19 00:08:30 |
+| 19 | [GitSquared/edex-ui](https://github.com/GitSquared/edex-ui) | 🔥 A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support. | ⭐ 45029 | `desktop` `edex-ui` `electron` `linux` `macos` | 2026-12-19 02:58:47 |
+| 20 | [NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider) | 🔥 A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。 | ⭐ 44846 | `batch-processing` `batch-script` `code-free` `crawler` `data-collection` | 2026-12-19 02:09:37 |
+| 21 | [dcloudio/uni-app](https://github.com/dcloudio/uni-app) | 🔥 A cross-platform framework using Vue.js | ⭐ 41701 | `android` `cross-platform` `crossplatform` `hbuilderx` `ios` | 2026-12-18 13:39:43 |
 | 22 | [yarnpkg/yarn](https://github.com/yarnpkg/yarn) | 🔥 The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry | ⭐ 41451 | `javascript` `npm` `package-manager` `yarn` | 2026-12-17 19:06:32 |
-| 23 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 🔥 Docker container for managing Nginx proxy hosts with a simple, powerful interface | ⭐ 35065 | `nginx` `nginx-proxy` | 2026-12-18 00:23:59 |
-| 24 | [qishibo/AnotherRedisDesktopManager](https://github.com/qishibo/AnotherRedisDesktopManager) | 🔥 🚀🚀🚀A faster, better and more stable Redis desktop manager \[GUI client], compatible with Linux, Windows, Mac. | ⭐ 34879 | `redis` `redis-client` `redis-cluster` `redis-desktop-manager` `redis-gui` | 2026-12-18 02:31:52 |
-| 25 | [zenorocha/clipboard.js](https://github.com/zenorocha/clipboard.js) | 🔥 :scissors: Modern copy to clipboard. No Flash. Just 3kb gzipped :clipboard: | ⭐ 34061 | `clipboard` `javascript` | 2026-12-18 03:06:47 |
-| 26 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | 🔥 Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ | ⭐ 33127 |  | 2026-12-18 02:32:23 |
-| 27 | [ascoders/weekly](https://github.com/ascoders/weekly) | 🔥 前端精读周刊。帮你理解最前沿、实用的技术。 | ⭐ 31721 | `awesome` `frontend` `weekly` | 2026-12-18 00:39:49 |
-| 28 | [layui/layui](https://github.com/layui/layui) | 🔥 一套遵循浏览器原生态开发模式的 Web UI 组件库。 | ⭐ 30601 | `component-library` `css` `html` `javascript` `layui` | 2026-12-17 08:36:09 |
-| 29 | [VincentGarreau/particles.js](https://github.com/VincentGarreau/particles.js) | 🔥 A lightweight JavaScript library for creating particles | ⭐ 30165 |  | 2026-12-17 07:24:45 |
-| 30 | [vuejs/vue-cli](https://github.com/vuejs/vue-cli) | 🔥 🛠️ webpack-based tooling for Vue.js Development | ⭐ 29470 |  | 2026-12-17 15:55:29 |
-| 31 | [koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader) | 🔥 A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web | ⭐ 29213 | `book` `cb7` `cbr` `cbt` `cbz` | 2026-12-18 02:52:14 |
-| 32 | [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui) | 🔥 Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API. | ⭐ 29114 | `hacktoberfest` `oas` `open-source` `openapi` `openapi-specification` | 2026-12-17 18:49:03 |
-| 33 | [blackmatrix7/ios\_rule\_script](https://github.com/blackmatrix7/ios_rule_script) | 🔥 分流规则、重写写规则及脚本。 | ⭐ 28796 |  | 2026-12-18 02:52:54 |
-| 34 | [Z-Siqi/Clash-for-Windows\_Chinese](https://github.com/Z-Siqi/Clash-for-Windows_Chinese) | 🔥 Clash for Windows 的前汉化版. 现在提供 Clash for Windows 的改进版本, 这包括 Mihomo 核心替换, AnyTLS 等现代协议兼容 | ⭐ 28695 | `anytls` `chinese-localization` `clash` `hysteria2` `mihomo` | 2026-12-17 16:24:45 |
-| 35 | [vernesong/OpenClash](https://github.com/vernesong/OpenClash) | 🔥 A Clash Client For OpenWrt | ⭐ 28581 | `clash` `luci` `mihomo` `openclash` `openwrt` | 2026-12-18 01:59:15 |
+| 23 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 🔥 Docker container for managing Nginx proxy hosts with a simple, powerful interface | ⭐ 35073 | `nginx` `nginx-proxy` | 2026-12-19 01:13:58 |
+| 24 | [qishibo/AnotherRedisDesktopManager](https://github.com/qishibo/AnotherRedisDesktopManager) | 🔥 🚀🚀🚀A faster, better and more stable Redis desktop manager \[GUI client], compatible with Linux, Windows, Mac. | ⭐ 34884 | `redis` `redis-client` `redis-cluster` `redis-desktop-manager` `redis-gui` | 2026-12-19 02:27:38 |
+| 25 | [zenorocha/clipboard.js](https://github.com/zenorocha/clipboard.js) | 🔥 :scissors: Modern copy to clipboard. No Flash. Just 3kb gzipped :clipboard: | ⭐ 34060 | `clipboard` `javascript` | 2026-12-18 16:55:48 |
+| 26 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | 🔥 Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ | ⭐ 33171 |  | 2026-12-19 02:30:35 |
+| 27 | [ascoders/weekly](https://github.com/ascoders/weekly) | 🔥 前端精读周刊。帮你理解最前沿、实用的技术。 | ⭐ 31723 | `awesome` `frontend` `weekly` | 2026-12-18 13:43:45 |
+| 28 | [layui/layui](https://github.com/layui/layui) | 🔥 一套遵循浏览器原生态开发模式的 Web UI 组件库。 | ⭐ 30600 | `component-library` `css` `html` `javascript` `layui` | 2026-12-19 01:31:39 |
+| 29 | [VincentGarreau/particles.js](https://github.com/VincentGarreau/particles.js) | 🔥 A lightweight JavaScript library for creating particles | ⭐ 30164 |  | 2026-12-19 02:10:48 |
+| 30 | [vuejs/vue-cli](https://github.com/vuejs/vue-cli) | 🔥 🛠️ webpack-based tooling for Vue.js Development | ⭐ 29470 |  | 2026-12-18 11:27:10 |
+| 31 | [koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader) | 🔥 A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web | ⭐ 29220 | `book` `cb7` `cbr` `cbt` `cbz` | 2026-12-18 23:22:25 |
+| 32 | [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui) | 🔥 Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API. | ⭐ 29112 | `hacktoberfest` `oas` `open-source` `openapi` `openapi-specification` | 2026-12-18 18:18:07 |
+| 33 | [blackmatrix7/ios\_rule\_script](https://github.com/blackmatrix7/ios_rule_script) | 🔥 分流规则、重写写规则及脚本。 | ⭐ 28796 |  | 2026-12-19 02:22:44 |
+| 34 | [Z-Siqi/Clash-for-Windows\_Chinese](https://github.com/Z-Siqi/Clash-for-Windows_Chinese) | 🔥 Clash for Windows 的前汉化版. 现在提供 Clash for Windows 的改进版本, 这包括 Mihomo 核心替换, AnyTLS 等现代协议兼容 | ⭐ 28696 | `anytls` `chinese-localization` `clash` `hysteria2` `mihomo` | 2026-12-19 01:52:40 |
+| 35 | [vernesong/OpenClash](https://github.com/vernesong/OpenClash) | 🔥 A Clash Client For OpenWrt | ⭐ 28591 | `clash` `luci` `mihomo` `openclash` `openwrt` | 2026-12-18 22:43:02 |
 | 36 | [YMFE/yapi](https://github.com/YMFE/yapi) | 🔥 YApi 是一个可本地部署的、打通前后端及QA的、可视化的接口管理平台 | ⭐ 27671 | `api` `api-management` `api-manager` `api-test` | 2026-12-17 02:41:27 |
-| 37 | [badges/shields](https://github.com/badges/shields) | 🔥 Concise, consistent, and legible badges in SVG and raster format | ⭐ 27531 | `badge` `badge-maker` `github` `metadata` `status` | 2026-12-18 01:48:13 |
+| 37 | [badges/shields](https://github.com/badges/shields) | 🔥 Concise, consistent, and legible badges in SVG and raster format | ⭐ 27532 | `badge` `badge-maker` `github` `metadata` `status` | 2026-12-18 20:49:35 |
 | 38 | [codemirror/codemirror5](https://github.com/codemirror/codemirror5) | 🔥 In-browser code editor (version 5, legacy) | ⭐ 27168 |  | 2026-12-17 16:21:28 |
 | 39 | [winstonjs/winston](https://github.com/winstonjs/winston) | 🔥 A logger for just about everything. | ⭐ 24516 |  | 2026-12-17 02:48:38 |
-| 40 | [vercel/pkg](https://github.com/vercel/pkg) | 🔥 Package your Node.js project into an executable | ⭐ 24280 | `binaries` `cli` `compiler` `nodejs` | 2026-12-17 02:44:40 |
-| 41 | [shimohq/chinese-programmer-wrong-pronunciation](https://github.com/shimohq/chinese-programmer-wrong-pronunciation) | 🔥 中国程序员容易发音错误的单词 | ⭐ 23384 | `chinese-programmers` `documentation` `pronunciation` `spelling` | 2026-12-17 16:16:05 |
+| 40 | [vercel/pkg](https://github.com/vercel/pkg) | 🔥 Package your Node.js project into an executable | ⭐ 24279 | `binaries` `cli` `compiler` `nodejs` | 2026-12-18 19:55:59 |
+| 41 | [shimohq/chinese-programmer-wrong-pronunciation](https://github.com/shimohq/chinese-programmer-wrong-pronunciation) | 🔥 中国程序员容易发音错误的单词 | ⭐ 23385 | `chinese-programmers` `documentation` `pronunciation` `spelling` | 2026-12-18 12:42:13 |
 | 42 | [ovity/octotree](https://github.com/ovity/octotree) | 🔥 GitHub on steroids | ⭐ 23343 | `browser-extension` `chrome` `code-files` `code-review` `edge` | 2026-12-17 20:56:05 |
-| 43 | [vuejs/vuepress](https://github.com/vuejs/vuepress) | 🔥 📝 Minimalistic Vue-powered static site generator | ⭐ 22711 | `blog-engine` `docs-generator` `seo` `static-site-generator` `vue` | 2026-12-17 00:54:04 |
+| 43 | [vuejs/vuepress](https://github.com/vuejs/vuepress) | 🔥 📝 Minimalistic Vue-powered static site generator | ⭐ 22710 | `blog-engine` `docs-generator` `seo` `static-site-generator` `vue` | 2026-12-18 05:02:13 |
 | 44 | [Tencent/wepy](https://github.com/Tencent/wepy) | 🔥 小程序组件化开发框架 - 已归档 | ⭐ 22487 | `weapp` `wepy` | 2026-12-17 07:58:42 |
 | 45 | [EastWorld/wechat-app-mall](https://github.com/EastWorld/wechat-app-mall) | 🔥 微信小程序商城，微信小程序微店 | ⭐ 21976 |  | 2026-12-17 00:00:12 |
-| 46 | [modood/Administrative-divisions-of-China](https://github.com/modood/Administrative-divisions-of-China) | 🔥 中华人民共和国行政区划：省级（省份）、 地级（城市）、 县级（区县）、 乡级（乡镇街道）、 村级（村委会居委会） ，中国省市区镇村二级三级四级五级联动地址数据。 | ⭐ 21036 | `address` `administrative-divisions` `area` `china` `city` | 2026-12-17 19:57:56 |
-| 47 | [chokcoco/iCSS](https://github.com/chokcoco/iCSS) | 🔥 不止于 CSS | ⭐ 20602 | `css` `css3` | 2026-12-16 07:48:48 |
+| 46 | [modood/Administrative-divisions-of-China](https://github.com/modood/Administrative-divisions-of-China) | 🔥 中华人民共和国行政区划：省级（省份）、 地级（城市）、 县级（区县）、 乡级（乡镇街道）、 村级（村委会居委会） ，中国省市区镇村二级三级四级五级联动地址数据。 | ⭐ 21036 | `address` `administrative-divisions` `area` `china` `city` | 2026-12-18 11:36:09 |
+| 47 | [chokcoco/iCSS](https://github.com/chokcoco/iCSS) | 🔥 不止于 CSS | ⭐ 20601 | `css` `css3` | 2026-12-18 15:36:35 |
 | 48 | [SortableJS/Vue.Draggable](https://github.com/SortableJS/Vue.Draggable) | 🔥 Vue drag-and-drop component based on Sortable.js | ⭐ 20522 | `component` `drag-and-drop` `vue` | 2026-12-16 23:26:04 |
 | 49 | [Meituan-Dianping/mpvue](https://github.com/Meituan-Dianping/mpvue) | 🔥 基于 Vue.js 的小程序开发框架，从底层支持 Vue.js 语法和构建工具体系。 | ⭐ 20186 | `mini` `mpvue` `vue` `weapp` `wxmp` | 2026-12-17 06:04:43 |
-| 50 | [nuysoft/Mock](https://github.com/nuysoft/Mock) | 🔥 A simulation data generator | ⭐ 19539 |  | 2026-12-17 04:49:27 |
+| 50 | [nuysoft/Mock](https://github.com/nuysoft/Mock) | 🔥 A simulation data generator | ⭐ 19537 |  | 2026-12-19 01:12:20 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -411,54 +412,54 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 🔥 😎 Awesome lists about all kinds of interesting topics \[NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | ⭐ 554369 | `awesome` `awesome-list` `lists` `resources` `unicorns` | 2026-12-18 03:08:15 |
-| 2 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 🔥 A complete computer science study plan to become a software engineer. | ⭐ 365843 | `algorithm` `algorithms` `coding-interview` `coding-interviews` `computer-science` | 2026-12-18 02:34:36 |
-| 3 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 🔥 Repo for counting stars and contributing. Press F to pay respect to glorious developers. | ⭐ 277212 |  | 2026-12-18 02:33:59 |
-| 4 | [github/gitignore](https://github.com/github/gitignore) | 🔥 A collection of useful .gitignore templates | ⭐ 176563 | `git` `gitignore` | 2026-12-18 01:49:40 |
-| 5 | [justjavac/free-programming-books-zh\_CN](https://github.com/justjavac/free-programming-books-zh_CN) | 🔥 :books: 免费的计算机编程类中文书籍，欢迎投稿 | ⭐ 119850 | `android` `angular` `books` `free` `ios` | 2026-12-17 19:26:03 |
-| 6 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 🔥 科技爱好者周刊，每周五发布 | ⭐ 110393 |  | 2026-12-18 02:58:22 |
-| 7 | [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | 🔥 :zap: Delightful Node.js packages and resources \[BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY] | ⭐ 67835 | `awesome` `awesome-list` `javascript` `list` `node` | 2026-12-17 22:47:27 |
-| 8 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 🔥 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | ⭐ 62771 | `china` `indie` `indie-developer` | 2026-12-18 02:46:16 |
-| 9 | [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | 🔥 A list of cool features of Git and GitHub. | ⭐ 61039 | `awesome` `awesome-list` `git` `github` `list` | 2026-12-18 02:34:08 |
-| 10 | [xingshaocheng/architect-awesome](https://github.com/xingshaocheng/architect-awesome) | 🔥 后端架构师技术图谱 | ⭐ 60811 |  | 2026-12-17 16:30:01 |
-| 11 | [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) | 🔥 A curated list of awesome Android UI/UX libraries | ⭐ 58996 | `android` `awesome` `ui` | 2026-12-18 01:46:43 |
-| 12 | [ngosang/trackerslist](https://github.com/ngosang/trackerslist) | 🔥 Updated list of public BitTorrent trackers | ⭐ 56032 | `bittorrent` `bittorrent-tracker` `bittorrent-trackers` `http` `list` | 2026-12-18 01:35:47 |
-| 13 | [akullpp/awesome-java](https://github.com/akullpp/awesome-java) | 🔥 A curated list of awesome frameworks, libraries and software for the Java programming language. | ⭐ 49798 | `awesome` `awesome-list` | 2026-12-18 02:52:05 |
-| 14 | [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | 🔥 坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub. | ⭐ 48710 | `ai` `algorithms-and-data-structures` `backend` `developer-tools` `development` | 2026-12-18 01:37:22 |
-| 15 | [AobingJava/JavaFamily](https://github.com/AobingJava/JavaFamily) | 🔥 【Java面试+Java学习指南】 一份涵盖大部分Java程序员所需要掌握的核心知识。 | ⭐ 36953 | `interview` `java` `java8` `jvm` `mysql` | 2026-12-18 01:46:25 |
-| 16 | [formulahendry/955.WLB](https://github.com/formulahendry/955.WLB) | 🔥 955 不加班的公司名单 - 工作 955，work–life balance (工作与生活的平衡) | ⭐ 36457 |  | 2026-12-17 16:28:03 |
-| 17 | [SheetJS/sheetjs](https://github.com/SheetJS/sheetjs) | 🔥 📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs | ⭐ 36337 | `angular` `bun` `csv` `data` `database` | 2026-12-17 19:47:46 |
-| 18 | [linexjlin/GPTs](https://github.com/linexjlin/GPTs) | 🔥 leaked prompts of GPTs | ⭐ 32001 |  | 2026-12-17 18:04:08 |
-| 19 | [Binaryify/NeteaseCloudMusicApi](https://github.com/Binaryify/NeteaseCloudMusicApi) | 🔥 网易云音乐 Node.js API service | ⭐ 30208 | `api` `apis` `cloudmusic` `javascript` `neteasecloud` | 2026-12-17 11:18:38 |
-| 20 | [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | 🔥 🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。 | ⭐ 29785 | `adblock` `adguard` `anticensorship` `chinalist` `clash` | 2026-12-18 02:53:55 |
-| 21 | [ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) | 🔥 A complete daily plan for studying to become a machine learning engineer. | ⭐ 28896 | `artificial-intelligence` `deep-learning` `machine-learning` `machine-learning-algorithms` `software-engineer` | 2026-12-17 23:38:42 |
-| 22 | [qianguyihao/Web](https://github.com/qianguyihao/Web) | 🔥 千古前端图文教程，超详细的前端入门到进阶知识库。从零开始学前端，做一名精致优雅的前端工程师。 | ⭐ 28656 | `css` `front-end` `html` `javascript` | 2026-12-17 22:37:35 |
-| 23 | [AZeC4/TelegramGroup](https://github.com/AZeC4/TelegramGroup) | 🔥 2026最新悄咪咪收集的10000+个Telegram群合集，附全网最有趣好用的机器人BOT🤖【dianbaodaohang.com】 | ⭐ 25447 | `telegram` `telegram-api` `telegram-bot` `telegram-bot-api` `telegram-bots` | 2026-12-18 02:57:41 |
-| 24 | [lensapp/lens](https://github.com/lensapp/lens) | 🔥 Lens - The way the world runs Kubernetes | ⭐ 23240 | `cloud-native` `containers` `devops` `kubernetes` `kubernetes-dashboard` | 2026-12-18 00:14:21 |
+| 1 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 🔥 😎 Awesome lists about all kinds of interesting topics \[NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | ⭐ 554827 | `awesome` `awesome-list` `lists` `resources` `unicorns` | 2026-12-19 02:58:31 |
+| 2 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 🔥 A complete computer science study plan to become a software engineer. | ⭐ 365847 | `algorithm` `algorithms` `coding-interview` `coding-interviews` `computer-science` | 2026-12-19 02:57:46 |
+| 3 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 🔥 Repo for counting stars and contributing. Press F to pay respect to glorious developers. | ⭐ 277203 |  | 2026-12-19 02:54:52 |
+| 4 | [github/gitignore](https://github.com/github/gitignore) | 🔥 A collection of useful .gitignore templates | ⭐ 176532 | `git` `gitignore` | 2026-12-19 02:26:23 |
+| 5 | [justjavac/free-programming-books-zh\_CN](https://github.com/justjavac/free-programming-books-zh_CN) | 🔥 :books: 免费的计算机编程类中文书籍，欢迎投稿 | ⭐ 119853 | `android` `angular` `books` `free` `ios` | 2026-12-18 20:25:21 |
+| 6 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 🔥 科技爱好者周刊，每周五发布 | ⭐ 110491 |  | 2026-12-19 02:58:53 |
+| 7 | [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | 🔥 :zap: Delightful Node.js packages and resources \[BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY] | ⭐ 67847 | `awesome` `awesome-list` `javascript` `list` `node` | 2026-12-19 01:50:27 |
+| 8 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 🔥 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | ⭐ 62807 | `china` `indie` `indie-developer` | 2026-12-19 01:03:33 |
+| 9 | [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | 🔥 A list of cool features of Git and GitHub. | ⭐ 61065 | `awesome` `awesome-list` `git` `github` `list` | 2026-12-19 02:35:07 |
+| 10 | [xingshaocheng/architect-awesome](https://github.com/xingshaocheng/architect-awesome) | 🔥 后端架构师技术图谱 | ⭐ 60809 |  | 2026-12-19 01:32:23 |
+| 11 | [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) | 🔥 A curated list of awesome Android UI/UX libraries | ⭐ 59019 | `android` `awesome` `ui` | 2026-12-19 01:56:40 |
+| 12 | [ngosang/trackerslist](https://github.com/ngosang/trackerslist) | 🔥 Updated list of public BitTorrent trackers | ⭐ 56037 | `bittorrent` `bittorrent-tracker` `bittorrent-trackers` `http` `list` | 2026-12-19 00:38:15 |
+| 13 | [akullpp/awesome-java](https://github.com/akullpp/awesome-java) | 🔥 A curated list of awesome frameworks, libraries and software for the Java programming language. | ⭐ 49808 | `awesome` `awesome-list` | 2026-12-19 01:54:44 |
+| 14 | [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | 🔥 坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub. | ⭐ 48715 | `ai` `algorithms-and-data-structures` `backend` `developer-tools` `development` | 2026-12-18 23:42:20 |
+| 15 | [AobingJava/JavaFamily](https://github.com/AobingJava/JavaFamily) | 🔥 【Java面试+Java学习指南】 一份涵盖大部分Java程序员所需要掌握的核心知识。 | ⭐ 36951 | `interview` `java` `java8` `jvm` `mysql` | 2026-12-18 07:57:18 |
+| 16 | [formulahendry/955.WLB](https://github.com/formulahendry/955.WLB) | 🔥 955 不加班的公司名单 - 工作 955，work–life balance (工作与生活的平衡) | ⭐ 36456 |  | 2026-12-18 16:35:29 |
+| 17 | [SheetJS/sheetjs](https://github.com/SheetJS/sheetjs) | 🔥 📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs | ⭐ 36338 | `angular` `bun` `csv` `data` `database` | 2026-12-18 15:28:35 |
+| 18 | [linexjlin/GPTs](https://github.com/linexjlin/GPTs) | 🔥 leaked prompts of GPTs | ⭐ 32001 |  | 2026-12-18 20:49:14 |
+| 19 | [Binaryify/NeteaseCloudMusicApi](https://github.com/Binaryify/NeteaseCloudMusicApi) | 🔥 网易云音乐 Node.js API service | ⭐ 30209 | `api` `apis` `cloudmusic` `javascript` `neteasecloud` | 2026-12-18 15:50:22 |
+| 20 | [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | 🔥 🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。 | ⭐ 29800 | `adblock` `adguard` `anticensorship` `chinalist` `clash` | 2026-12-18 22:27:18 |
+| 21 | [ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) | 🔥 A complete daily plan for studying to become a machine learning engineer. | ⭐ 28895 | `artificial-intelligence` `deep-learning` `machine-learning` `machine-learning-algorithms` `software-engineer` | 2026-12-19 00:51:49 |
+| 22 | [qianguyihao/Web](https://github.com/qianguyihao/Web) | 🔥 千古前端图文教程，超详细的前端入门到进阶知识库。从零开始学前端，做一名精致优雅的前端工程师。 | ⭐ 28657 | `css` `front-end` `html` `javascript` | 2026-12-18 07:38:24 |
+| 23 | [AZeC4/TelegramGroup](https://github.com/AZeC4/TelegramGroup) | 🔥 2026最新悄咪咪收集的10000+个Telegram群合集，附全网最有趣好用的机器人BOT🤖【dianbaodaohang.com】 | ⭐ 25474 | `telegram` `telegram-api` `telegram-bot` `telegram-bot-api` `telegram-bots` | 2026-12-19 02:40:11 |
+| 24 | [lensapp/lens](https://github.com/lensapp/lens) | 🔥 Lens - The way the world runs Kubernetes | ⭐ 23243 | `cloud-native` `containers` `devops` `kubernetes` `kubernetes-dashboard` | 2026-12-18 15:02:39 |
 | 25 | [judasn/IntelliJ-IDEA-Tutorial](https://github.com/judasn/IntelliJ-IDEA-Tutorial) | 🔥 IntelliJ IDEA 简体中文专题教程 | ⭐ 21995 | `android-studio` `clion` `datagrip` `gogland` `intellij` | 2026-12-17 06:19:28 |
-| 26 | [zijie0/HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization) | 🔥 健康学习到150岁 - 人体系统调优不完全指南 | ⭐ 21950 |  | 2026-12-18 01:50:10 |
-| 27 | [quozd/awesome-dotnet](https://github.com/quozd/awesome-dotnet) | 🔥 A collection of awesome .NET libraries, tools, frameworks and software | ⭐ 21774 | `awesome` `awesome-list` `clr` `csharp` `dotnet` | 2026-12-18 02:05:50 |
-| 28 | [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 🔥 🦄 🎃 👻 V2Ray 路由规则文件加强版，可代替 V2Ray 官方 geoip.dat 和 geosite.dat，适用于 V2Ray、Xray-core、mihomo(Clash-Meta)、hysteria、Trojan-Go 和 leaf。Enhanced edition of V2Ray rules … | ⭐ 21241 | `adblock` `adguard` `anticensorship` `chinalist` `dnsmasq` | 2026-12-17 23:10:03 |
+| 26 | [zijie0/HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization) | 🔥 健康学习到150岁 - 人体系统调优不完全指南 | ⭐ 21952 |  | 2026-12-18 11:21:48 |
+| 27 | [quozd/awesome-dotnet](https://github.com/quozd/awesome-dotnet) | 🔥 A collection of awesome .NET libraries, tools, frameworks and software | ⭐ 21777 | `awesome` `awesome-list` `clr` `csharp` `dotnet` | 2026-12-18 21:25:27 |
+| 28 | [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 🔥 🦄 🎃 👻 V2Ray 路由规则文件加强版，可代替 V2Ray 官方 geoip.dat 和 geosite.dat，适用于 V2Ray、Xray-core、mihomo(Clash-Meta)、hysteria、Trojan-Go 和 leaf。Enhanced edition of V2Ray rules … | ⭐ 21250 | `adblock` `adguard` `anticensorship` `chinalist` `dnsmasq` | 2026-12-19 01:05:21 |
 | 29 | [FallibleInc/security-guide-for-developers](https://github.com/FallibleInc/security-guide-for-developers) | 🔥 Security Guide for Developers | ⭐ 21110 | `api` `books` `security` `security-book` `security-checklist` | 2026-12-17 19:14:26 |
-| 30 | [programthink/books](https://github.com/programthink/books) | 🔥 【编程随想】收藏的电子书清单（多个学科，含下载链接） | ⭐ 20577 |  | 2026-12-18 02:38:05 |
-| 31 | [MoienTajik/AspNetCore-Developer-Roadmap](https://github.com/MoienTajik/AspNetCore-Developer-Roadmap) | 🔥 Roadmap to becoming an ASP.NET Core developer in 2026 | ⭐ 19675 | `asp-net-core` `aspnet-core` `aspnetcore` `blazor` `csharp` | 2026-12-16 15:30:29 |
-| 32 | [bmorelli25/Become-A-Full-Stack-Web-Developer](https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer) | 🔥 Free resources for learning Full Stack Web Development | ⭐ 18466 |  | 2026-12-17 16:40:55 |
-| 33 | [darius-khll/golang-developer-roadmap](https://github.com/darius-khll/golang-developer-roadmap) | 🔥 Roadmap to becoming a Go developer in 2020 | ⭐ 18431 | `go` `golang` `roadmap` | 2026-12-17 16:28:09 |
-| 34 | [InterviewMap/CS-Interview-Knowledge-Map](https://github.com/InterviewMap/CS-Interview-Knowledge-Map) | 🔥 Build the best interview map. The current content includes JS, network, browser related, performance optimization, security, framework, Git, data structure, al… | ⭐ 18204 | `algorithms` `blog` `interview` `javascript` `react` | 2026-12-18 00:02:17 |
-| 35 | [getlantern/download](https://github.com/getlantern/download) | 🔥 Lantern官方版本下载 蓝灯 翻墙 代理 科学上网 外网 加速器 梯子 路由 proxy vpn circumvention gfw | ⭐ 17931 | `accelerator` `censorship` `censorship-circumvention` `gfw` `lantern` | 2026-12-18 02:10:39 |
-| 36 | [reactnativecn/react-native-guide](https://github.com/reactnativecn/react-native-guide) | 🔥 React Native指南汇集了各类react-native学习资源、开源App和组件 | ⭐ 17801 |  | 2026-12-17 14:18:56 |
-| 37 | [dotnet/corefx](https://github.com/dotnet/corefx) | 🔥 This repo is used for servicing PR's for .NET Core 2.1 and 3.1. Please visit us at https://github.com/dotnet/runtime | ⭐ 17445 | `coreclr` `corefx` `csharp` `dotnet` `dotnet-core` | 2026-12-16 23:25:09 |
-| 38 | [xx025/carrot](https://github.com/xx025/carrot) | 🔥 AI 工具导航大全，帮你快速筛选免费、实用、高效的网站资源 | ⭐ 17262 | `ai` `chat` `chatgpt` `openai` | 2026-12-18 02:28:20 |
-| 39 | [fangzesheng/free-api](https://github.com/fangzesheng/free-api) | 🔥 收集免费的接口服务,做一个api的搬运工 | ⭐ 16325 | `api` `freeapi` | 2026-12-18 01:50:44 |
-| 40 | [521xueweihan/git-tips](https://github.com/521xueweihan/git-tips) | 🔥 :trollface:Git的奇技淫巧 | ⭐ 15865 | `cheatsheet` `git` `github` | 2026-12-17 18:49:23 |
+| 30 | [programthink/books](https://github.com/programthink/books) | 🔥 【编程随想】收藏的电子书清单（多个学科，含下载链接） | ⭐ 20578 |  | 2026-12-18 19:15:29 |
+| 31 | [MoienTajik/AspNetCore-Developer-Roadmap](https://github.com/MoienTajik/AspNetCore-Developer-Roadmap) | 🔥 Roadmap to becoming an ASP.NET Core developer in 2026 | ⭐ 19673 | `asp-net-core` `aspnet-core` `aspnetcore` `blazor` `csharp` | 2026-12-18 22:07:56 |
+| 32 | [bmorelli25/Become-A-Full-Stack-Web-Developer](https://github.com/bmorelli25/Become-A-Full-Stack-Web-Developer) | 🔥 Free resources for learning Full Stack Web Development | ⭐ 18464 |  | 2026-12-18 09:18:54 |
+| 33 | [darius-khll/golang-developer-roadmap](https://github.com/darius-khll/golang-developer-roadmap) | 🔥 Roadmap to becoming a Go developer in 2020 | ⭐ 18431 | `go` `golang` `roadmap` | 2026-12-18 23:58:35 |
+| 34 | [InterviewMap/CS-Interview-Knowledge-Map](https://github.com/InterviewMap/CS-Interview-Knowledge-Map) | 🔥 Build the best interview map. The current content includes JS, network, browser related, performance optimization, security, framework, Git, data structure, al… | ⭐ 18205 | `algorithms` `blog` `interview` `javascript` `react` | 2026-12-18 14:46:11 |
+| 35 | [getlantern/download](https://github.com/getlantern/download) | 🔥 Lantern官方版本下载 蓝灯 翻墙 代理 科学上网 外网 加速器 梯子 路由 proxy vpn circumvention gfw | ⭐ 17935 | `accelerator` `censorship` `censorship-circumvention` `gfw` `lantern` | 2026-12-19 02:34:14 |
+| 36 | [reactnativecn/react-native-guide](https://github.com/reactnativecn/react-native-guide) | 🔥 React Native指南汇集了各类react-native学习资源、开源App和组件 | ⭐ 17801 |  | 2026-12-18 23:21:59 |
+| 37 | [dotnet/corefx](https://github.com/dotnet/corefx) | 🔥 This repo is used for servicing PR's for .NET Core 2.1 and 3.1. Please visit us at https://github.com/dotnet/runtime | ⭐ 17444 | `coreclr` `corefx` `csharp` `dotnet` `dotnet-core` | 2026-12-19 02:53:09 |
+| 38 | [xx025/carrot](https://github.com/xx025/carrot) | 🔥 AI 工具导航大全，帮你快速筛选免费、实用、高效的网站资源 | ⭐ 17262 | `ai` `chat` `chatgpt` `openai` | 2026-12-18 15:36:30 |
+| 39 | [fangzesheng/free-api](https://github.com/fangzesheng/free-api) | 🔥 收集免费的接口服务,做一个api的搬运工 | ⭐ 16328 | `api` `freeapi` | 2026-12-18 14:37:58 |
+| 40 | [521xueweihan/git-tips](https://github.com/521xueweihan/git-tips) | 🔥 :trollface:Git的奇技淫巧 | ⭐ 15866 | `cheatsheet` `git` `github` | 2026-12-18 20:17:06 |
 | 41 | [jobbole/awesome-java-cn](https://github.com/jobbole/awesome-java-cn) | 🔥 Java资源大全中文版，包括开发库、开发工具、网站、博客、微信、微博等，由伯乐在线持续更新。 | ⭐ 15670 |  | 2026-12-17 06:25:06 |
 | 42 | [aalansehaiyang/technology-talk](https://github.com/aalansehaiyang/technology-talk) | 🔥 【大厂面试专栏】一份Java程序员需要的技术指南，这里有面试题、系统架构、职场锦囊、主流中间件等，让你成为更牛的自己！ | ⭐ 14744 | `dubbo` `es6` `git` `hbase` `java` | 2026-12-17 11:40:49 |
-| 43 | [tuteng/Best-websites-a-programmer-should-visit-zh](https://github.com/tuteng/Best-websites-a-programmer-should-visit-zh) | 🔥 程序员应该访问的最佳网站中文版 | ⭐ 13752 |  | 2026-12-17 06:49:53 |
-| 44 | [CyberCommy/geektime-books](https://github.com/CyberCommy/geektime-books) | 🔥 :books: 极客时间电子书 | ⭐ 13503 |  | 2026-12-17 14:12:38 |
-| 45 | [nestjs/awesome-nestjs](https://github.com/nestjs/awesome-nestjs) | 🔥 A curated list of awesome things related to NestJS 😎 | ⭐ 13223 | `awesome` `awesome-list` `list` `nestjs` | 2026-12-17 06:23:07 |
-| 46 | [rShetty/awesome-podcasts](https://github.com/rShetty/awesome-podcasts) | 🔥 Collection of awesome podcasts | ⭐ 13178 | `awesome` `awesome-list` `awesome-lists` `podcast` `software` | 2026-12-17 14:13:08 |
-| 47 | [ruanyf/document-style-guide](https://github.com/ruanyf/document-style-guide) | 🔥 中文技术文档的写作规范 | ⭐ 13125 |  | 2026-12-18 01:12:14 |
-| 48 | [clashbk/clash](https://github.com/clashbk/clash) | 🔥 Clash官网各版本Clash下载地址及备份下载地址 | ⭐ 13124 | `clash` `clash-core` `clashmeta` `mihomo` | 2026-12-18 02:54:40 |
+| 43 | [tuteng/Best-websites-a-programmer-should-visit-zh](https://github.com/tuteng/Best-websites-a-programmer-should-visit-zh) | 🔥 程序员应该访问的最佳网站中文版 | ⭐ 13753 |  | 2026-12-18 12:51:56 |
+| 44 | [CyberCommy/geektime-books](https://github.com/CyberCommy/geektime-books) | 🔥 :books: 极客时间电子书 | ⭐ 13503 |  | 2026-12-18 09:58:33 |
+| 45 | [nestjs/awesome-nestjs](https://github.com/nestjs/awesome-nestjs) | 🔥 A curated list of awesome things related to NestJS 😎 | ⭐ 13225 | `awesome` `awesome-list` `list` `nestjs` | 2026-12-18 11:27:16 |
+| 46 | [clashbk/clash](https://github.com/clashbk/clash) | 🔥 Clash官网各版本Clash下载地址及备份下载地址 | ⭐ 13183 | `clash` `clash-core` `clashmeta` `mihomo` | 2026-12-19 03:01:07 |
+| 47 | [rShetty/awesome-podcasts](https://github.com/rShetty/awesome-podcasts) | 🔥 Collection of awesome podcasts | ⭐ 13179 | `awesome` `awesome-list` `awesome-lists` `podcast` `software` | 2026-12-18 03:54:18 |
+| 48 | [ruanyf/document-style-guide](https://github.com/ruanyf/document-style-guide) | 🔥 中文技术文档的写作规范 | ⭐ 13123 |  | 2026-12-18 16:20:42 |
 | 49 | [opendigg/awesome-github-vue](https://github.com/opendigg/awesome-github-vue) | 🔥 Vue相关开源项目库汇总 | ⭐ 12767 | `vue` `vue-blog` `vue-bootstrap` `vue-demo` `vue-material` | 2026-12-15 12:39:27 |
 | 50 | [dotnet/coreclr](https://github.com/dotnet/coreclr) | 🔥 CoreCLR is the runtime for .NET Core. It includes the garbage collector, JIT compiler, primitive data types and low-level classes. | ⭐ 12752 | `c-sharp` `coreclr` `corefx` `dotnet` `dotnet-core` | 2026-12-16 07:24:41 |
 
@@ -474,37 +475,37 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [torvalds/linux](https://github.com/torvalds/linux) | 🔥 Linux kernel source tree | ⭐ 257126 |  | 2026-12-18 03:07:16 |
-| 2 | [nginx/nginx](https://github.com/nginx/nginx) | 🔥 The official NGINX Open Source repository. | ⭐ 34518 | `content-cache` `http` `http2` `http3` `https` | 2026-12-18 00:38:16 |
-| 3 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 🔥 Lean's LEDE source | ⭐ 31618 | `lede` `lua` `openwrt-feed` `openwrt-package` `openwrt-zh-cn` | 2026-12-18 02:15:58 |
-| 4 | [meta/zstd](https://github.com/meta/zstd) | 🔥 Zstandard - Fast real-time compression algorithm | ⭐ 28518 |  | 2026-12-18 01:41:38 |
-| 5 | [microsoftarchive/redis](https://github.com/microsoftarchive/redis) | 🔥 Redis is an in-memory database that persists on disk. The data model is key-value, but many different kind of values are supported: Strings, Lists, Sets, Sorte… | ⭐ 20944 |  | 2026-12-17 06:24:26 |
-| 6 | [Awesome-HarmonyOS/HarmonyOS](https://github.com/Awesome-HarmonyOS/HarmonyOS) | 🔥 A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。 | ⭐ 20060 | `architecture` `awesome` `harmonyos` `huawei` `iot` | 2026-12-17 21:39:28 |
-| 7 | [openresty/lua-nginx-module](https://github.com/openresty/lua-nginx-module) | 🔥 Embed the Power of Lua into NGINX HTTP servers | ⭐ 11806 |  | 2026-12-16 07:10:46 |
+| 1 | [torvalds/linux](https://github.com/torvalds/linux) | 🔥 Linux kernel source tree | ⭐ 257210 |  | 2026-12-19 02:55:52 |
+| 2 | [nginx/nginx](https://github.com/nginx/nginx) | 🔥 The official NGINX Open Source repository. | ⭐ 34529 | `content-cache` `http` `http2` `http3` `https` | 2026-12-19 01:07:02 |
+| 3 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 🔥 Lean's LEDE source | ⭐ 31620 | `lede` `lua` `openwrt-feed` `openwrt-package` `openwrt-zh-cn` | 2026-12-18 19:01:10 |
+| 4 | [meta/zstd](https://github.com/meta/zstd) | 🔥 Zstandard - Fast real-time compression algorithm | ⭐ 28522 |  | 2026-12-18 22:06:52 |
+| 5 | [microsoftarchive/redis](https://github.com/microsoftarchive/redis) | 🔥 Redis is an in-memory database that persists on disk. The data model is key-value, but many different kind of values are supported: Strings, Lists, Sets, Sorte… | ⭐ 20941 |  | 2026-12-18 08:33:27 |
+| 6 | [Awesome-HarmonyOS/HarmonyOS](https://github.com/Awesome-HarmonyOS/HarmonyOS) | 🔥 A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。 | ⭐ 20061 | `architecture` `awesome` `harmonyos` `huawei` `iot` | 2026-12-18 13:47:29 |
+| 7 | [openresty/lua-nginx-module](https://github.com/openresty/lua-nginx-module) | 🔥 Embed the Power of Lua into NGINX HTTP servers | ⭐ 11805 |  | 2026-12-18 16:56:45 |
 | 8 | [Tencent/xLua](https://github.com/Tencent/xLua) | 🔥 xLua is a lua programming solution for C# ( Unity, .Net, Mono) , it supports android, ios, windows, linux, osx, etc. | ⭐ 10251 | `csharp` `lua` `unity` `unity3d` `xlua` | 2026-12-15 16:33:13 |
 | 9 | [huangzworks/redis-3.0-annotated](https://github.com/huangzworks/redis-3.0-annotated) | 🔥 带有详细注释的 Redis 3.0 代码（annotated Redis 3.0 source code）。 | ⭐ 10113 |  | 2026-12-16 02:29:32 |
 | 10 | [bingoogolapple/BGAQRCode-Android](https://github.com/bingoogolapple/BGAQRCode-Android) | 🔥 QRCode 扫描二维码、扫描条形码、相册获取图片后识别、生成带 Logo 二维码、支持微博微信 QQ 二维码扫描样式 | ⭐ 7998 | `qrcode` `qrcode-android` `qrcode-generator` `qrcode-scanner` | 2026-12-16 09:06:44 |
-| 11 | [miloyip/json-tutorial](https://github.com/miloyip/json-tutorial) | 🔥 从零开始的 JSON 库教程 | ⭐ 7896 |  | 2026-12-17 20:18:53 |
-| 12 | [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) | 🔥 Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic | ⭐ 7835 | `android` `android-proxy` `c` `cybersecurity` `http3` | 2026-12-18 02:01:06 |
-| 13 | [sabrogden/Ditto](https://github.com/sabrogden/Ditto) | 🔥 Ditto is an extension to the Windows Clipboard. You copy something to the Clipboard and Ditto takes what you copied and stores it in a database to retrieve at … | ⭐ 7676 | `clipboard` `clipboard-manager` | 2026-12-18 01:23:05 |
-| 14 | [LumaTeam/Luma3DS](https://github.com/LumaTeam/Luma3DS) | 🔥 Nintendo 3DS "Custom Firmware" | ⭐ 6992 | `3ds` `custom-firmware` `homebrew` `nintendo-3ds` | 2026-12-17 10:59:27 |
-| 15 | [Meituan-Dianping/SQLAdvisor](https://github.com/Meituan-Dianping/SQLAdvisor) | 🔥 输入SQL，输出索引优化建议 | ⭐ 5602 |  | 2026-12-16 02:30:36 |
+| 11 | [miloyip/json-tutorial](https://github.com/miloyip/json-tutorial) | 🔥 从零开始的 JSON 库教程 | ⭐ 7897 |  | 2026-12-18 12:37:11 |
+| 12 | [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) | 🔥 Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic | ⭐ 7843 | `android` `android-proxy` `c` `cybersecurity` `http3` | 2026-12-18 23:35:46 |
+| 13 | [sabrogden/Ditto](https://github.com/sabrogden/Ditto) | 🔥 Ditto is an extension to the Windows Clipboard. You copy something to the Clipboard and Ditto takes what you copied and stores it in a database to retrieve at … | ⭐ 7680 | `clipboard` `clipboard-manager` | 2026-12-18 22:21:00 |
+| 14 | [LumaTeam/Luma3DS](https://github.com/LumaTeam/Luma3DS) | 🔥 Nintendo 3DS "Custom Firmware" | ⭐ 6993 | `3ds` `custom-firmware` `homebrew` `nintendo-3ds` | 2026-12-18 13:47:28 |
+| 15 | [Meituan-Dianping/SQLAdvisor](https://github.com/Meituan-Dianping/SQLAdvisor) | 🔥 输入SQL，输出索引优化建议 | ⭐ 5603 |  | 2026-12-18 17:09:17 |
 | 16 | [acassen/keepalived](https://github.com/acassen/keepalived) | 🔥 Keepalived | ⭐ 4767 | `bfd` `c` `daemon` `high-availability` `infrastructure` | 2026-12-18 02:27:46 |
-| 17 | [FunkyFr3sh/cnc-ddraw](https://github.com/FunkyFr3sh/cnc-ddraw) | 🔥 GDI, OpenGL and Direct3D 9 re-implementation of the DirectDraw API for classic 2D games for better compatibility with Windows ME, 2000, XP, Vista, 7, 8, 10, 11… | ⭐ 3669 | `borderless` `compatiblity` `d3d9` `ddraw` `directdraw` | 2026-12-17 17:27:38 |
+| 17 | [FunkyFr3sh/cnc-ddraw](https://github.com/FunkyFr3sh/cnc-ddraw) | 🔥 GDI, OpenGL and Direct3D 9 re-implementation of the DirectDraw API for classic 2D games for better compatibility with Windows ME, 2000, XP, Vista, 7, 8, 10, 11… | ⭐ 3669 | `borderless` `compatiblity` `d3d9` `ddraw` `directdraw` | 2026-12-19 02:52:42 |
 | 18 | [shadowsocks/ChinaDNS](https://github.com/shadowsocks/ChinaDNS) | 🔥 Protect yourself against DNS poisoning in China. | ⭐ 3597 |  | 2026-11-26 15:33:33 |
 | 19 | [yitter/IdGenerator](https://github.com/yitter/IdGenerator) | 🔥 💎多语言实现，高性能生成唯一数字ID。 💎优化的雪花算法（SnowFlake）——雪花漂移算法，在缩短ID长度的同时，具备极高瞬时并发处理能力（50W/0.1s）。 💎原生支持 C#/Java/Go/Rust/C/JavaScript/TypeScript/Python/Pascal 多语言，提供其它适用于其它… | ⭐ 3208 | `c` `c-sharp` `delphi` `dotnet` `go` | 2026-12-13 15:19:34 |
-| 20 | [bb-qq/r8152](https://github.com/bb-qq/r8152) | 🔥 Synology DSM driver for Realtek RTL8152/RTL8153/RTL8156 based adapters | ⭐ 3166 | `driver` `kernel-module` `synology` `synology-nas` `synology-package` | 2026-12-17 20:16:39 |
-| 21 | [EZLippi/WebBench](https://github.com/EZLippi/WebBench) | 🔥 Webbench是Radim Kolar在1997年写的一个在linux下使用的非常简单的网站压测工具。它使用fork()模拟多个客户端同时访问我们设定的URL，测试网站在压力下工作的性能，最多可以模拟3万个并发连接去测试网站的负载能力。官网地址:http://home.tiscali.cz/~cz210552/we… | ⭐ 2785 |  | 2026-12-01 08:16:07 |
+| 20 | [bb-qq/r8152](https://github.com/bb-qq/r8152) | 🔥 Synology DSM driver for Realtek RTL8152/RTL8153/RTL8156 based adapters | ⭐ 3165 | `driver` `kernel-module` `synology` `synology-nas` `synology-package` | 2026-12-18 14:13:53 |
+| 21 | [EZLippi/WebBench](https://github.com/EZLippi/WebBench) | 🔥 Webbench是Radim Kolar在1997年写的一个在linux下使用的非常简单的网站压测工具。它使用fork()模拟多个客户端同时访问我们设定的URL，测试网站在压力下工作的性能，最多可以模拟3万个并发连接去测试网站的负载能力。官网地址:http://home.tiscali.cz/~cz210552/we… | ⭐ 2786 |  | 2026-12-18 11:56:22 |
 | 22 | [arkdb/inception](https://github.com/arkdb/inception) | 🔥 一个集审核、执行、备份及生成回滚语句于一身的MySQL自动化运维工具 | ⭐ 1872 | `inception` `mariadb` `mysql` | 2026-11-26 09:45:17 |
-| 23 | [RedBeardLab/rediSQL](https://github.com/RedBeardLab/rediSQL) | 🔥 Redis module that provides a completely functional SQL database | ⭐ 1547 | `in-memory` `redis` `redisql` `rust` `sql` | 2026-11-19 20:13:57 |
+| 23 | [RedBeardLab/rediSQL](https://github.com/RedBeardLab/rediSQL) | 🔥 Redis module that provides a completely functional SQL database | ⭐ 1546 | `in-memory` `redis` `redisql` `rust` `sql` | 2026-12-18 04:11:04 |
 | 24 | [xland/DraftDepot](https://github.com/xland/DraftDepot) | 🔥 多平台文章编辑与发布工具 | ⭐ 1350 |  | 2026-12-18 02:29:52 |
 | 25 | [amerkoleci/Vortice.Windows](https://github.com/amerkoleci/Vortice.Windows) | 🔥 .NET bindings for Direct3D12, Direct3D11, WIC, Direct2D1, XInput, XAudio, X3DAudio, DXC, Direct3D9 and DirectInput. | ⭐ 1250 | `direct3d` `direct3d11` `direct3d12` `dotnet` `dotnetcore` | 2026-12-16 23:27:29 |
 | 26 | [session-replay-tools/cetus](https://github.com/session-replay-tools/cetus) | 🔥 Cetus is high-performance middleware designed to provide transparent routing between your application and backend MySQL servers. | ⭐ 1236 | `database` `distributed` `horizontal-scalable` `middleware` `mysql` | 2026-12-15 02:21:29 |
 | 27 | [Meituan-Dianping/MyFlash](https://github.com/Meituan-Dianping/MyFlash) | 🔥 flashback mysql data to any point | ⭐ 1179 |  | 2026-11-26 09:20:13 |
 | 28 | [feiskyer/linux-perf-examples](https://github.com/feiskyer/linux-perf-examples) | 🔥 极客时间《Linux 性能优化实战》案例 | ⭐ 1125 | `linux` `perf` `performance-analysis` `performance-tuning` | 2026-12-17 07:53:10 |
-| 29 | [ossc-db/pg\_hint\_plan](https://github.com/ossc-db/pg_hint_plan) | 🔥 Extension adding support for optimizer hints in PostgreSQL | ⭐ 930 |  | 2026-12-16 21:27:55 |
+| 29 | [ossc-db/pg\_hint\_plan](https://github.com/ossc-db/pg_hint_plan) | 🔥 Extension adding support for optimizer hints in PostgreSQL | ⭐ 929 |  | 2026-12-18 16:30:23 |
 | 30 | [zogvm/zogvm](https://github.com/zogvm/zogvm) | zogna video manager | ⭐ 770 |  | 2026-11-17 11:15:00 |
-| 31 | [tianocore/edk2-platforms](https://github.com/tianocore/edk2-platforms) | 🔥 EDK II sample platform branches and tags | ⭐ 670 |  | 2026-12-11 17:49:43 |
+| 31 | [tianocore/edk2-platforms](https://github.com/tianocore/edk2-platforms) | 🔥 EDK II sample platform branches and tags | ⭐ 671 |  | 2026-12-18 10:10:21 |
 | 32 | [openresty/lua-upstream-nginx-module](https://github.com/openresty/lua-upstream-nginx-module) | 🔥 Nginx C module to expose Lua API to ngx\_lua for Nginx upstreams | ⭐ 511 |  | 2026-12-13 07:42:50 |
 | 33 | [CasterWx/AntzOS](https://github.com/CasterWx/AntzOS) | 🔥 :earth\_asia: Develop an intelligent AI half terminal half graphical operating system Antz. 一个随心所欲制造的操作系统Antz。 | ⭐ 458 | `c` | 2026-12-17 01:55:11 |
 | 34 | [Baidu-AIP/speech-vad-demo](https://github.com/Baidu-AIP/speech-vad-demo) | 🔥 集成Webrtc的VAD，用于切分音频文件 | ⭐ 341 | `speech` `vad` `webrtc` `webrtc-vad` | 2026-12-02 18:47:21 |
@@ -529,26 +530,26 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 🔥 A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | ⭐ 145856 | `awesome-list` `free-for-developers` | 2026-12-18 03:00:43 |
-| 2 | [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) | 🔥 🐧 A list of awesome Linux softwares | ⭐ 25690 | `applications` `awesome-list` `cli-app` `cross-platform` `desktop-environment` | 2026-12-17 21:29:05 |
-| 3 | [davideuler/architecture.of.internet-product](https://github.com/davideuler/architecture.of.internet-product) | 🔥 互联网公司技术架构，微信/淘宝/微博/腾讯/阿里/美团点评/百度/OpenAI/Google/Facebook/Amazon/eBay的架构，欢迎PR补充 | ⭐ 20783 | `architecture` `architecture-guidelines` `architecture-of-internet-prod…` `chatgpt` `dall-e-3` | 2026-12-18 02:55:30 |
-| 4 | [WeNeedHome/SummaryOfLoanSuspension](https://github.com/WeNeedHome/SummaryOfLoanSuspension) | 🔥 全国各省市停贷通知汇总 | ⭐ 20286 |  | 2026-12-17 16:27:50 |
-| 5 | [twitter/twemoji](https://github.com/twitter/twemoji) | 🔥 Emoji for everyone. https://twemoji.twitter.com/ | ⭐ 17844 | `emoji` `twemoji` | 2026-12-17 06:58:16 |
-| 6 | [microsoft/dotnet](https://github.com/microsoft/dotnet) | 🔥 This repo is the official home of .NET on GitHub. It's a great starting point to find many .NET OSS projects from Microsoft and the community, including many t… | ⭐ 15127 |  | 2026-12-17 15:43:53 |
-| 7 | [shengqiangzhang/examples-of-web-crawlers](https://github.com/shengqiangzhang/examples-of-web-crawlers) | 🔥 一些非常有趣的python爬虫例子,对新手比较友好,主要爬取淘宝、天猫、微信、微信读书、豆瓣、QQ等网站。(Some interesting examples of python crawlers that are friendly to beginners. ) | ⭐ 14720 | `agent-pool` `crawler` `example` `fund` `multithreading` | 2026-12-17 13:20:30 |
-| 8 | [PatrickJS/awesome-angular](https://github.com/PatrickJS/awesome-angular) | 🔥 :page\_facing\_up: A curated list of awesome Angular resources | ⭐ 10099 | `angular` `angular-components` `angular10` `angular11` `angular2` | 2026-12-17 17:32:41 |
+| 1 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 🔥 A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev | ⭐ 145919 | `awesome-list` `free-for-developers` | 2026-12-19 02:11:03 |
+| 2 | [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) | 🔥 🐧 A list of awesome Linux softwares | ⭐ 25689 | `applications` `awesome-list` `cli-app` `cross-platform` `desktop-environment` | 2026-12-18 17:44:20 |
+| 3 | [davideuler/architecture.of.internet-product](https://github.com/davideuler/architecture.of.internet-product) | 🔥 互联网公司技术架构，微信/淘宝/微博/腾讯/阿里/美团点评/百度/OpenAI/Google/Facebook/Amazon/eBay的架构，欢迎PR补充 | ⭐ 20782 | `architecture` `architecture-guidelines` `architecture-of-internet-prod…` `chatgpt` `dall-e-3` | 2026-12-18 06:43:04 |
+| 4 | [WeNeedHome/SummaryOfLoanSuspension](https://github.com/WeNeedHome/SummaryOfLoanSuspension) | 🔥 全国各省市停贷通知汇总 | ⭐ 20286 |  | 2026-12-18 07:03:49 |
+| 5 | [twitter/twemoji](https://github.com/twitter/twemoji) | 🔥 Emoji for everyone. https://twemoji.twitter.com/ | ⭐ 17848 | `emoji` `twemoji` | 2026-12-18 23:24:27 |
+| 6 | [microsoft/dotnet](https://github.com/microsoft/dotnet) | 🔥 This repo is the official home of .NET on GitHub. It's a great starting point to find many .NET OSS projects from Microsoft and the community, including many t… | ⭐ 15128 |  | 2026-12-18 14:11:19 |
+| 7 | [shengqiangzhang/examples-of-web-crawlers](https://github.com/shengqiangzhang/examples-of-web-crawlers) | 🔥 一些非常有趣的python爬虫例子,对新手比较友好,主要爬取淘宝、天猫、微信、微信读书、豆瓣、QQ等网站。(Some interesting examples of python crawlers that are friendly to beginners. ) | ⭐ 14719 | `agent-pool` `crawler` `example` `fund` `multithreading` | 2026-12-18 05:06:32 |
+| 8 | [PatrickJS/awesome-angular](https://github.com/PatrickJS/awesome-angular) | 🔥 :page\_facing\_up: A curated list of awesome Angular resources | ⭐ 10100 | `angular` `angular-components` `angular10` `angular11` `angular2` | 2026-12-18 11:27:09 |
 | 9 | [sohutv/cachecloud](https://github.com/sohutv/cachecloud) | 🔥 搜狐视频(sohu tv)Redis私有云平台 ：支持Redis多种架构(Standalone、Sentinel、Cluster)高效管理、有效降低大规模redis运维成本，提升资源管控能力和利用率。平台提供快速搭建/迁移，运维管理，弹性伸缩，统计监控，客户端整合接入等功能。(CacheCloud is a Redi… | ⭐ 9022 | `cachecloud` `java` `jedis` `lettuce` `redis` | 2026-12-17 00:53:35 |
-| 10 | [yangzongzhuan/RuoYi](https://github.com/yangzongzhuan/RuoYi) | 🔥 :tada: (RuoYi)官方仓库 基于SpringBoot的权限管理系统 易读易懂、界面简洁美观。 核心技术采用Spring、MyBatis、Shiro没有任何其它重度依赖。直接运行即可用 | ⭐ 8699 | `activiti` `bootstrap` `bootstrap-table` `druid` `hplus` | 2026-12-18 02:28:27 |
-| 11 | [digoal/blog](https://github.com/digoal/blog) | 🔥 AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog | ⭐ 8624 | `database` `enterprisedb` `gpdb` `greenplum` `hawq` | 2026-12-18 00:01:23 |
+| 10 | [yangzongzhuan/RuoYi](https://github.com/yangzongzhuan/RuoYi) | 🔥 :tada: (RuoYi)官方仓库 基于SpringBoot的权限管理系统 易读易懂、界面简洁美观。 核心技术采用Spring、MyBatis、Shiro没有任何其它重度依赖。直接运行即可用 | ⭐ 8698 | `activiti` `bootstrap` `bootstrap-table` `druid` `hplus` | 2026-12-18 16:00:17 |
+| 11 | [digoal/blog](https://github.com/digoal/blog) | 🔥 AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog | ⭐ 8624 | `database` `enterprisedb` `gpdb` `greenplum` `hawq` | 2026-12-18 16:30:20 |
 | 12 | [phodal/growth-ebook](https://github.com/phodal/growth-ebook) | 🔥 Growth Engineering: The Definitive Guide。全栈增长工程师指南 | ⭐ 7827 | `back-end` `book` `ebook` `free-book` `freebook` | 2026-12-17 06:24:58 |
-| 13 | [paddingme/Front-end-Web-Development-Interview-Question](https://github.com/paddingme/Front-end-Web-Development-Interview-Question) | 🔥 前端开发面试题大收集，前端面试集锦 :heart: :gift\_heart: :cupid: | ⭐ 6829 | `front-end-interview` `interview` `interview-preparation` `interview-questions` | 2026-12-17 16:45:12 |
+| 13 | [paddingme/Front-end-Web-Development-Interview-Question](https://github.com/paddingme/Front-end-Web-Development-Interview-Question) | 🔥 前端开发面试题大收集，前端面试集锦 :heart: :gift\_heart: :cupid: | ⭐ 6828 | `front-end-interview` `interview` `interview-preparation` `interview-questions` | 2026-12-19 01:12:08 |
 | 14 | [open-power-workgroup/Hospital](https://github.com/open-power-workgroup/Hospital) | 🔥 OpenPower工作组收集汇总的医院开放数据 | ⭐ 6704 |  | 2026-12-14 13:36:52 |
-| 15 | [talebook/talebook](https://github.com/talebook/talebook) | 🔥 一个简单好用的个人书库 | ⭐ 5959 |  | 2026-12-17 11:59:20 |
-| 16 | [yoyodadada/haoruanfenxiang](https://github.com/yoyodadada/haoruanfenxiang) | 🔥 好软分享 | ⭐ 4905 |  | 2026-12-17 00:45:28 |
+| 15 | [talebook/talebook](https://github.com/talebook/talebook) | 🔥 一个简单好用的个人书库 | ⭐ 5962 |  | 2026-12-19 02:41:03 |
+| 16 | [yoyodadada/haoruanfenxiang](https://github.com/yoyodadada/haoruanfenxiang) | 🔥 好软分享 | ⭐ 4904 |  | 2026-12-18 15:29:28 |
 | 17 | [hiddendevj/Crawler\_Illegal\_Cases\_In\_China](https://github.com/hiddendevj/Crawler_Illegal_Cases_In_China) | 🔥 Collection of China illegal cases about web crawler 本项目用来整理所有中国大陆爬虫开发者涉诉与违规相关的新闻、资料与法律法规。致力于帮助在中国大陆工作的爬虫行业从业者了解我国相关法律，避免触碰数据合规红线。 | ⭐ 4778 | `china` `crawler` `law` | 2026-12-17 01:55:21 |
-| 18 | [webpack-contrib/awesome-webpack](https://github.com/webpack-contrib/awesome-webpack) | 🔥 A curated list of awesome Webpack resources, libraries and tools | ⭐ 4683 | `awesome` `awesome-list` `documentation` `list` `webpack` | 2026-12-16 23:26:06 |
+| 18 | [webpack-contrib/awesome-webpack](https://github.com/webpack-contrib/awesome-webpack) | 🔥 A curated list of awesome Webpack resources, libraries and tools | ⭐ 4684 | `awesome` `awesome-list` `documentation` `list` `webpack` | 2026-12-18 04:51:24 |
 | 19 | [xiaoymin/knife4j](https://github.com/xiaoymin/knife4j) | 🔥 Knife4j is a set of Swagger2 and OpenAPI3 All-in-one enhancement solution | ⭐ 4595 | `knife4j` `openapi2` `openapi3` `springdoc-openapi` `springfox-swagger2` | 2026-12-15 06:26:46 |
-| 20 | [pingfangx/TranslatorX](https://github.com/pingfangx/TranslatorX) | 🔥 JetBrains 系列软件汉化包 关键字: Android Studio 3.5 汉化包 CLion 2019.3 汉化包 DataGrip 2019.3 汉化包 GoLand 2019.3 汉化包 IntelliJ IDEA 2019.3 汉化包 PhpStorm 2019.3 汉化包 PyCharm 2019.… | ⭐ 4439 | `androidstudio` `chinese` `chinese-translation` `clion` `goland` | 2026-12-17 03:31:24 |
+| 20 | [pingfangx/TranslatorX](https://github.com/pingfangx/TranslatorX) | 🔥 JetBrains 系列软件汉化包 关键字: Android Studio 3.5 汉化包 CLion 2019.3 汉化包 DataGrip 2019.3 汉化包 GoLand 2019.3 汉化包 IntelliJ IDEA 2019.3 汉化包 PhpStorm 2019.3 汉化包 PyCharm 2019.… | ⭐ 4438 | `androidstudio` `chinese` `chinese-translation` `clion` `goland` | 2026-12-18 08:47:21 |
 | 21 | [fuckcqcs/fuckcqcs](https://github.com/fuckcqcs/fuckcqcs) | 🔥 14小时 | ⭐ 4279 |  | 2026-12-17 01:55:11 |
 | 22 | [phodal/ideabook](https://github.com/phodal/ideabook) | 🔥 一个全栈增长工程师的练手项目集. A Growth Engineering Idea in Action. | ⭐ 3750 | `ebook` `github-books` `growth` `idea` `ideabook` | 2026-12-16 01:14:00 |
 | 23 | [refscn/rplibs](https://github.com/refscn/rplibs) | 🔥 Refs.cn 原型设计元件库，基于Axure RP 11/10/9，支持 Android、Apple、Windows、微信，移动、桌面平台的应用和网站原型设计。 | ⭐ 3252 | `apple` `axure` `axure-library` `axure-widgets` `icon-font` | 2026-12-16 06:27:07 |
@@ -564,14 +565,14 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 | 33 | [wx-chevalier/DistributedSystem-Notes](https://github.com/wx-chevalier/DistributedSystem-Notes) | 🔥 :books: 深入浅出分布式基础架构，Linux 与操作系统篇 | 分布式系统篇 | 分布式计算篇 | 数据库篇 | 网络篇 | 虚拟化与编排篇 | 大数据与云计算篇 | ⭐ 1567 | `distributed-computing` `distributed-systems` `maintainance` `network` `operatingsystem` | 2026-12-11 14:23:10 |
 | 34 | [ZhangBohan/http-api-design-ZH\_CN](https://github.com/ZhangBohan/http-api-design-ZH_CN) | 🔥 HTTP API 设计指南(http-api-design-ZH\_CN)，翻译自https://github.com/interagent/http-api-design | ⭐ 1468 | `api` `chinese-translation` `docs` `http` `rest-api` | 2026-12-12 18:21:21 |
 | 35 | [jiji262/wooyun\_articles](https://github.com/jiji262/wooyun_articles) | 🔥 drops.wooyun.org 乌云Drops文章备份 | ⭐ 1082 |  | 2026-12-08 08:53:32 |
-| 36 | [SangKa/MobX-Docs-CN](https://github.com/SangKa/MobX-Docs-CN) | 🔥 MobX 中文文档 | ⭐ 1079 | `docs` `mobx` `mobx-chinese` `mobx-chinese-document` `mobx-cn` | 2026-12-10 12:11:57 |
+| 36 | [SangKa/MobX-Docs-CN](https://github.com/SangKa/MobX-Docs-CN) | 🔥 MobX 中文文档 | ⭐ 1080 | `docs` `mobx` `mobx-chinese` `mobx-chinese-document` `mobx-cn` | 2026-12-18 09:53:45 |
 | 37 | [liulangnan/aui](https://github.com/liulangnan/aui) | 🔥 移动端UI快速布局解决方案，一个靠谱的高性能移动前端框架 | ⭐ 969 |  | 2026-11-25 08:23:18 |
 | 38 | [jwenjian/visitor-badge](https://github.com/jwenjian/visitor-badge) | 🔥 \[Service is DOWN now] A badge generator service to count visitors of your markdown file. | ⭐ 906 | `glitch-me` `pybadge` `visitor-badge` `visitor-counter` `visitor-tracking` | 2026-12-09 11:17:23 |
 | 39 | [tc39/proposal-built-in-modules](https://github.com/tc39/proposal-built-in-modules) | 🔥  | ⭐ 891 |  | 2026-11-29 00:15:13 |
 | 40 | [CreativeIT/material-dashboard-lite](https://github.com/CreativeIT/material-dashboard-lite) | 🔥 A free dashboard template with material design lite | ⭐ 756 | `dashboard-templates` `html` `html5` `material-design` `nvd3` | 2026-11-19 19:42:46 |
 | 41 | [phodal/repractise](https://github.com/phodal/repractise) | 🔥 RePractise | ⭐ 691 | `backend` `ddd` `domain` `frontend` `github-books` | 2026-11-19 19:40:37 |
 | 42 | [liuxing/node-blog](https://github.com/liuxing/node-blog) | 🔥 :rocket:《Node.js从入门到上线》A blog build with Koa2. | ⭐ 644 | `blog` `koa` `mongodb` `nodejs` `tutorial` | 2026-12-17 08:23:12 |
-| 43 | [liliBestCoder/ghost-proxifier-pro](https://github.com/liliBestCoder/ghost-proxifier-pro) | 🔥 Ghost Proxifier Pro 是一款专为 Windows 平台打造的高性能进程级透明代理引擎，旨在解决现代复杂网络环境下的两大痛点：「特定应用不走系统代理」以及「多重 VPN/代理路由冲突」。 核心亮点描述： 真正的进程级细粒度控制：不同于传统的全局代理或 TUN 模式，它基于 MinHook 直接拦截应用… | ⭐ 604 | `ai-coding-tools` `charles-proxy` `charles-proxy-alternative` `claude-code` `codex` | 2026-12-18 01:30:06 |
+| 43 | [liliBestCoder/ghost-proxifier-pro](https://github.com/liliBestCoder/ghost-proxifier-pro) | 🔥 Ghost Proxifier Pro 是一款专为 Windows 平台打造的高性能进程级透明代理引擎，旨在解决现代复杂网络环境下的两大痛点：「特定应用不走系统代理」以及「多重 VPN/代理路由冲突」。 核心亮点描述： 真正的进程级细粒度控制：不同于传统的全局代理或 TUN 模式，它基于 MinHook 直接拦截应用… | ⭐ 605 | `ai-coding-tools` `charles-proxy` `charles-proxy-alternative` `claude-code` `codex` | 2026-12-19 01:20:58 |
 | 44 | [click33/Sa-Admin](https://github.com/click33/Sa-Admin) | 🔥 一个无需脚手架即可直接运行的后台模板，流畅、易上手、提高生产力 | ⭐ 502 |  | 2026-12-15 02:17:14 |
 | 45 | [rdkmaster/jigsaw](https://github.com/rdkmaster/jigsaw) | 🔥 Jigsaw七巧板 provides a set of web components based on Angular5/8/9+. The main purpose of Jigsaw is to help the application developers to construct complex & inte… | ⭐ 479 | `angular` `bigdata` `component` `jigsaw` `jigsaw-seed` | 2026-11-19 20:28:16 |
 | 46 | [ym2011/SecurityMind](https://github.com/ym2011/SecurityMind) | 🔥 share experience towards for information management, brainstorming and so on. | ⭐ 443 |  | 2026-12-15 10:14:13 |
@@ -592,7 +593,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [buchidonggua/dg-ai-notes](https://github.com/buchidonggua/dg-ai-notes) | 🔥  | ⭐ 3865 | `ai-agent` `learning-notes` `pi-agent` `python` `tutorial` | 2026-12-17 14:39:04 |
+| 1 | [buchidonggua/dg-ai-notes](https://github.com/buchidonggua/dg-ai-notes) | 🔥  | ⭐ 3871 | `ai-agent` `learning-notes` `pi-agent` `python` `tutorial` | 2026-12-18 20:33:49 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -609,34 +610,34 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [youngyangyang04/leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 🔥 《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，你会发现相见恨晚！🚀 | ⭐ 62880 | `algorithm` `cpp` `go` `interview` `java` | 2026-12-18 02:38:14 |
-| 2 | [pyenv/pyenv](https://github.com/pyenv/pyenv) | 🔥 Simple Python version management | ⭐ 45195 | `python` `shell` | 2026-12-18 02:35:03 |
-| 3 | [233boy/v2ray](https://github.com/233boy/v2ray) | 🔥 最好用的 V2Ray 一键安装脚本 & 管理脚本 | ⭐ 29992 | `shell-script` `v2ray` `vmess` | 2026-12-17 20:02:00 |
-| 4 | [shengxinjing/programmer-job-blacklist](https://github.com/shengxinjing/programmer-job-blacklist) | 🔥 :see\_no\_evil:程序员找工作黑名单，换工作和当技术合伙人需谨慎啊 更新有赞 | ⭐ 28369 |  | 2026-12-17 13:34:48 |
-| 5 | [eip-work/kuboard-press](https://github.com/eip-work/kuboard-press) | 🔥 Kuboard v4 官方文档（zh/en 双语）：Kuboard 是基于 Kubernetes 的微服务管理界面。本仓库为 v4 版本文档站源码，涵盖安装升级、集群管理、工作负载、网络、存储、Kuboard MCP 等。 | ⭐ 25286 | `docker` `k8s` `kubernetes` `kubernetes-kuboard` | 2026-12-17 19:13:19 |
+| 1 | [youngyangyang04/leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 🔥 《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，你会发现相见恨晚！🚀 | ⭐ 62879 | `algorithm` `cpp` `go` `interview` `java` | 2026-12-19 01:57:16 |
+| 2 | [pyenv/pyenv](https://github.com/pyenv/pyenv) | 🔥 Simple Python version management | ⭐ 45194 | `python` `shell` | 2026-12-19 00:40:33 |
+| 3 | [233boy/v2ray](https://github.com/233boy/v2ray) | 🔥 最好用的 V2Ray 一键安装脚本 & 管理脚本 | ⭐ 29995 | `shell-script` `v2ray` `vmess` | 2026-12-19 02:28:48 |
+| 4 | [shengxinjing/programmer-job-blacklist](https://github.com/shengxinjing/programmer-job-blacklist) | 🔥 :see\_no\_evil:程序员找工作黑名单，换工作和当技术合伙人需谨慎啊 更新有赞 | ⭐ 28369 |  | 2026-12-18 18:45:13 |
+| 5 | [eip-work/kuboard-press](https://github.com/eip-work/kuboard-press) | 🔥 Kuboard v4 官方文档（zh/en 双语）：Kuboard 是基于 Kubernetes 的微服务管理界面。本仓库为 v4 版本文档站源码，涵盖安装升级、集群管理、工作负载、网络、存储、Kuboard MCP 等。 | ⭐ 25287 | `docker` `k8s` `kubernetes` `kubernetes-kuboard` | 2026-12-18 03:11:46 |
 | 6 | [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) | 🔥 Fish shell like syntax highlighting for Zsh. | ⭐ 23119 | `screenshot` `shell` `syntax-highlighting` `zsh` `zsh-syntax-highlighting` | 2026-12-18 03:06:25 |
-| 7 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 🔥 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话… | ⭐ 22801 | `agency-orchestrator` `agent-definitions` `ai-agents` `ai-roles` `chinese` | 2026-12-18 03:00:17 |
-| 8 | [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 🔥 Xray、Tuic、hysteria2、sing-box 八合一一键脚本 | ⭐ 22703 | `cloudflare` `grpc-cloudflare` `httpupgrade` `hysteria2` `nginx` | 2026-12-18 03:06:43 |
-| 9 | [deviantony/docker-elk](https://github.com/deviantony/docker-elk) | 🔥 The Elastic stack (ELK) powered by Docker and Compose. | ⭐ 18382 | `docker` `docker-compose` `elasticsearch` `elk` `kibana` | 2026-12-17 00:38:33 |
+| 7 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 🔥 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话… | ⭐ 22824 | `agency-orchestrator` `agent-definitions` `ai-agents` `ai-roles` `chinese` | 2026-12-19 01:43:40 |
+| 8 | [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 🔥 Xray、Tuic、hysteria2、sing-box 八合一一键脚本 | ⭐ 22705 | `cloudflare` `grpc-cloudflare` `httpupgrade` `hysteria2` `nginx` | 2026-12-18 16:12:22 |
+| 9 | [deviantony/docker-elk](https://github.com/deviantony/docker-elk) | 🔥 The Elastic stack (ELK) powered by Docker and Compose. | ⭐ 18384 | `docker` `docker-compose` `elasticsearch` `elk` `kibana` | 2026-12-18 16:46:48 |
 | 10 | [ramitsurana/awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) | 🔥 A curated list for awesome kubernetes sources :ship::tada: | ⭐ 16156 | `aws` `azure` `books` `cloud-providers` `deploy-kubernetes` | 2026-12-17 01:47:20 |
-| 11 | [nodesource/distributions](https://github.com/nodesource/distributions) | 🔥 NodeSource Node.js Binary Distributions | ⭐ 13861 | `javascript` `linux` `node` `nodejs` `runtime` | 2026-12-16 23:25:04 |
-| 12 | [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) | 🔥 Run sing-box/mihomo as client in shell | ⭐ 13748 |  | 2026-12-17 15:26:05 |
-| 13 | [xykt/IPQuality](https://github.com/xykt/IPQuality) | 🔥 IP质量检测脚本 - IP Quality Check Script | ⭐ 11759 |  | 2026-12-18 02:26:14 |
+| 11 | [nodesource/distributions](https://github.com/nodesource/distributions) | 🔥 NodeSource Node.js Binary Distributions | ⭐ 13860 | `javascript` `linux` `node` `nodejs` `runtime` | 2026-12-18 21:39:56 |
+| 12 | [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) | 🔥 Run sing-box/mihomo as client in shell | ⭐ 13750 |  | 2026-12-18 18:45:16 |
+| 13 | [xykt/IPQuality](https://github.com/xykt/IPQuality) | 🔥 IP质量检测脚本 - IP Quality Check Script | ⭐ 11768 |  | 2026-12-19 01:49:16 |
 | 14 | [getsentry/self-hosted](https://github.com/getsentry/self-hosted) | 🔥 Sentry, feature-complete and packaged up for low-volume deployments and proofs-of-concept | ⭐ 9670 | `docker` `docker-compose` `fair-source` `hacktoberfest` `on-premise` | 2026-12-17 18:22:11 |
 | 15 | [wulabing/Xray\_onekey](https://github.com/wulabing/Xray_onekey) | 🔥 Xray 基于 Nginx 的 VLESS + XTLS 一键安装脚本 | ⭐ 9260 | `nginx` `tls` `v2ray` `vless` `vmess` | 2026-12-17 11:06:55 |
 | 16 | [judasn/Linux-Tutorial](https://github.com/judasn/Linux-Tutorial) | 🔥 《Java 程序员眼中的 Linux》 | ⭐ 8710 | `centos` `elasticsearch` `fastdfs` `gitlab` `jenkins` | 2026-12-17 00:53:32 |
-| 17 | [SuperManito/LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) | 🔥 GNU/Linux 更换系统软件源脚本及 Docker 安装与换源脚本 | ⭐ 7889 | `almalinux` `alpine` `archlinux` `armbian` `centos` | 2026-12-18 02:34:40 |
+| 17 | [SuperManito/LinuxMirrors](https://github.com/SuperManito/LinuxMirrors) | 🔥 GNU/Linux 更换系统软件源脚本及 Docker 安装与换源脚本 | ⭐ 7889 | `almalinux` `alpine` `archlinux` `armbian` `centos` | 2026-12-18 23:52:38 |
 | 18 | [opsnull/follow-me-install-kubernetes-cluster](https://github.com/opsnull/follow-me-install-kubernetes-cluster) | 🔥 和我一步步部署 kubernetes 集群 | ⭐ 7508 | `containerd` `coredns` `docker` `docker-registry` `efk` | 2026-12-18 00:25:06 |
-| 19 | [marcan/takeover.sh](https://github.com/marcan/takeover.sh) | 🔥 Wipe and reinstall a running Linux system via SSH, without rebooting. You know you want to. | ⭐ 7335 |  | 2026-12-17 04:38:23 |
-| 20 | [oracle/docker-images](https://github.com/oracle/docker-images) | 🔥 Official source of container configurations, images, and examples for Oracle products and projects | ⭐ 7008 | `coherence-ce` `docker` `docker-images` `dockerfile` `dockerfiles` | 2026-12-16 22:02:33 |
+| 19 | [marcan/takeover.sh](https://github.com/marcan/takeover.sh) | 🔥 Wipe and reinstall a running Linux system via SSH, without rebooting. You know you want to. | ⭐ 7336 |  | 2026-12-18 14:43:42 |
+| 20 | [oracle/docker-images](https://github.com/oracle/docker-images) | 🔥 Official source of container configurations, images, and examples for Oracle products and projects | ⭐ 7008 | `coherence-ce` `docker` `docker-images` `dockerfile` `dockerfiles` | 2026-12-18 16:30:18 |
 | 21 | [wurstmeister/kafka-docker](https://github.com/wurstmeister/kafka-docker) | 🔥 Dockerfile for Apache Kafka | ⭐ 6936 |  | 2026-12-17 16:55:45 |
 | 22 | [jenv/jenv](https://github.com/jenv/jenv) | 🔥 Manage your Java environment | ⭐ 6676 |  | 2026-12-16 23:58:32 |
-| 23 | [yonggekkk/argosbx](https://github.com/yonggekkk/argosbx) | 🔥 小白自建代理神器！ArgoSBX一键无交互小钢炮脚本💣：Sing-box、Xray、Argo三内核自动搭配；支持VPS、Docker、容器多环境部署；套CDN的5大方案+套WARP的15种组合；协议：Snell、Naiveproxy、AnyTLS、Any-reality、Vless-xhttp-reality-vi… | ⭐ 6320 | `anytls` `argo` `cloudflared` `docker-image` `hysteria2` | 2026-12-17 18:01:11 |
-| 24 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | 🔥 rules-dat for mihomo | ⭐ 5897 |  | 2026-12-18 00:39:17 |
+| 23 | [yonggekkk/argosbx](https://github.com/yonggekkk/argosbx) | 🔥 小白自建代理神器！ArgoSBX一键无交互小钢炮脚本💣：Sing-box、Xray、Argo三内核自动搭配；支持VPS、Docker、容器多环境部署；套CDN的5大方案+套WARP的15种组合；协议：Snell、Naiveproxy、AnyTLS、Any-reality、Vless-xhttp-reality-vi… | ⭐ 6324 | `anytls` `argo` `cloudflared` `docker-image` `hysteria2` | 2026-12-18 11:11:02 |
+| 24 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | 🔥 rules-dat for mihomo | ⭐ 5912 |  | 2026-12-19 02:21:26 |
 | 25 | [pyenv/pyenv-installer](https://github.com/pyenv/pyenv-installer) | 🔥 This tool is used to install `pyenv` and friends. | ⭐ 4128 |  | 2026-12-16 22:01:24 |
 | 26 | [badtuxx/DescomplicandoKubernetes](https://github.com/badtuxx/DescomplicandoKubernetes) | 🔥  | ⭐ 4057 |  | 2026-12-16 15:32:35 |
-| 27 | [tom-snow/wechat-windows-versions](https://github.com/tom-snow/wechat-windows-versions) | 🔥 保存微信历史版本 | ⭐ 3382 |  | 2026-12-17 17:32:01 |
-| 28 | [catcrm-ai/aicrm](https://github.com/catcrm-ai/aicrm) | 🔥 招财猫 AI CRM，是一款免费的CRM客户关系管理产品，支持 Docker 私有化部署、云端版免费使用。 | ⭐ 2980 | `aicrm` `catcrm` `crm` `scrm` | 2026-12-17 10:02:46 |
+| 27 | [tom-snow/wechat-windows-versions](https://github.com/tom-snow/wechat-windows-versions) | 🔥 保存微信历史版本 | ⭐ 3382 |  | 2026-12-18 05:48:50 |
+| 28 | [catcrm-ai/aicrm](https://github.com/catcrm-ai/aicrm) | 🔥 招财猫 AI CRM，是一款免费的CRM客户关系管理产品，支持 Docker 私有化部署、云端版免费使用。 | ⭐ 2980 | `aicrm` `catcrm` `crm` `scrm` | 2026-12-18 20:05:28 |
 | 29 | [233boy/Xray](https://github.com/233boy/Xray) | 🔥 最好用的 Xray 一键安装脚本 & 管理脚本 | ⭐ 2894 | `xray` | 2026-12-18 02:16:28 |
 | 30 | [al0ne/LinuxCheck](https://github.com/al0ne/LinuxCheck) | 🔥 Linux应急处置/信息搜集/漏洞检测工具，支持基础配置/网络流量/任务计划/环境变量/用户信息/Services/bash/恶意文件/内核Rootkit/SSH/Webshell/挖矿文件/挖矿进程/供应链/服务器风险等13类70+项检查 | ⭐ 2124 | `check` `linux` `rkhunter` `shell-script` | 2026-12-17 10:03:29 |
 | 31 | [aqzt/kjyw](https://github.com/aqzt/kjyw) | 🔥 快捷运维，代号kjyw，项目基于shell、python，运维脚本工具库，收集各类运维常用工具脚本，实现快速安装nginx、mysql、php、redis、nagios、运维经常使用的脚本等等... | ⭐ 1862 | `devops` | 2026-12-08 05:43:37 |
@@ -646,7 +647,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 | 35 | [jasonGeng88/blog](https://github.com/jasonGeng88/blog) | 🔥 随写工作中遇到的问题、学习的心得，于己总结回顾，与他分享讨论。。。 | ⭐ 1365 |  | 2026-12-12 18:20:57 |
 | 36 | [k8spatterns/examples](https://github.com/k8spatterns/examples) | 🔥 Examples for "Kubernetes Patterns - Reusable Elements for Designing Cloud Native Applications", Second Edition | ⭐ 1089 |  | 2026-12-16 22:05:38 |
 | 37 | [devmentors/DNC-DShop](https://github.com/devmentors/DNC-DShop) | 🔥  | ⭐ 1014 |  | 2026-12-13 12:40:51 |
-| 38 | [caison/java-knowledge-mind-map](https://github.com/caison/java-knowledge-mind-map) | 🔥 【🌱🌱Java服务端知识技能图谱】用思维脑图梳理汇总Java服务端知识技能 | ⭐ 904 | `architecture` `cache` `database` `dubbo` `hashmap-concurrenthashmap` | 2026-12-17 00:54:23 |
+| 38 | [caison/java-knowledge-mind-map](https://github.com/caison/java-knowledge-mind-map) | 🔥 【🌱🌱Java服务端知识技能图谱】用思维脑图梳理汇总Java服务端知识技能 | ⭐ 905 | `architecture` `cache` `database` `dubbo` `hashmap-concurrenthashmap` | 2026-12-19 01:26:50 |
 | 39 | [xuexb/learn-nginx](https://github.com/xuexb/learn-nginx) | 🔥 Nginx 入门指南 | ⭐ 868 | `cors` `nginx` `proxy` `rewrite` | 2026-12-14 13:24:11 |
 | 40 | [maxfields2000/dockerjenkins\_tutorial](https://github.com/maxfields2000/dockerjenkins_tutorial) | 🔥 A repository for items learned in my Getting Started with Jenkins and Docker tutorial series | ⭐ 720 |  | 2026-11-19 19:36:24 |
 | 41 | [udacity/CarND-Advanced-Lane-Lines](https://github.com/udacity/CarND-Advanced-Lane-Lines) | 🔥  | ⭐ 504 |  | 2026-12-02 20:53:06 |
@@ -672,9 +673,9 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [xiaolai/the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching) | 🔥 One has no future if one couldn't teach themself. | ⭐ 19670 |  | 2026-12-18 01:04:43 |
-| 2 | [UFund-Me/Qbot](https://github.com/UFund-Me/Qbot) | 🔥 \[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot ✨ :news: qbot-mini:… | ⭐ 18932 | `backtest` `bitcoin` `blockchain` `deep-learning` `fintech` | 2026-12-17 15:17:01 |
-| 3 | [leisurelicht/wtfpython-cn](https://github.com/leisurelicht/wtfpython-cn) | 🔥 wtfpython的中文翻译/持续🚧.../ 能力有限，欢迎帮我改进翻译 | ⭐ 12683 |  | 2026-12-17 01:55:14 |
+| 1 | [xiaolai/the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching) | 🔥 One has no future if one couldn't teach themself. | ⭐ 19674 |  | 2026-12-18 17:21:20 |
+| 2 | [UFund-Me/Qbot](https://github.com/UFund-Me/Qbot) | 🔥 \[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot ✨ :news: qbot-mini:… | ⭐ 18940 | `backtest` `bitcoin` `blockchain` `deep-learning` `fintech` | 2026-12-18 23:48:58 |
+| 3 | [leisurelicht/wtfpython-cn](https://github.com/leisurelicht/wtfpython-cn) | 🔥 wtfpython的中文翻译/持续🚧.../ 能力有限，欢迎帮我改进翻译 | ⭐ 12684 |  | 2026-12-18 23:46:23 |
 | 4 | [nfmcclure/tensorflow\_cookbook](https://github.com/nfmcclure/tensorflow_cookbook) | 🔥 Code for Tensorflow Machine Learning Cookbook | ⭐ 6234 | `classification` `cnn` `genetic-algorithm` `kmeans-clustering` `linear-regression` | 2026-12-16 23:37:43 |
 | 5 | [iphysresearch/TOP250movie\_douban](https://github.com/iphysresearch/TOP250movie_douban) | 🔥 TOP250豆瓣电影短评：Scrapy 爬虫+数据清理/分析+构建中文文本情感分析模型 | ⭐ 1035 | `project` | 2026-12-12 14:16:08 |
 | 6 | [YJango/Tensorflow-eager-execution](https://github.com/YJango/Tensorflow-eager-execution) | 使用 tensorflow eager execution 的机器学习全新教程 | ⭐ 108 |  | 2026-09-21 18:04:36 |
@@ -696,56 +697,56 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 🔥 The Free Software Media System - Server Backend & API | ⭐ 60626 | `csharp` `dotnet` `hacktoberfest` `jellyfin` | 2026-12-18 03:01:11 |
-| 2 | [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 🔥 A C# port of shadowsocks | ⭐ 59451 | `c-sharp` `proxy` `shadowsocks` | 2026-12-18 01:35:45 |
-| 3 | [files-community/Files](https://github.com/files-community/Files) | 🔥 A modern file manager that helps users organize their files and folders. | ⭐ 47331 | `alternatives` `csharp` `customization` `developer-tools` `dotnet` | 2026-12-18 03:07:16 |
-| 4 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | 🔥 ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploadi… | ⭐ 42361 | `avalonia` `capture` `color-picker` `csharp` `dropbox` | 2026-12-18 01:44:11 |
-| 5 | [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 🔥 :trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了） | ⭐ 39705 | `hex-editor` `patch` `pc` `qq` `revoke` | 2026-12-18 02:30:00 |
-| 6 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 🔥 ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux. | ⭐ 38586 | `aspnetcore` `dotnet` `hacktoberfest` `help-wanted` | 2026-12-17 19:49:08 |
-| 7 | [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) | 🔥 A Swiss Army knife for developers. | ⭐ 32414 | `blazor` `cross-platform` `csharp` `desktop` `desktop-app` | 2026-12-17 16:56:51 |
-| 8 | [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) | 🔥 Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI | ⭐ 31953 | `android` `app-framework` `avalonia` `avaloniaui` `browser` | 2026-12-17 18:21:22 |
-| 9 | [microsoft/calculator](https://github.com/microsoft/calculator) | 🔥 Windows Calculator: A simple yet powerful calculator that ships with Windows | ⭐ 31095 | `cpp` `csharp` `uwp` `windows` `windows-10` | 2026-12-17 17:39:03 |
+| 1 | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 🔥 The Free Software Media System - Server Backend & API | ⭐ 60670 | `csharp` `dotnet` `hacktoberfest` `jellyfin` | 2026-12-19 02:50:34 |
+| 2 | [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 🔥 A C# port of shadowsocks | ⭐ 59449 | `c-sharp` `proxy` `shadowsocks` | 2026-12-18 22:14:09 |
+| 3 | [files-community/Files](https://github.com/files-community/Files) | 🔥 A modern file manager that helps users organize their files and folders. | ⭐ 47354 | `alternatives` `csharp` `customization` `developer-tools` `dotnet` | 2026-12-19 01:59:12 |
+| 4 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | 🔥 ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploadi… | ⭐ 42397 | `avalonia` `capture` `color-picker` `csharp` `dropbox` | 2026-12-19 02:20:16 |
+| 5 | [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 🔥 :trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了） | ⭐ 39714 | `hex-editor` `patch` `pc` `qq` `revoke` | 2026-12-19 02:31:32 |
+| 6 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 🔥 ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux. | ⭐ 38582 | `aspnetcore` `dotnet` `hacktoberfest` `help-wanted` | 2026-12-19 01:25:00 |
+| 7 | [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) | 🔥 A Swiss Army knife for developers. | ⭐ 32411 | `blazor` `cross-platform` `csharp` `desktop` `desktop-app` | 2026-12-19 00:57:20 |
+| 8 | [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) | 🔥 Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI | ⭐ 31960 | `android` `app-framework` `avalonia` `avaloniaui` `browser` | 2026-12-18 22:11:52 |
+| 9 | [microsoft/calculator](https://github.com/microsoft/calculator) | 🔥 Windows Calculator: A simple yet powerful calculator that ships with Windows | ⭐ 31097 | `cpp` `csharp` `uwp` `windows` `windows-10` | 2026-12-19 00:22:49 |
 | 10 | [dnSpy/dnSpy](https://github.com/dnSpy/dnSpy) | 🔥 .NET debugger and assembly editor | ⭐ 29634 |  | 2026-12-17 06:54:40 |
-| 11 | [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) | 🔥 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。 | ⭐ 28413 | `android-app` `avalonia` `avaloniaui` `cross-platform` `crossplatform` | 2026-12-18 02:54:00 |
-| 12 | [NickeManarin/ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | 🔥 🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. | ⭐ 28095 | `editor` `gif` `recorder` `sketchboard` `video` | 2026-12-17 22:57:54 |
-| 13 | [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) | 🔥 .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (\&more) - cross-platform! | ⭐ 27358 | `c-sharp` `decompile` `decompiler` `decompiler-engine` `dotnet` | 2026-12-18 02:13:13 |
+| 11 | [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) | 🔥 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。 | ⭐ 28445 | `android-app` `avalonia` `avaloniaui` `cross-platform` `crossplatform` | 2026-12-19 02:41:29 |
+| 12 | [NickeManarin/ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | 🔥 🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. | ⭐ 28099 | `editor` `gif` `recorder` `sketchboard` `video` | 2026-12-18 22:49:40 |
+| 13 | [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) | 🔥 .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (\&more) - cross-platform! | ⭐ 27361 | `c-sharp` `decompile` `decompiler` `decompiler-engine` `dotnet` | 2026-12-18 21:40:50 |
 | 14 | [dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers) | 🔥 Cross-platform .NET sample microservices and container based application that runs on Linux Windows and macOS. Powered by .NET 7, Docker Containers and Azure K… | ⭐ 24239 | `ddd` `ddd-patterns` `docker` `microservices` `netcore` | 2026-12-17 19:50:38 |
-| 15 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 🔥 Lean Algorithmic Trading Engine by QuantConnect (Python, C#) | ⭐ 23061 | `algorithm` `algorithmic-trading-engine` `c-sharp` `finance` `forex` | 2026-12-18 01:10:25 |
-| 16 | [thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) | 🔥 :honeybee: A collection of awesome .NET core libraries, tools, frameworks and software | ⭐ 21486 | `awesome` `awesome-list` `csharp` `dotnet-core` `list` | 2026-12-17 11:21:29 |
-| 17 | [bitwarden/server](https://github.com/bitwarden/server) | 🔥 Bitwarden infrastructure/backend (API, database, Docker, etc). | ⭐ 20856 | `api` `aspnet` `aspnetcore` `bitwarden` `csharp` | 2026-12-18 01:58:34 |
-| 18 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 🔥 The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. | ⭐ 20812 | `csharp` `hacktoberfest` `roslyn` `visual-basic` `visual-studio` | 2026-12-18 02:23:13 |
-| 19 | [jasontaylordev/CleanArchitecture](https://github.com/jasontaylordev/CleanArchitecture) | 🔥 Clean Architecture Solution Template for ASP.NET Core | ⭐ 20758 | `angular` `asp-net` `aspire` `clean-architecture` `dotnet` | 2026-12-17 07:41:48 |
-| 20 | [ppy/osu](https://github.com/ppy/osu) | 🔥 rhythm is just a *click* away! | ⭐ 19708 | `beatmap` `catch` `game` `mania` `osu` | 2026-12-18 02:17:14 |
-| 21 | [ardalis/CleanArchitecture](https://github.com/ardalis/CleanArchitecture) | 🔥 Clean Architecture Solution Template: A proven Clean Architecture Template for ASP.NET Core 11 | ⭐ 18574 | `architecture` `clean-architecture` `csharp` `ddd` `domain-driven-design` | 2026-12-17 20:28:49 |
+| 15 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 🔥 Lean Algorithmic Trading Engine by QuantConnect (Python, C#) | ⭐ 23078 | `algorithm` `algorithmic-trading-engine` `c-sharp` `finance` `forex` | 2026-12-19 02:17:11 |
+| 16 | [thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) | 🔥 :honeybee: A collection of awesome .NET core libraries, tools, frameworks and software | ⭐ 21488 | `awesome` `awesome-list` `csharp` `dotnet-core` `list` | 2026-12-18 14:26:42 |
+| 17 | [bitwarden/server](https://github.com/bitwarden/server) | 🔥 Bitwarden infrastructure/backend (API, database, Docker, etc). | ⭐ 20860 | `api` `aspnet` `aspnetcore` `bitwarden` `csharp` | 2026-12-19 02:19:23 |
+| 18 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 🔥 The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs. | ⭐ 20812 | `csharp` `hacktoberfest` `roslyn` `visual-basic` `visual-studio` | 2026-12-19 01:16:03 |
+| 19 | [jasontaylordev/CleanArchitecture](https://github.com/jasontaylordev/CleanArchitecture) | 🔥 Clean Architecture Solution Template for ASP.NET Core | ⭐ 20764 | `angular` `asp-net` `aspire` `clean-architecture` `dotnet` | 2026-12-18 20:34:32 |
+| 20 | [ppy/osu](https://github.com/ppy/osu) | 🔥 rhythm is just a *click* away! | ⭐ 19711 | `beatmap` `catch` `game` `mania` `osu` | 2026-12-18 21:11:09 |
+| 21 | [ardalis/CleanArchitecture](https://github.com/ardalis/CleanArchitecture) | 🔥 Clean Architecture Solution Template: A proven Clean Architecture Template for ASP.NET Core 11 | ⭐ 18575 | `architecture` `clean-architecture` `csharp` `ddd` `domain-driven-design` | 2026-12-18 11:27:13 |
 | 22 | [DapperLib/Dapper](https://github.com/DapperLib/Dapper) | 🔥 Dapper - a simple object mapper for .Net | ⭐ 18419 | `ado-net` `dapper` `sql` | 2026-12-17 16:38:51 |
-| 23 | [Jackett/Jackett](https://github.com/Jackett/Jackett) | 🔥 API Support for your favorite torrent trackers | ⭐ 16511 | `api` `couchpotato` `duckietv` `hacktoberfest` `indexer` | 2026-12-18 00:00:25 |
-| 24 | [MaterialDesignInXAML/MaterialDesignInXamlToolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) | 🔥 Google's Material Design in XAML & WPF, for C# & VB.Net. | ⭐ 16310 | `c-sharp` `design` `dragablz` `hacktoberfest` `hacktoberfest2020` | 2026-12-17 11:50:51 |
-| 25 | [nilaoda/N\_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | 🔥 \[.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported. | ⭐ 16181 | `command-line` `downloader` `m3u8` `m3u8-downloader` `m3u8-parser` | 2026-12-17 16:43:24 |
-| 26 | [dotnet/efcore](https://github.com/dotnet/efcore) | 🔥 EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations. | ⭐ 14827 | `aspnet-product` `c-sharp` `database` `dotnet-core` `dotnet-framework` | 2026-12-18 01:25:16 |
-| 27 | [abpframework/abp](https://github.com/abpframework/abp) | 🔥 Open-source web application framework for ASP.NET Core! Offers an opinionated architecture to build enterprise software solutions with best practices on top of… | ⭐ 14481 | `abp` `angular` `architecture` `aspnet` `aspnet-core` | 2026-12-17 15:04:07 |
-| 28 | [App-vNext/Polly](https://github.com/App-vNext/Polly) | 🔥 Polly is a .NET resilience and transient-fault-handling library that allows developers to express policies such as Retry, Circuit Breaker, Timeout, Bulkhead Is… | ⭐ 14260 | `circuit-breaker` `circuit-breaker-pattern` `dotnet` `fault-handler` `resilience` | 2026-12-16 23:51:23 |
+| 23 | [Jackett/Jackett](https://github.com/Jackett/Jackett) | 🔥 API Support for your favorite torrent trackers | ⭐ 16513 | `api` `couchpotato` `duckietv` `hacktoberfest` `indexer` | 2026-12-19 01:52:09 |
+| 24 | [MaterialDesignInXAML/MaterialDesignInXamlToolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) | 🔥 Google's Material Design in XAML & WPF, for C# & VB.Net. | ⭐ 16312 | `c-sharp` `design` `dragablz` `hacktoberfest` `hacktoberfest2020` | 2026-12-18 08:54:34 |
+| 25 | [nilaoda/N\_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | 🔥 \[.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported. | ⭐ 16177 | `command-line` `downloader` `m3u8` `m3u8-downloader` `m3u8-parser` | 2026-12-19 01:40:44 |
+| 26 | [dotnet/efcore](https://github.com/dotnet/efcore) | 🔥 EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations. | ⭐ 14828 | `aspnet-product` `c-sharp` `database` `dotnet-core` `dotnet-framework` | 2026-12-19 02:51:53 |
+| 27 | [abpframework/abp](https://github.com/abpframework/abp) | 🔥 Open-source web application framework for ASP.NET Core! Offers an opinionated architecture to build enterprise software solutions with best practices on top of… | ⭐ 14480 | `abp` `angular` `architecture` `aspnet` `aspnet-core` | 2026-12-18 08:17:03 |
+| 28 | [App-vNext/Polly](https://github.com/App-vNext/Polly) | 🔥 Polly is a .NET resilience and transient-fault-handling library that allows developers to express policies such as Retry, Circuit Breaker, Timeout, Bulkhead Is… | ⭐ 14260 | `circuit-breaker` `circuit-breaker-pattern` `dotnet` `fault-handler` `resilience` | 2026-12-18 14:15:18 |
 | 29 | [QuestPDF/QuestPDF](https://github.com/QuestPDF/QuestPDF) | 🔥 QuestPDF is a modern library for PDF document generation. Its fluent C# API lets you design complex layouts with clean, readable code. Create documents using a… | ⭐ 14233 | `c-sharp` `dotnet-core` `export` `generation` `html` | 2026-12-17 15:41:06 |
-| 30 | [kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd) | 🔥 Full Modular Monolith application with Domain-Driven Design approach. | ⭐ 14179 | `architecture` `clean-architecture` `clean-code` `cqrs` `ddd` | 2026-12-18 02:54:12 |
-| 31 | [nilaoda/BBDown](https://github.com/nilaoda/BBDown) | 🔥 Bilibili Downloader. 一个命令行式哔哩哔哩下载器. | ⭐ 13807 | `downloader` | 2026-12-17 01:55:28 |
-| 32 | [OdysseusYuan/LKY\_OfficeTools](https://github.com/OdysseusYuan/LKY_OfficeTools) | 🔥 一键自动化 下载、安装、激活 Office 的利器。 | ⭐ 13115 | `access` `email` `excel` `kms` `lync` | 2026-12-17 16:19:41 |
-| 33 | [dotnet/csharplang](https://github.com/dotnet/csharplang) | 🔥 The official repo for the design of the C# programming language | ⭐ 12753 | `csharp` `language-design` | 2026-12-17 22:29:45 |
-| 34 | [aspnetboilerplate/aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) | 🔥 ASP.NET Boilerplate: application framework for ASP.NET Core. Left active open-source development in May 2026; still maintained for ASP.NET Zero, which is activ… | ⭐ 12002 | `abp` `architecture` `aspnet` `aspnet-core` `aspnetcore` | 2026-12-17 09:47:49 |
+| 30 | [kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd) | 🔥 Full Modular Monolith application with Domain-Driven Design approach. | ⭐ 14181 | `architecture` `clean-architecture` `clean-code` `cqrs` `ddd` | 2026-12-18 17:31:44 |
+| 31 | [nilaoda/BBDown](https://github.com/nilaoda/BBDown) | 🔥 Bilibili Downloader. 一个命令行式哔哩哔哩下载器. | ⭐ 13808 | `downloader` | 2026-12-18 09:18:16 |
+| 32 | [OdysseusYuan/LKY\_OfficeTools](https://github.com/OdysseusYuan/LKY_OfficeTools) | 🔥 一键自动化 下载、安装、激活 Office 的利器。 | ⭐ 13123 | `access` `email` `excel` `kms` `lync` | 2026-12-19 01:05:03 |
+| 33 | [dotnet/csharplang](https://github.com/dotnet/csharplang) | 🔥 The official repo for the design of the C# programming language | ⭐ 12754 | `csharp` `language-design` | 2026-12-18 17:23:38 |
+| 34 | [aspnetboilerplate/aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) | 🔥 ASP.NET Boilerplate: application framework for ASP.NET Core. Left active open-source development in May 2026; still maintained for ASP.NET Zero, which is activ… | ⭐ 12001 | `abp` `architecture` `aspnet` `aspnet-core` `aspnetcore` | 2026-12-18 08:53:37 |
 | 35 | [LuckyPennySoftware/MediatR](https://github.com/LuckyPennySoftware/MediatR) | 🔥 Simple, unambitious mediator implementation in .NET | ⭐ 11841 | `hacktoberfest` | 2026-12-17 15:18:47 |
-| 36 | [chocolatey/choco](https://github.com/chocolatey/choco) | 🔥 Chocolatey - the package manager for Windows | ⭐ 11581 | `c-sharp` `chocolatey` `hacktoberfest` `package-management` `package-manager` | 2026-12-18 00:31:33 |
-| 37 | [dotnet/BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet) | 🔥 Powerful .NET library for benchmarking | ⭐ 11541 | `benchmark` `benchmarking` `c-sharp` `csharp` `dotnet` | 2026-12-17 08:30:34 |
-| 38 | [mono/mono](https://github.com/mono/mono) | 🔥 Mono open source ECMA CLI, C# and .NET implementation. | ⭐ 11479 | `android` `csharp` `dotnet` `garbage-collector` `ios` | 2026-12-16 23:58:09 |
+| 36 | [chocolatey/choco](https://github.com/chocolatey/choco) | 🔥 Chocolatey - the package manager for Windows | ⭐ 11580 | `c-sharp` `chocolatey` `hacktoberfest` `package-management` `package-manager` | 2026-12-18 19:55:42 |
+| 37 | [dotnet/BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet) | 🔥 Powerful .NET library for benchmarking | ⭐ 11542 | `benchmark` `benchmarking` `c-sharp` `csharp` `dotnet` | 2026-12-18 14:10:59 |
+| 38 | [mono/mono](https://github.com/mono/mono) | 🔥 Mono open source ECMA CLI, C# and .NET implementation. | ⭐ 11480 | `android` `csharp` `dotnet` `garbage-collector` `ios` | 2026-12-18 03:09:58 |
 | 39 | [tui-cs/Terminal.Gui](https://github.com/tui-cs/Terminal.Gui) | 🔥 Cross Platform Terminal UI toolkit for .NET | ⭐ 11345 | `console` `console-application` `cross-platform` `csharp` `curses` | 2026-12-17 00:27:42 |
-| 40 | [mRemoteNG/mRemoteNG](https://github.com/mRemoteNG/mRemoteNG) | 🔥 mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager. | ⭐ 11272 | `c-sharp` `mremoteng` `multi-protocol` `rdp` `remote-access` | 2026-12-17 20:19:12 |
-| 41 | [dotnet/orleans](https://github.com/dotnet/orleans) | 🔥 Cloud Native application framework for .NET | ⭐ 10940 | `actor-model` `actors` `cloud-computing` `cloud-native` `concurrency` | 2026-12-17 22:42:20 |
+| 40 | [mRemoteNG/mRemoteNG](https://github.com/mRemoteNG/mRemoteNG) | 🔥 mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager. | ⭐ 11276 | `c-sharp` `mremoteng` `multi-protocol` `rdp` `remote-access` | 2026-12-18 21:36:16 |
+| 41 | [dotnet/orleans](https://github.com/dotnet/orleans) | 🔥 Cloud Native application framework for .NET | ⭐ 10941 | `actor-model` `actors` `cloud-computing` `cloud-native` `concurrency` | 2026-12-18 22:05:53 |
 | 42 | [MathewSachin/Captura](https://github.com/MathewSachin/Captura) | 🔥 Capture Screen, Audio, Cursor, Mouse Clicks and Keystrokes | ⭐ 10908 | `capture` `chocolatey` `dotnet` `gif` `keystrokes` | 2026-12-17 05:49:32 |
-| 43 | [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) | 🔥 ”深蓝词库转换“ 一款开源免费的输入法词库转换程序 | ⭐ 10662 | `c-sharp` `chinese-characters` `converter` `dotnet` `dotnet-core` | 2026-12-17 23:36:33 |
+| 43 | [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) | 🔥 ”深蓝词库转换“ 一款开源免费的输入法词库转换程序 | ⭐ 10665 | `c-sharp` `chinese-characters` `converter` `dotnet` `dotnet-core` | 2026-12-19 03:01:20 |
 | 44 | [dodyg/practical-aspnetcore](https://github.com/dodyg/practical-aspnetcore) | 🔥 Practical samples of ASP.NET Core 11, 10, 9, 8.0, 7.0, 6.0, 5.0, 3.1, 2.2, and 2.1,projects you can use. Readme contains explanations on all projects. | ⭐ 10411 | `asp-net-core` `aspnet-core` `aspnetcore` `dotnet-core` `hacktoberfest` | 2026-12-17 18:41:46 |
 | 45 | [cefsharp/CefSharp](https://github.com/cefsharp/CefSharp) | 🔥 .NET (WPF and Windows Forms) bindings for the Chromium Embedded Framework | ⭐ 10265 | `browser` `c-plus-plus` `c-sharp` `cefsharp` `framework` | 2026-12-17 06:54:42 |
-| 46 | [nopSolutions/nopCommerce](https://github.com/nopSolutions/nopCommerce) | 🔥 ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart. | ⭐ 10195 | `asp-net` `asp-net-core` `aspnet` `aspnetcore` `cart` | 2026-12-17 11:51:45 |
+| 46 | [nopSolutions/nopCommerce](https://github.com/nopSolutions/nopCommerce) | 🔥 ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart. | ⭐ 10195 | `asp-net` `asp-net-core` `aspnet` `aspnetcore` `cart` | 2026-12-18 14:08:15 |
 | 47 | [HangfireIO/Hangfire](https://github.com/HangfireIO/Hangfire) | 🔥 An easy way to perform background job processing in .NET and .NET Core applications. No Windows Service or separate process required | ⭐ 10157 | `background-jobs` `background-thread` `background-worker` `dotnet` `dotnet-core` | 2026-12-17 00:15:08 |
-| 48 | [Humanizr/Humanizer](https://github.com/Humanizr/Humanizer) | 🔥 Humanizer meets all your .NET needs for manipulating and displaying strings, enums, dates, times, timespans, numbers and quantities | ⭐ 10055 | `hacktoberfest` `localization` | 2026-12-17 15:14:11 |
-| 49 | [quasar/Quasar](https://github.com/quasar/Quasar) | 🔥 Remote Administration Tool for Windows | ⭐ 9909 | `administration` `c-sharp` `dotnet` `mono` `net` | 2026-12-17 04:00:33 |
-| 50 | [MahApps/MahApps.Metro](https://github.com/MahApps/MahApps.Metro) | 🔥 A framework that allows developers to cobble together a better UI for their own WPF applications with minimal effort. | ⭐ 9842 | `c-sharp` `hacktoberfest` `mahapps` `metro` `modern` | 2026-12-17 06:36:04 |
+| 48 | [Humanizr/Humanizer](https://github.com/Humanizr/Humanizer) | 🔥 Humanizer meets all your .NET needs for manipulating and displaying strings, enums, dates, times, timespans, numbers and quantities | ⭐ 10058 | `hacktoberfest` `localization` | 2026-12-18 16:27:59 |
+| 49 | [quasar/Quasar](https://github.com/quasar/Quasar) | 🔥 Remote Administration Tool for Windows | ⭐ 9909 | `administration` `c-sharp` `dotnet` `mono` `net` | 2026-12-18 23:55:14 |
+| 50 | [MahApps/MahApps.Metro](https://github.com/MahApps/MahApps.Metro) | 🔥 A framework that allows developers to cobble together a better UI for their own WPF applications with minimal effort. | ⭐ 9843 | `c-sharp` `hacktoberfest` `mahapps` `metro` `modern` | 2026-12-18 12:46:50 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -762,24 +763,24 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | 🔥 Firefly III: a personal finances manager | ⭐ 25518 | `accounting` `budget` `budgeting` `budgets` `cash-flow` | 2026-12-17 21:54:06 |
-| 2 | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 🔥 Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving … | ⭐ 22102 | `analytics` `growth` `hacktoberfest` `intranet` `log` | 2026-12-18 01:56:47 |
-| 3 | [easychen/howto-make-more-money](https://github.com/easychen/howto-make-more-money) | 🔥 程序员如何优雅的挣零花钱，2.0版，升级为小书了。Most of this not work outside China , so no English translate | ⭐ 18784 |  | 2026-12-17 01:37:04 |
+| 1 | [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | 🔥 Firefly III: a personal finances manager | ⭐ 25526 | `accounting` `budget` `budgeting` `budgets` `cash-flow` | 2026-12-18 22:54:11 |
+| 2 | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 🔥 Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving … | ⭐ 22101 | `analytics` `growth` `hacktoberfest` `intranet` `log` | 2026-12-18 16:55:25 |
+| 3 | [easychen/howto-make-more-money](https://github.com/easychen/howto-make-more-money) | 🔥 程序员如何优雅的挣零花钱，2.0版，升级为小书了。Most of this not work outside China , so no English translate | ⭐ 18785 |  | 2026-12-18 12:52:43 |
 | 4 | [erusev/parsedown](https://github.com/erusev/parsedown) | 🔥 Better Markdown Parser in PHP | ⭐ 15047 | `markdown` `markdown-parser` `parser` `php` | 2026-12-17 07:47:54 |
-| 5 | [walkor/workerman](https://github.com/walkor/workerman) | 🔥 An asynchronous event driven PHP socket framework. Supports HTTP, Websocket, SSL and other custom protocols. | ⭐ 11557 | `asynchronous` `event-driven` `high-performance` `php` `socket` | 2026-12-17 07:46:52 |
-| 6 | [kanboard/kanboard](https://github.com/kanboard/kanboard) | 🔥 Kanban project management software | ⭐ 10015 | `agile` `kanban` `kanboard` `project-management` `self-hosted` | 2026-12-17 20:20:51 |
-| 7 | [crmeb/CRMEB](https://github.com/crmeb/CRMEB) | 🔥 🔥CRMEB开源商城免费开源多语言商城系统，Tp6框架商城，系统可商用；包含小程序商城、H5商城、公众号商城、PC商城、App，支持分销、拼团、砍价、秒杀、优惠券、积分、会员等级、小程序直播、页面DIY，前后端分离，方便二开，更有详细使用文档、接口文档、数据字典、二开文档/视频教程，欢迎大家提出宝贵意见和建议 | ⭐ 9516 | `b2c` `form-create` `ivewui` `o2o` `php` | 2026-12-17 10:13:48 |
-| 8 | [vrana/adminer](https://github.com/vrana/adminer) | 🔥 Database management in a single PHP file | ⭐ 7991 | `database` `database-management` `mariadb` `mssql` `mysql` | 2026-12-17 13:50:17 |
-| 9 | [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) | 🔥 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡 | ⭐ 6129 |  | 2026-12-18 01:46:02 |
-| 10 | [kuaifan/dootask](https://github.com/kuaifan/dootask) | 🔥 DooTask是一款开源在线项目任务管理工具，提供各类文档协作工具、在线思维导图、在线流程图、项目管理、任务分发、即时IM，文件管理等工具；同时消息功能使用非对称加密技术让你的沟通更安全。 | ⭐ 5644 | `dootask` `project-management` `project-manager` `remote-work` `task-management-system` | 2026-12-17 16:42:42 |
-| 11 | [hlmd/Postman-cn](https://github.com/hlmd/Postman-cn) | 🔥 Postman汉化中文版 | ⭐ 5608 | `chinese` `postman` | 2026-12-17 07:42:24 |
+| 5 | [walkor/workerman](https://github.com/walkor/workerman) | 🔥 An asynchronous event driven PHP socket framework. Supports HTTP, Websocket, SSL and other custom protocols. | ⭐ 11558 | `asynchronous` `event-driven` `high-performance` `php` `socket` | 2026-12-18 07:21:31 |
+| 6 | [kanboard/kanboard](https://github.com/kanboard/kanboard) | 🔥 Kanban project management software | ⭐ 10019 | `agile` `kanban` `kanboard` `project-management` `self-hosted` | 2026-12-19 00:54:58 |
+| 7 | [crmeb/CRMEB](https://github.com/crmeb/CRMEB) | 🔥 🔥CRMEB开源商城免费开源多语言商城系统，Tp6框架商城，系统可商用；包含小程序商城、H5商城、公众号商城、PC商城、App，支持分销、拼团、砍价、秒杀、优惠券、积分、会员等级、小程序直播、页面DIY，前后端分离，方便二开，更有详细使用文档、接口文档、数据字典、二开文档/视频教程，欢迎大家提出宝贵意见和建议 | ⭐ 9517 | `b2c` `form-create` `ivewui` `o2o` `php` | 2026-12-18 17:44:24 |
+| 8 | [vrana/adminer](https://github.com/vrana/adminer) | 🔥 Database management in a single PHP file | ⭐ 7993 | `database` `database-management` `mariadb` `mssql` `mysql` | 2026-12-18 16:49:23 |
+| 9 | [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) | 🔥 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡 | ⭐ 6137 |  | 2026-12-19 01:26:58 |
+| 10 | [kuaifan/dootask](https://github.com/kuaifan/dootask) | 🔥 DooTask是一款开源在线项目任务管理工具，提供各类文档协作工具、在线思维导图、在线流程图、项目管理、任务分发、即时IM，文件管理等工具；同时消息功能使用非对称加密技术让你的沟通更安全。 | ⭐ 5644 | `dootask` `project-management` `project-manager` `remote-work` `task-management-system` | 2026-12-19 02:16:41 |
+| 11 | [hlmd/Postman-cn](https://github.com/hlmd/Postman-cn) | 🔥 Postman汉化中文版 | ⭐ 5607 | `chinese` `postman` | 2026-12-18 06:26:46 |
 | 12 | [yansongda/pay](https://github.com/yansongda/pay) | 🔥 可能是我用过的最优雅的 Alipay/WeChat/Douyin/Unipay/江苏银行 的支付 SDK 扩展包了 | ⭐ 5391 | `alipay` `douyin` `hyperf` `laravel-pay` `pay` | 2026-12-17 16:55:20 |
-| 13 | [fecshop/yii2\_fecshop](https://github.com/fecshop/yii2_fecshop) | 🔥 yii2 ( PHP ) fecmall（fecshop） core code used for ecommerce shop 多语言多货币多入口的开源电商 B2C 商城，支持移动端vue, app, html5，微信小程序微店，微信小程序商城等 | ⭐ 5256 | `b2c` `cart` `ecommerce` `fecmall` `fecshop` | 2026-12-17 08:22:25 |
-| 14 | [zyx0814/dzzoffice](https://github.com/zyx0814/dzzoffice) | 🔥 dzzoffice | ⭐ 4057 |  | 2026-12-17 10:27:28 |
-| 15 | [espocrm/espocrm](https://github.com/espocrm/espocrm) | 🔥 EspoCRM – Open Source CRM Application | ⭐ 3736 | `calendar` `contacts` `crm` `crm-platform` `crm-system` | 2026-12-17 22:21:27 |
-| 16 | [craftcms/cms](https://github.com/craftcms/cms) | 🔥 Build bespoke content experiences with Craft. | ⭐ 3633 | `cms` `content-management` `craft3` `craft4` `craftcms` | 2026-12-16 17:11:03 |
-| 17 | [owner888/phpspider](https://github.com/owner888/phpspider) | 🔥 《我用爬虫一天时间“偷了”知乎一百万用户，只为证明PHP是世界上最好的语言 》所使用的程序 | ⭐ 3457 | `php` `phpspider` | 2026-12-17 01:00:43 |
-| 18 | [guanguans/favorite-link](https://github.com/guanguans/favorite-link) | 🔥 ❤️ 每天收集喜欢的开源项目。 | ⭐ 3363 | `awesome` `awesome-links` `awesome-list` `awesome-lists` `feed` | 2026-12-17 13:29:47 |
+| 13 | [fecshop/yii2\_fecshop](https://github.com/fecshop/yii2_fecshop) | 🔥 yii2 ( PHP ) fecmall（fecshop） core code used for ecommerce shop 多语言多货币多入口的开源电商 B2C 商城，支持移动端vue, app, html5，微信小程序微店，微信小程序商城等 | ⭐ 5255 | `b2c` `cart` `ecommerce` `fecmall` `fecshop` | 2026-12-18 08:52:07 |
+| 14 | [zyx0814/dzzoffice](https://github.com/zyx0814/dzzoffice) | 🔥 dzzoffice | ⭐ 4058 |  | 2026-12-18 16:23:37 |
+| 15 | [espocrm/espocrm](https://github.com/espocrm/espocrm) | 🔥 EspoCRM – Open Source CRM Application | ⭐ 3739 | `calendar` `contacts` `crm` `crm-platform` `crm-system` | 2026-12-18 19:51:49 |
+| 16 | [craftcms/cms](https://github.com/craftcms/cms) | 🔥 Build bespoke content experiences with Craft. | ⭐ 3633 | `cms` `content-management` `craft3` `craft4` `craftcms` | 2026-12-19 00:05:44 |
+| 17 | [owner888/phpspider](https://github.com/owner888/phpspider) | 🔥 《我用爬虫一天时间“偷了”知乎一百万用户，只为证明PHP是世界上最好的语言 》所使用的程序 | ⭐ 3456 | `php` `phpspider` | 2026-12-18 15:55:21 |
+| 18 | [guanguans/favorite-link](https://github.com/guanguans/favorite-link) | 🔥 ❤️ 每天收集喜欢的开源项目。 | ⭐ 3366 | `awesome` `awesome-links` `awesome-list` `awesome-lists` `feed` | 2026-12-18 20:18:26 |
 | 19 | [overtrue/easy-sms](https://github.com/overtrue/easy-sms) | 🔥 📲 一款多渠道的短信发送轮子 | ⭐ 3335 | `php-sms` `sms` `sms-client` `sms-gateway` | 2026-12-16 22:05:27 |
 | 20 | [TIGERB/easy-tips](https://github.com/TIGERB/easy-tips) | 🔥 A little Tips in my Code Career with Go\&PHP 🥳🥳🥳 | ⭐ 2706 | `go` `go-patterns` `golang` `linux-commands` `mysql` | 2026-12-09 03:30:49 |
 | 21 | [tenancy/multi-tenant](https://github.com/tenancy/multi-tenant) | 🔥 Run multiple websites using the same Laravel installation while keeping tenant specific data separated for fully independent multi-domain setups, previously gi… | ⭐ 2599 | `hacktoberfest` `laravel` `multi-domain` `multi-tenancy` `multi-tenant` | 2026-12-14 10:53:22 |
@@ -828,56 +829,56 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 🔥 Design patterns implemented in Java | ⭐ 94981 | `awesome-list` `design-patterns` `hacktoberfest` `java` `principles` | 2026-12-18 03:06:57 |
-| 2 | [macrozheng/mall](https://github.com/macrozheng/mall) | 🔥 mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内… | ⭐ 85107 | `docker` `elasticsearch` `elk` `java` `mongodb` | 2026-12-18 01:17:11 |
-| 3 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | 🔥 Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. | ⭐ 81974 | `framework` `java` `spring` `spring-boot` | 2026-12-18 02:20:44 |
-| 4 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 🔥 Free and Open Source, Distributed, RESTful Search Engine | ⭐ 79563 | `elasticsearch` `java` `search-engine` | 2026-12-18 00:45:11 |
-| 5 | [doocs/advanced-java](https://github.com/doocs/advanced-java) | 🔥 😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识 | ⭐ 79195 | `advanced-java` `distributed-search-engine` `distributed-systems` `doocs` `dubbo` | 2026-12-17 16:14:32 |
-| 6 | [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) | 🔥 Spring Framework | ⭐ 60360 | `spring` `spring-framework` `spring-mvc` | 2026-12-18 00:54:52 |
-| 7 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 🔥 Free universal database tool and SQL client | ⭐ 52728 | `ai` `database` `databricks` `db2` `dbeaver` | 2026-12-17 12:57:43 |
-| 8 | [skylot/jadx](https://github.com/skylot/jadx) | 🔥 Dex to Java decompiler | ⭐ 52377 | `android` `decompiler` `dex` `java` | 2026-12-18 02:20:44 |
-| 9 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 🔥 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流… | ⭐ 48822 | `activiti` `agent` `ai` `antd` `claude-code` | 2026-12-18 01:11:59 |
-| 10 | [apache/dubbo](https://github.com/apache/dubbo) | 🔥 The java implementation of Apache Dubbo. An RPC and microservice framework. | ⭐ 41567 | `distributed-systems` `dubbo` `framework` `grpc` `http` | 2026-12-17 21:09:49 |
-| 11 | [halo-dev/halo](https://github.com/halo-dev/halo) | 🔥 Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 | ⭐ 40724 | `blog` `blog-engine` `cms` `content-management-system` `halo` | 2026-12-18 01:49:23 |
-| 12 | [alibaba/arthas](https://github.com/alibaba/arthas) | 🔥 Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas | ⭐ 37652 | `agent` `alibaba` `arthas` `classloader` `diagnosis` | 2026-12-18 02:18:32 |
-| 13 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | 🔥 A browser automation framework and ecosystem. | ⭐ 34663 | `dotnet` `java` `javascript` `python` `ruby` | 2026-12-17 23:47:17 |
-| 14 | [apache/kafka](https://github.com/apache/kafka) | 🔥 Apache Kafka - A distributed event streaming platform | ⭐ 34501 | `java` `kafka` `scala` `streaming` | 2026-12-18 01:06:36 |
-| 15 | [alibaba/nacos](https://github.com/alibaba/nacos) | 🔥 an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications. | ⭐ 33584 | `a2a-registry` `agent` `ai-registry` `configuration-management` `distributed-configuration` | 2026-12-18 01:15:13 |
-| 16 | [alibaba/easyexcel](https://github.com/alibaba/easyexcel) | 🔥 快速、简洁、解决大文件内存溢出的java处理Excel工具 | ⭐ 33487 | `excel` `java` `jxl` `oom` `poi` | 2026-12-17 09:48:01 |
-| 17 | [binarywang/WxJava](https://github.com/binarywang/WxJava) | 🔥 微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发 | ⭐ 33241 | `cp` `hacktoberfest` `java` `miniapp` `miniprogram` | 2026-12-18 02:37:55 |
-| 18 | [xuxueli/xxl-job](https://github.com/xuxueli/xxl-job) | 🔥 A distributed task scheduling framework.（分布式任务调度平台XXL-JOB） | ⭐ 30716 | `cron` `distributed` `glue` `java` `job` | 2026-12-18 02:50:44 |
-| 19 | [ityouknow/spring-boot-examples](https://github.com/ityouknow/spring-boot-examples) | 🔥 about learning Spring Boot via examples. Spring Boot 教程、技术栈示例代码，快速简单上手教程。 | ⭐ 30388 | `docker` `docker-composer` `fastdfs` `java` `mongodb` | 2026-12-17 08:21:25 |
-| 20 | [apolloconfig/apollo](https://github.com/apolloconfig/apollo) | 🔥 Apollo is a reliable configuration management system suitable for microservice configuration management scenarios. | ⭐ 29827 | `config-management` `configuration-management` `distributed-configuration` `microservices` `spring-boot` | 2026-12-18 01:11:20 |
-| 21 | [alibaba/canal](https://github.com/alibaba/canal) | 🔥 阿里巴巴 MySQL binlog 增量订阅&消费组件 | ⭐ 29747 |  | 2026-12-17 08:08:12 |
-| 22 | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 🔥 Spring Cloud Alibaba provides a one-stop solution for application development for the distributed solutions of Alibaba middleware. | ⭐ 29148 | `alibaba` `alibaba-middleware` `alibaba-oss` `aliyun` `circuit-breaker` | 2026-12-17 05:50:22 |
-| 23 | [wuyouzhuguli/SpringAll](https://github.com/wuyouzhuguli/SpringAll) | 🔥 循序渐进，学习Spring Boot、Spring Boot & Shiro、Spring Batch、Spring Cloud、Spring Cloud Alibaba、Spring Security & Spring Security OAuth2，博客Spring系列源码：https://mrbird.cc | ⭐ 28885 | `learning` `shiro` `spring-boot` `spring-boot-learning` `spring-cloud` | 2026-12-17 06:41:59 |
-| 24 | [alibaba/druid](https://github.com/alibaba/druid) | 🔥 阿里云计算平台DataWorks(https://help.aliyun.com/document\_detail/137663.html) 团队出品，为监控而生的数据库连接池 | ⭐ 28125 |  | 2026-12-17 01:54:33 |
+| 1 | [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 🔥 Design patterns implemented in Java | ⭐ 94978 | `awesome-list` `design-patterns` `hacktoberfest` `java` `principles` | 2026-12-19 02:26:23 |
+| 2 | [macrozheng/mall](https://github.com/macrozheng/mall) | 🔥 mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内… | ⭐ 85115 | `docker` `elasticsearch` `elk` `java` `mongodb` | 2026-12-18 20:38:04 |
+| 3 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | 🔥 Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. | ⭐ 81993 | `framework` `java` `spring` `spring-boot` | 2026-12-19 01:35:52 |
+| 4 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 🔥 Free and Open Source, Distributed, RESTful Search Engine | ⭐ 79591 | `elasticsearch` `java` `search-engine` | 2026-12-19 01:47:53 |
+| 5 | [doocs/advanced-java](https://github.com/doocs/advanced-java) | 🔥 😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识 | ⭐ 79195 | `advanced-java` `distributed-search-engine` `distributed-systems` `doocs` `dubbo` | 2026-12-18 09:30:01 |
+| 6 | [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) | 🔥 Spring Framework | ⭐ 60363 | `spring` `spring-framework` `spring-mvc` | 2026-12-19 01:47:19 |
+| 7 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 🔥 Free universal database tool and SQL client | ⭐ 52729 | `ai` `database` `databricks` `db2` `dbeaver` | 2026-12-19 02:29:52 |
+| 8 | [skylot/jadx](https://github.com/skylot/jadx) | 🔥 Dex to Java decompiler | ⭐ 52386 | `android` `decompiler` `dex` `java` | 2026-12-19 02:54:47 |
+| 9 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 🔥 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流… | ⭐ 48834 | `activiti` `agent` `ai` `antd` `claude-code` | 2026-12-19 02:19:33 |
+| 10 | [apache/dubbo](https://github.com/apache/dubbo) | 🔥 The java implementation of Apache Dubbo. An RPC and microservice framework. | ⭐ 41568 | `distributed-systems` `dubbo` `framework` `grpc` `http` | 2026-12-18 14:05:05 |
+| 11 | [halo-dev/halo](https://github.com/halo-dev/halo) | 🔥 Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 | ⭐ 40738 | `blog` `blog-engine` `cms` `content-management-system` `halo` | 2026-12-19 01:52:29 |
+| 12 | [alibaba/arthas](https://github.com/alibaba/arthas) | 🔥 Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas | ⭐ 37653 | `agent` `alibaba` `arthas` `classloader` `diagnosis` | 2026-12-18 13:18:37 |
+| 13 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | 🔥 A browser automation framework and ecosystem. | ⭐ 34662 | `dotnet` `java` `javascript` `python` `ruby` | 2026-12-18 19:55:26 |
+| 14 | [apache/kafka](https://github.com/apache/kafka) | 🔥 Apache Kafka - A distributed event streaming platform | ⭐ 34508 | `java` `kafka` `scala` `streaming` | 2026-12-18 19:58:53 |
+| 15 | [alibaba/nacos](https://github.com/alibaba/nacos) | 🔥 an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications. | ⭐ 33587 | `a2a-registry` `agent` `ai-registry` `configuration-management` `distributed-configuration` | 2026-12-18 08:29:01 |
+| 16 | [alibaba/easyexcel](https://github.com/alibaba/easyexcel) | 🔥 快速、简洁、解决大文件内存溢出的java处理Excel工具 | ⭐ 33486 | `excel` `java` `jxl` `oom` `poi` | 2026-12-18 07:03:07 |
+| 17 | [binarywang/WxJava](https://github.com/binarywang/WxJava) | 🔥 微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发 | ⭐ 33241 | `cp` `hacktoberfest` `java` `miniapp` `miniprogram` | 2026-12-18 08:22:44 |
+| 18 | [xuxueli/xxl-job](https://github.com/xuxueli/xxl-job) | 🔥 A distributed task scheduling framework.（分布式任务调度平台XXL-JOB） | ⭐ 30718 | `cron` `distributed` `glue` `java` `job` | 2026-12-18 09:12:53 |
+| 19 | [ityouknow/spring-boot-examples](https://github.com/ityouknow/spring-boot-examples) | 🔥 about learning Spring Boot via examples. Spring Boot 教程、技术栈示例代码，快速简单上手教程。 | ⭐ 30389 | `docker` `docker-composer` `fastdfs` `java` `mongodb` | 2026-12-18 13:48:46 |
+| 20 | [apolloconfig/apollo](https://github.com/apolloconfig/apollo) | 🔥 Apollo is a reliable configuration management system suitable for microservice configuration management scenarios. | ⭐ 29829 | `config-management` `configuration-management` `distributed-configuration` `microservices` `spring-boot` | 2026-12-18 09:53:46 |
+| 21 | [alibaba/canal](https://github.com/alibaba/canal) | 🔥 阿里巴巴 MySQL binlog 增量订阅&消费组件 | ⭐ 29748 |  | 2026-12-18 03:46:11 |
+| 22 | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 🔥 Spring Cloud Alibaba provides a one-stop solution for application development for the distributed solutions of Alibaba middleware. | ⭐ 29150 | `alibaba` `alibaba-middleware` `alibaba-oss` `aliyun` `circuit-breaker` | 2026-12-18 08:56:02 |
+| 23 | [wuyouzhuguli/SpringAll](https://github.com/wuyouzhuguli/SpringAll) | 🔥 循序渐进，学习Spring Boot、Spring Boot & Shiro、Spring Batch、Spring Cloud、Spring Cloud Alibaba、Spring Security & Spring Security OAuth2，博客Spring系列源码：https://mrbird.cc | ⭐ 28883 | `learning` `shiro` `spring-boot` `spring-boot-learning` `spring-cloud` | 2026-12-19 01:11:14 |
+| 24 | [alibaba/druid](https://github.com/alibaba/druid) | 🔥 阿里云计算平台DataWorks(https://help.aliyun.com/document\_detail/137663.html) 团队出品，为监控而生的数据库连接池 | ⭐ 28123 |  | 2026-12-19 01:03:08 |
 | 25 | [lenve/vhr](https://github.com/lenve/vhr) | 🔥 微人事是一个前后端分离的人力资源管理系统，项目采用SpringBoot+Vue开发。 | ⭐ 27996 |  | 2026-12-17 07:49:30 |
-| 26 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | 🔥 Jenkins automation server | ⭐ 26856 | `cicd` `continuous-delivery` `continuous-deployment` `continuous-integration` `devops` | 2026-12-17 21:38:58 |
-| 27 | [qiurunze123/miaosha](https://github.com/qiurunze123/miaosha) | 🔥 ⭐⭐⭐⭐秒杀系统设计与实现.互联网工程师进阶与分析🙋🐓 | ⭐ 26531 |  | 2026-12-17 14:42:52 |
+| 26 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | 🔥 Jenkins automation server | ⭐ 26860 | `cicd` `continuous-delivery` `continuous-deployment` `continuous-integration` `devops` | 2026-12-19 01:34:33 |
+| 27 | [qiurunze123/miaosha](https://github.com/qiurunze123/miaosha) | 🔥 ⭐⭐⭐⭐秒杀系统设计与实现.互联网工程师进阶与分析🙋🐓 | ⭐ 26532 |  | 2026-12-18 08:20:00 |
 | 28 | [apache/incubator-seata](https://github.com/apache/incubator-seata) | 🔥 :fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution. | ⭐ 25996 | `at` `consistency` `distributed-transaction` `microservice` `saga` | 2026-12-17 07:43:18 |
-| 29 | [apache/skywalking](https://github.com/apache/skywalking) | 🔥 APM, Application Performance Monitoring System | ⭐ 25045 | `apm` `dapper` `distributed-tracing` `ebpf` `logging` | 2026-12-17 17:52:44 |
-| 30 | [dataease/dataease](https://github.com/dataease/dataease) | 🔥 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. | ⭐ 24791 | `apache-doris` `business-intelligence` `data-analysis` `data-visualization` `echarts` | 2026-12-17 18:08:23 |
-| 31 | [proxyee-down-org/proxyee-down](https://github.com/proxyee-down-org/proxyee-down) | 🔥 http下载工具，基于http代理，支持多连接分块下载 | ⭐ 24563 |  | 2026-12-17 03:38:52 |
-| 32 | [alibaba/Sentinel](https://github.com/alibaba/Sentinel) | 🔥 A powerful flow control component enabling reliability, resilience and monitoring for microservices. (面向云原生微服务的高可用流控防护组件) | ⭐ 23145 | `alibaba` `circuit-breaker` `cloud-native` `java` `microservice` | 2026-12-17 16:30:48 |
-| 33 | [oracle/graal](https://github.com/oracle/graal) | 🔥 GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resources 🚀 | ⭐ 21775 | `aot` `compiler` `graalvm` `java` | 2026-12-17 13:18:08 |
-| 34 | [CarGuo/GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) | 🔥 Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, an… | ⭐ 21531 | `16k` `android` `exoplayer` `ffmpeg` `gsy` | 2026-12-16 22:04:59 |
-| 35 | [apache/shardingsphere](https://github.com/apache/shardingsphere) | 🔥 Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases. | ⭐ 20847 | `bigdata` `data-encryption` `data-pipeline` `database` `database-cluster` | 2026-12-17 17:11:37 |
-| 36 | [didi/DoKit](https://github.com/didi/DoKit) | 🔥 一款面向泛前端产品研发全生命周期的效率平台。 | ⭐ 20404 | `android` `ios` `miniapp` `mockgps` `monitoring` | 2026-12-17 00:54:19 |
-| 37 | [YunaiV/yudao-cloud](https://github.com/YunaiV/yudao-cloud) | 🔥 ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Cloud Alibaba + MyBatis Plus + Vue & Element 实现的后台管理系统 + 用户小程序，支持 RBAC 动态权限、多租户、数据权限、工作流、三方登录、支付、短信、商城、CRM、ERP、MES… | ⭐ 19919 | `dubbo` `elasticsearch` `mall` `mysql` `nacos` | 2026-12-18 02:45:38 |
-| 38 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | 🔥 ✨ 开源、免费、一站式 Java 权限认证框架，让鉴权变得简单、优雅！—— 登录认证、权限认证、分布式 Session 会话、微服务网关鉴权、SSO 单点登录、OAuth2.0 统一认证、jwt 集成、API Key 秘钥授权、API 参数签名 | ⭐ 19138 | `aouth2` `authorization` `java` `springcloud` `sso` | 2026-12-17 10:56:25 |
-| 39 | [antlr/antlr4](https://github.com/antlr/antlr4) | 🔥 ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. | ⭐ 19067 | `antlr` `antlr4` `cpp` `csharp` `dart` | 2026-12-17 10:07:19 |
-| 40 | [dianping/cat](https://github.com/dianping/cat) | 🔥 CAT 作为服务端项目基础组件，提供了 Java, C/C++, Node.js, Python, Go 等多语言客户端，已经在美团点评的基础架构中间件框架（MVC框架，RPC框架，数据库框架，缓存框架等，消息队列，配置系统等）深度集成，为美团点评各业务线提供系统丰富的性能指标、健康状况、实时告警等。 | ⭐ 18913 | `apm` `distributed` `java` `metrics` `monitoring` | 2026-12-17 20:15:35 |
-| 41 | [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | 🔥 🏆 Real-Time no-code, powerful and secure ORM 🚀 providing APIs and Docs without coding by Backend, and Frontend(Client) can customize response JSONs 🏆 实时 零代码… | ⭐ 18381 | `baas` `clickhouse` `crud` `databricks` `elasticsearch` | 2026-12-17 19:58:14 |
-| 42 | [ben-manes/caffeine](https://github.com/ben-manes/caffeine) | 🔥 A high performance caching library for Java | ⭐ 17969 |  | 2026-12-17 16:34:34 |
+| 29 | [apache/skywalking](https://github.com/apache/skywalking) | 🔥 APM, Application Performance Monitoring System | ⭐ 25046 | `apm` `dapper` `distributed-tracing` `ebpf` `logging` | 2026-12-18 16:04:49 |
+| 30 | [dataease/dataease](https://github.com/dataease/dataease) | 🔥 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. | ⭐ 24794 | `apache-doris` `business-intelligence` `data-analysis` `data-visualization` `echarts` | 2026-12-18 10:25:38 |
+| 31 | [proxyee-down-org/proxyee-down](https://github.com/proxyee-down-org/proxyee-down) | 🔥 http下载工具，基于http代理，支持多连接分块下载 | ⭐ 24562 |  | 2026-12-18 10:16:49 |
+| 32 | [alibaba/Sentinel](https://github.com/alibaba/Sentinel) | 🔥 A powerful flow control component enabling reliability, resilience and monitoring for microservices. (面向云原生微服务的高可用流控防护组件) | ⭐ 23145 | `alibaba` `circuit-breaker` `cloud-native` `java` `microservice` | 2026-12-19 01:10:22 |
+| 33 | [oracle/graal](https://github.com/oracle/graal) | 🔥 GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resources 🚀 | ⭐ 21775 | `aot` `compiler` `graalvm` `java` | 2026-12-18 18:20:10 |
+| 34 | [CarGuo/GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) | 🔥 Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, an… | ⭐ 21529 | `16k` `android` `exoplayer` `ffmpeg` `gsy` | 2026-12-18 11:02:11 |
+| 35 | [apache/shardingsphere](https://github.com/apache/shardingsphere) | 🔥 Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases. | ⭐ 20848 | `bigdata` `data-encryption` `data-pipeline` `database` `database-cluster` | 2026-12-18 07:19:27 |
+| 36 | [didi/DoKit](https://github.com/didi/DoKit) | 🔥 一款面向泛前端产品研发全生命周期的效率平台。 | ⭐ 20403 | `android` `ios` `miniapp` `mockgps` `monitoring` | 2026-12-18 08:02:15 |
+| 37 | [YunaiV/yudao-cloud](https://github.com/YunaiV/yudao-cloud) | 🔥 ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Cloud Alibaba + MyBatis Plus + Vue & Element 实现的后台管理系统 + 用户小程序，支持 RBAC 动态权限、多租户、数据权限、工作流、三方登录、支付、短信、商城、CRM、ERP、MES… | ⭐ 19925 | `dubbo` `elasticsearch` `mall` `mysql` `nacos` | 2026-12-18 09:44:44 |
+| 38 | [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | 🔥 ✨ 开源、免费、一站式 Java 权限认证框架，让鉴权变得简单、优雅！—— 登录认证、权限认证、分布式 Session 会话、微服务网关鉴权、SSO 单点登录、OAuth2.0 统一认证、jwt 集成、API Key 秘钥授权、API 参数签名 | ⭐ 19137 | `aouth2` `authorization` `java` `springcloud` `sso` | 2026-12-18 10:51:55 |
+| 39 | [antlr/antlr4](https://github.com/antlr/antlr4) | 🔥 ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. | ⭐ 19068 | `antlr` `antlr4` `cpp` `csharp` `dart` | 2026-12-18 21:16:20 |
+| 40 | [dianping/cat](https://github.com/dianping/cat) | 🔥 CAT 作为服务端项目基础组件，提供了 Java, C/C++, Node.js, Python, Go 等多语言客户端，已经在美团点评的基础架构中间件框架（MVC框架，RPC框架，数据库框架，缓存框架等，消息队列，配置系统等）深度集成，为美团点评各业务线提供系统丰富的性能指标、健康状况、实时告警等。 | ⭐ 18911 | `apm` `distributed` `java` `metrics` `monitoring` | 2026-12-19 01:11:26 |
+| 41 | [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | 🔥 🏆 Real-Time no-code, powerful and secure ORM 🚀 providing APIs and Docs without coding by Backend, and Frontend(Client) can customize response JSONs 🏆 实时 零代码… | ⭐ 18380 | `baas` `clickhouse` `crud` `databricks` `elasticsearch` | 2026-12-18 07:22:39 |
+| 42 | [ben-manes/caffeine](https://github.com/ben-manes/caffeine) | 🔥 A high performance caching library for Java | ⭐ 17971 |  | 2026-12-19 02:57:04 |
 | 43 | [forezp/SpringCloudLearning](https://github.com/forezp/SpringCloudLearning) | 🔥 《史上最简单的Spring Cloud教程源码》 | ⭐ 17877 | `consul` `eureka` `feign` `finchley` `gateway` | 2026-12-18 01:35:55 |
-| 44 | [questdb/questdb](https://github.com/questdb/questdb) | 🔥 QuestDB is a high performance, open-source, time-series database | ⭐ 17608 | `apache-arrow` `capital-markets` `database` `historian` `kdb` | 2026-12-17 17:43:51 |
-| 45 | [justauth/JustAuth](https://github.com/justauth/JustAuth) | 🔥 🏆Gitee 最有价值开源项目 🚀:100: 小而全而美的第三方登录开源组件。目前已支持Github、Gitee、微博、钉钉、百度、Coding、腾讯云开发者平台、OSChina、支付宝、QQ、微信、淘宝、Google、Facebook、抖音、领英、小米、微软、今日头条、Teambition、StackOverf… | ⭐ 17552 | `googlelogin` `justauth` `oauth2` `qqlogin` `weixinlogin` | 2026-12-18 02:43:13 |
-| 46 | [alibaba/DataX](https://github.com/alibaba/DataX) | 🔥 DataX是阿里云DataWorks数据集成的开源版本。 | ⭐ 17424 |  | 2026-12-18 02:44:47 |
+| 44 | [questdb/questdb](https://github.com/questdb/questdb) | 🔥 QuestDB is a high performance, open-source, time-series database | ⭐ 17610 | `apache-arrow` `capital-markets` `database` `historian` `kdb` | 2026-12-18 12:26:39 |
+| 45 | [justauth/JustAuth](https://github.com/justauth/JustAuth) | 🔥 🏆Gitee 最有价值开源项目 🚀:100: 小而全而美的第三方登录开源组件。目前已支持Github、Gitee、微博、钉钉、百度、Coding、腾讯云开发者平台、OSChina、支付宝、QQ、微信、淘宝、Google、Facebook、抖音、领英、小米、微软、今日头条、Teambition、StackOverf… | ⭐ 17552 | `googlelogin` `justauth` `oauth2` `qqlogin` `weixinlogin` | 2026-12-18 04:00:45 |
+| 46 | [alibaba/DataX](https://github.com/alibaba/DataX) | 🔥 DataX是阿里云DataWorks数据集成的开源版本。 | ⭐ 17425 |  | 2026-12-18 15:52:03 |
 | 47 | [heibaiying/BigData-Notes](https://github.com/heibaiying/BigData-Notes) | 🔥 大数据入门指南 :star: | ⭐ 17030 | `azkaban` `big-data` `bigdata` `flume` `hadoop` | 2026-12-17 11:41:48 |
-| 48 | [Grasscutters/Grasscutter](https://github.com/Grasscutters/Grasscutter) | 🔥 A server software reimplementation for a certain anime game. | ⭐ 16799 | `java` `kcp` `private-server` `server` | 2026-12-17 12:10:55 |
-| 49 | [shuzheng/zheng](https://github.com/shuzheng/zheng) | 🔥 基于Spring+SpringMVC+Mybatis分布式敏捷开发系统架构，提供整套公共微服务服务模块：集中权限管理（单点登录）、内容管理、支付中心、用户管理（支持第三方登录）、微信平台、存储系统、配置中心、日志分析、任务和通知等，支持服务治理、监控和追踪，努力为中小型企业打造全方位J2EE企业级开发解决方案。 | ⭐ 16619 | `activemq` `alioss` `druid` `dubbo` `ehcache` | 2026-12-18 01:55:07 |
-| 50 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 🔥 Apache DolphinScheduler is the modern data orchestration platform. Agile to create high performance workflow with low-code | ⭐ 14597 | `airflow` `azkaban` `cloud-native` `data-pipelines` `job-scheduler` | 2026-12-18 03:02:27 |
+| 48 | [Grasscutters/Grasscutter](https://github.com/Grasscutters/Grasscutter) | 🔥 A server software reimplementation for a certain anime game. | ⭐ 16799 | `java` `kcp` `private-server` `server` | 2026-12-18 12:42:48 |
+| 49 | [shuzheng/zheng](https://github.com/shuzheng/zheng) | 🔥 基于Spring+SpringMVC+Mybatis分布式敏捷开发系统架构，提供整套公共微服务服务模块：集中权限管理（单点登录）、内容管理、支付中心、用户管理（支持第三方登录）、微信平台、存储系统、配置中心、日志分析、任务和通知等，支持服务治理、监控和追踪，努力为中小型企业打造全方位J2EE企业级开发解决方案。 | ⭐ 16621 | `activemq` `alioss` `druid` `dubbo` `ehcache` | 2026-12-18 18:01:23 |
+| 50 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 🔥 Apache DolphinScheduler is the modern data orchestration platform. Agile to create high performance workflow with low-code | ⭐ 14598 | `airflow` `azkaban` `cloud-native` `data-pipelines` `job-scheduler` | 2026-12-18 17:42:17 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -885,34 +886,34 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 <a id="language-56-75-65"></a>
 
-## Vue（94）
+## Vue（93）
 
 > 当前按 Star 数量和更新时间展示前
 > 50 条，
-> 还有 44 条未在 README 中展开。
+> 还有 43 条未在 README 中展开。
 > [查看完整数据](./data.json)
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) | 🔥 :tada: A magical vue admin https://panjiachen.github.io/vue-element-admin | ⭐ 90038 | `admin` `admin-dashboard` `admin-template` `axios` `dashboard` | 2026-12-18 01:59:16 |
-| 2 | [ElemeFE/element](https://github.com/ElemeFE/element) | 🔥 A Vue.js 2.0 UI Toolkit for Web | ⭐ 53940 | `components` `element-ui` `javascript` `ui-kit` `vue` | 2026-12-17 15:53:01 |
-| 3 | [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) | 🔥 Collection of handy online tools for developers, with great UX. | ⭐ 41521 | `converter` `developer-productivity` `developer-tools` `frontend` `javascript` | 2026-12-18 02:39:17 |
+| 1 | [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) | 🔥 :tada: A magical vue admin https://panjiachen.github.io/vue-element-admin | ⭐ 90038 | `admin` `admin-dashboard` `admin-template` `axios` `dashboard` | 2026-12-19 02:15:45 |
+| 2 | [ElemeFE/element](https://github.com/ElemeFE/element) | 🔥 A Vue.js 2.0 UI Toolkit for Web | ⭐ 53940 | `components` `element-ui` `javascript` `ui-kit` `vue` | 2026-12-18 11:27:12 |
+| 3 | [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) | 🔥 Collection of handy online tools for developers, with great UX. | ⭐ 41527 | `converter` `developer-productivity` `developer-tools` `frontend` `javascript` | 2026-12-19 02:07:38 |
 | 4 | [bailicangdu/vue2-elm](https://github.com/bailicangdu/vue2-elm) | 🔥 Large single page application with 45 pages built on vue2 + vuex. 基于 vue2 + vuex 构建一个具有 45 个页面的大型单页面应用 | ⭐ 40923 | `es2015` `flex` `sass` `vue` `vue-router` | 2026-12-17 08:23:02 |
-| 5 | [Chanzhaoyu/chatgpt-web](https://github.com/Chanzhaoyu/chatgpt-web) | 🔥 用 Express 和 Vue3 搭建的 ChatGPT 演示网页 | ⭐ 31258 |  | 2026-12-17 07:46:01 |
-| 6 | [iview/iview](https://github.com/iview/iview) | 🔥 A high quality UI Toolkit built on Vue.js 2.0 | ⭐ 23728 | `components` `css` `design-systems` `frontend` `iview` | 2026-12-16 23:26:06 |
-| 7 | [vueComponent/ant-design-vue](https://github.com/vueComponent/ant-design-vue) | 🔥 🌈 An enterprise-class UI components based on Ant Design and Vue. 🐜 | ⭐ 21757 | `ant` `ant-design` `antd` `antd-vue` `css` | 2026-12-18 03:00:45 |
-| 8 | [pure-admin/vue-pure-admin](https://github.com/pure-admin/vue-pure-admin) | 🔥 全面ESM+Vue3+Vite+Element-Plus+TypeScript编写的一款后台管理系统（兼容移动端） | ⭐ 20795 | `admin` `element-plus` `esm` `pinia` `tailwindcss` | 2026-12-18 01:36:29 |
-| 9 | [iview/iview-admin](https://github.com/iview/iview-admin) | 🔥 Vue 2.0 admin management system template based on iView | ⭐ 16301 | `admin` `admin-template` `axios` `iview` `vue` | 2026-12-17 08:22:27 |
-| 10 | [bailicangdu/vue2-manage](https://github.com/bailicangdu/vue2-manage) | 🔥 A admin template based on vue + element-ui. 基于vue + element-ui的后台管理系统基于 vue + element-ui 的后台管理系统 | ⭐ 13593 | `element-ui` `less` `vue` `vue-cli` `vue-router` | 2026-12-17 00:53:53 |
+| 5 | [Chanzhaoyu/chatgpt-web](https://github.com/Chanzhaoyu/chatgpt-web) | 🔥 用 Express 和 Vue3 搭建的 ChatGPT 演示网页 | ⭐ 31258 |  | 2026-12-18 17:16:49 |
+| 6 | [iview/iview](https://github.com/iview/iview) | 🔥 A high quality UI Toolkit built on Vue.js 2.0 | ⭐ 23729 | `components` `css` `design-systems` `frontend` `iview` | 2026-12-18 20:12:02 |
+| 7 | [vueComponent/ant-design-vue](https://github.com/vueComponent/ant-design-vue) | 🔥 🌈 An enterprise-class UI components based on Ant Design and Vue. 🐜 | ⭐ 21758 | `ant` `ant-design` `antd` `antd-vue` `css` | 2026-12-19 00:33:27 |
+| 8 | [pure-admin/vue-pure-admin](https://github.com/pure-admin/vue-pure-admin) | 🔥 全面ESM+Vue3+Vite+Element-Plus+TypeScript编写的一款后台管理系统（兼容移动端） | ⭐ 20793 | `admin` `element-plus` `esm` `pinia` `tailwindcss` | 2026-12-18 10:51:56 |
+| 9 | [iview/iview-admin](https://github.com/iview/iview-admin) | 🔥 Vue 2.0 admin management system template based on iView | ⭐ 16302 | `admin` `admin-template` `axios` `iview` `vue` | 2026-12-18 11:34:58 |
+| 10 | [bailicangdu/vue2-manage](https://github.com/bailicangdu/vue2-manage) | 🔥 A admin template based on vue + element-ui. 基于vue + element-ui的后台管理系统基于 vue + element-ui 的后台管理系统 | ⭐ 13594 | `element-ui` `less` `vue` `vue-cli` `vue-router` | 2026-12-18 08:05:04 |
 | 11 | [weilanwl/coloruicss](https://github.com/weilanwl/coloruicss) | 🔥 鲜亮的高饱和色彩，专注视觉的小程序组件库 | ⭐ 12357 | `css` `mp-weixin` `scss` `uniapp` `vue` | 2026-12-16 00:23:28 |
-| 12 | [vueComponent/ant-design-vue-pro](https://github.com/vueComponent/ant-design-vue-pro) | 🔥 👨🏻‍💻👩🏻‍💻 Use Ant Design Vue like a Pro! (vue2) | ⭐ 10882 | `admin` `ant-design` `antd` `antd-pro` `css` | 2026-12-17 08:22:41 |
-| 13 | [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) | 🔥 PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editi… | ⭐ 9549 | `ai` `aippt` `office` `office-powerpoint` `online-powerpoint` | 2026-12-17 18:19:05 |
-| 14 | [museui/muse-ui](https://github.com/museui/muse-ui) | 🔥 Material Design UI library for Vuejs 2.0 | ⭐ 8131 | `material` `muse-ui` `vue` `vue2` `vuejs2` | 2026-12-16 11:06:22 |
+| 12 | [vueComponent/ant-design-vue-pro](https://github.com/vueComponent/ant-design-vue-pro) | 🔥 👨🏻‍💻👩🏻‍💻 Use Ant Design Vue like a Pro! (vue2) | ⭐ 10883 | `admin` `ant-design` `antd` `antd-pro` `css` | 2026-12-19 00:33:35 |
+| 13 | [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) | 🔥 PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editi… | ⭐ 9551 | `ai` `aippt` `office` `office-powerpoint` `online-powerpoint` | 2026-12-18 07:56:51 |
+| 14 | [museui/muse-ui](https://github.com/museui/muse-ui) | 🔥 Material Design UI library for Vuejs 2.0 | ⭐ 8132 | `material` `muse-ui` `vue` `vue2` `vuejs2` | 2026-12-18 16:56:15 |
 | 15 | [thinkgem/jeesite](https://github.com/thinkgem/jeesite) | 🔥 👍Java 低代码, 轻量级, Spring Boot, MyBatis, Flowable, TypeScript, Vue, Antdv, 包括核心模块如：组织机构、角色用户、权限授权、数据权限、内容管理、工作流、Spring Cloud 微服务等。 | ⭐ 8043 |  | 2026-12-17 00:53:11 |
-| 16 | [taylorchen709/vue-admin](https://github.com/taylorchen709/vue-admin) | 🔥 admin template based on vuejs2 and element. | ⭐ 6541 |  | 2026-12-17 05:45:00 |
+| 16 | [taylorchen709/vue-admin](https://github.com/taylorchen709/vue-admin) | 🔥 admin template based on vuejs2 and element. | ⭐ 6540 |  | 2026-12-18 05:31:24 |
 | 17 | [ymm-tech/gods-pen](https://github.com/ymm-tech/gods-pen) | 🔥 基于vue的高扩展在线网页制作平台，可自定义组件，可添加脚本，可数据统计。A mobile page builder/editor, similar with amolink. | ⭐ 4433 |  | 2026-12-16 01:20:11 |
 | 18 | [herozhou/vue-framework-wz](https://github.com/herozhou/vue-framework-wz) | 🔥 👏vue后台管理框架👏 | ⭐ 4316 | `admin` `admin-dashboard` `admin-template` `admin-tool` `admin-ui` | 2026-12-11 17:52:17 |
-| 19 | [kevin2li/PDF-Guru](https://github.com/kevin2li/PDF-Guru) | 🔥 PDF Guru Anki是你整个知识世界的“中枢转换器”，与 Anki 的强大记忆引擎无缝融合，能将来自任何地方、任何格式的知识精华，高效、系统、可持续地转化为牢固的长期记忆资产，打造专属自己的个性化Anki知识库，助你高效学习、轻松记忆。 | ⭐ 4266 | `ai-flashcards` `anki-flashcards` `anki-to-pdf` `excel-to-anki` `markdown-to-anki` | 2026-12-18 02:21:03 |
+| 19 | [kevin2li/PDF-Guru](https://github.com/kevin2li/PDF-Guru) | 🔥 PDF Guru Anki是你整个知识世界的“中枢转换器”，与 Anki 的强大记忆引擎无缝融合，能将来自任何地方、任何格式的知识精华，高效、系统、可持续地转化为牢固的长期记忆资产，打造专属自己的个性化Anki知识库，助你高效学习、轻松记忆。 | ⭐ 4266 | `ai-flashcards` `anki-flashcards` `anki-to-pdf` `excel-to-anki` `markdown-to-anki` | 2026-12-19 02:02:52 |
 | 20 | [stylefeng/Guns](https://github.com/stylefeng/Guns) | 🔥 Guns是一个现代化的Java应用开发框架，基于主流技术Spring Boot3 + Vue3 + JDK17，Guns的核心理念是提高开发人员开发效率，降低企业信息化系统的开发成本。 | ⭐ 3969 | `beetl` `gun` `guns` `jwt` `mybatis` | 2026-12-05 15:59:37 |
 | 21 | [mauricius/vue-draggable-resizable](https://github.com/mauricius/vue-draggable-resizable) | 🔥 Vue3 Component for draggable and resizable elements. | ⭐ 3580 | `component` `draggable` `resizable` `vuejs3` | 2026-12-16 01:52:13 |
 | 22 | [advplyr/audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) | 🔥 Mobile application for Audiobookshelf | ⭐ 2885 | `android` `audiobooks` `audiobookshelf` `ios` | 2026-12-18 00:03:27 |
@@ -920,7 +921,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 | 24 | [ydcss/vue-ydui](https://github.com/ydcss/vue-ydui) | 🔥 A mobile components Library with Vue2.js. 一只基于Vue2.x的移动端组件库。 | ⭐ 2721 | `backtop` `component` `datetime` `dialog` `mobile` | 2026-12-17 08:23:31 |
 | 25 | [maomao1996/Vue-mmPlayer](https://github.com/maomao1996/Vue-mmPlayer) | 🔥 🎵 基于 Vue 的在线音乐播放器 Online music player | ⭐ 2675 | `mmplayer` `music` `music-player` `vue` `vue-cli` | 2026-12-16 11:31:08 |
 | 26 | [view-design/ViewUI](https://github.com/view-design/ViewUI) | 🔥 A high quality UI Toolkit built on Vue.js 2.0 | ⭐ 2619 | `components` `css` `design-systems` `frontend` `iview` | 2026-12-11 17:55:27 |
-| 27 | [biaochenxuying/blog-vue-typescript](https://github.com/biaochenxuying/blog-vue-typescript) | 🔥 Vue3 + TypeScript + Vite2 + Vuex4 + Vue-Router4 + element-plus 支持 markdown 渲染的博客前台展示 | ⭐ 2602 | `blog` `element-plus` `markdown` `typescript` `vite2` | 2026-12-16 08:28:22 |
+| 27 | [biaochenxuying/blog-vue-typescript](https://github.com/biaochenxuying/blog-vue-typescript) | 🔥 Vue3 + TypeScript + Vite2 + Vuex4 + Vue-Router4 + element-plus 支持 markdown 渲染的博客前台展示 | ⭐ 2601 | `blog` `element-plus` `markdown` `typescript` `vite2` | 2026-12-19 01:32:10 |
 | 28 | [build-admin/buildadmin](https://github.com/build-admin/buildadmin) | 🔥 可视化生成CRUD代码、内置WEB终端、workerman常驻内存运行支持，技术栈为Vue3.x(setup)+ThinkPHP8+TypeScript+Vite+Pinia+Element Plus，自适应多端，同时提供Web和Server端、自动注册路由、无限级菜单权限节点、全局数据回收站、字段级修改保护等等，是… | ⭐ 2422 | `admin` `element-plus` `php` `thinkphp8` `typescript` | 2026-12-16 10:17:44 |
 | 29 | [manuelernestog/weektodo](https://github.com/manuelernestog/weektodo) | 🔥 WeekToDo is a Free and Open Source Minimalist Weekly Planner and To Do list App focused on privacy. Available for Windows, Mac, Linux or online. | ⭐ 2208 | `calendar` `linux` `macos` `productivity` `task-manager` | 2026-12-16 14:51:50 |
 | 30 | [sl1673495/vue-netease-music](https://github.com/sl1673495/vue-netease-music) | 🔥 🎵 基于 Vue2、Vue-CLI3 的高仿网易云 mac 客户端播放器（PC） Online Music Player | ⭐ 2156 | `better-scroll` `javascript` `music-player` `netease-cloud-music` `netease-music` | 2026-12-16 11:31:26 |
@@ -930,20 +931,20 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 | 34 | [creativetimofficial/vue-paper-dashboard](https://github.com/creativetimofficial/vue-paper-dashboard) | 🔥 Creative Tim Paper Dashboard made for Vue | ⭐ 1787 |  | 2026-12-13 11:15:20 |
 | 35 | [jellyfin/jellyfin-vue](https://github.com/jellyfin/jellyfin-vue) | 🔥 A modern web client for Jellyfin based on Vue | ⭐ 1726 | `client` `jellyfin` `vite` `vue` `vuejs` | 2026-12-17 12:33:22 |
 | 36 | [useryangtao/vue-wechat](https://github.com/useryangtao/vue-wechat) | 🔥 用Vue.js开发微信app | ⭐ 1676 | `vue` `vue-cli` `vue-router` `vuex` `wechat` | 2026-12-09 03:25:49 |
-| 37 | [starsliao/TenSunS](https://github.com/starsliao/TenSunS) | 🔥 🦄后羿 - TenSunS(原ConsulManager)：基于Consul的运维平台：更优雅的Consul管理UI&多云与自建ECS/MySQL/Redis同步Prometheus/JumpServer\&ECS/MySQL/Redis云监控指标采集\&Blackbox站点监控维护&漏洞通知/资源到期余额告警&各类资… | ⭐ 1648 | `blackbox-exporter` `consul` `node-exporter` `prometheus` | 2026-12-14 20:32:24 |
-| 38 | [HongqingCao/GitDataV](https://github.com/HongqingCao/GitDataV) | 🔥 基于Vue框架构建的github数据可视化平台 | ⭐ 1596 | `axios` `vuejs` | 2026-12-16 09:16:29 |
-| 39 | [myide/see](https://github.com/myide/see) | 🔥 基于开源组件（Inception & SQLAdvisor & SOAR）的SQL审核\&SQL优化的Web平台 | ⭐ 1476 | `django` `inception` `mysql` `soar` `sqladvisor` | 2026-12-09 09:29:17 |
-| 40 | [KuangPF/mpvue-weui](https://github.com/KuangPF/mpvue-weui) | 🔥 用 vue 写小程序，基于 mpvue 框架重写 weui。 | ⭐ 1434 | `mpvue` `vue` `weui` `weui-wxss` `wxapp` | 2026-12-04 21:22:24 |
-| 41 | [TrilonIO/aspnetcore-Vue-starter](https://github.com/TrilonIO/aspnetcore-Vue-starter) | 🔥 *NEW* Asp.net Core & Vue.js (ES6) SPA Starter kit - Vuex, webpack, Web API, Docker, and more! By @TrilonIO | ⭐ 1192 | `aspnet` `aspnetcore` `dotnet-template` `ssr` `trilon` | 2026-12-16 23:26:19 |
-| 42 | [LeCoupa/vuedarkmode](https://github.com/LeCoupa/vuedarkmode) | 🔥 👩‍🎨👨‍🎨 A minimalist dark design system for Vue.js. Based components designed for the insomniacs who enjoy dark interfaces as much as we do. | ⭐ 1085 | `bootstrap` `components` `darkmode` `design-system` `nuxtjs` | 2026-11-26 04:03:56 |
-| 43 | [xunleif2e/vue-lazy-component](https://github.com/xunleif2e/vue-lazy-component) | 🔥 🐌 Vue.js 2.x 组件级懒加载方案-Vue.js 2.x component level lazy loading solution | ⭐ 1001 | `component` `lazyload` `plugin` `vue` | 2026-12-15 23:37:35 |
-| 44 | [alaboshu/alaweb](https://github.com/alaboshu/alaweb) | 🔥 一套 Vue 代码，多端可用(H5、小程序、苹果App、安卓App、头条等）。系统含150+页面，200+组件(5端通用)，30+元件(每个终端独立完成) | ⭐ 857 | `mpvue` `vue-native` `weapp` `wechat-app` `wechat-mini-program` | 2026-12-16 01:20:36 |
-| 45 | [lss5270/vue-admin-spa](https://github.com/lss5270/vue-admin-spa) | 🔥 基于vue2.0生态的后台管理系统模板（spa）。 a vue management system template based on ：vue2.0 + vue-router + vuex + element-ui +ES6+ webpack + npm。 | ⭐ 827 | `admin-system` `element-ui` `javascript` `vue` `vue-admin` | 2026-12-12 05:48:17 |
-| 46 | [wangl1989/mysiteforme](https://github.com/wangl1989/mysiteforme) | 🔥 mysiteforme权限管理系统是作者学习springBoot时基于springBoot开发的一套轻量级的系统脚手架，可以以此形成一套属于自己的系统后台 ，自动生成前后台基本代码；使用Spring Boot、Shiro、MyBatis、Layui等框架，包含：用户管理、角色管理、权限管理、资源管理、数据库管理、源码… | ⭐ 822 |  | 2026-12-01 02:34:40 |
-| 47 | [LucasLeandro1204/vue-content-loading](https://github.com/LucasLeandro1204/vue-content-loading) | 🔥 Vue component to easily build (or use presets) SVG loading cards Facebook like. | ⭐ 745 | `animation` `card` `cards` `facebook` `loading` | 2026-11-24 13:13:28 |
-| 48 | [qianzhaoy/vant--mobile-mall](https://github.com/qianzhaoy/vant--mobile-mall) | 🔥 基于有赞 vant 组件库的移动商城 | ⭐ 717 | `mobile-web` `vant` `vue` | 2026-12-15 23:37:35 |
-| 49 | [mohuishou/scuplus-wechat](https://github.com/mohuishou/scuplus-wechat) | 🔥 We川大小程序\[scuplus] 使用wepy开发的完善的校园综合小程序, 40+页面，前后端开源，包括成绩、课表、失物招领、图书馆、新闻资讯等等常见校园场景功能 | ⭐ 688 | `scu` `scuplus` `wechat` `wechat-app` `wechat-mini-program` | 2026-12-06 12:54:26 |
-| 50 | [EthVM/EthVM](https://github.com/EthVM/EthVM) | 🔥 :zap:EthVM: Open Source Processing Engine and Block Explorer for Ethereum :zap: | ⭐ 681 | `blockchain` `eth` `ethereum` `ethvm` `explorer` | 2026-12-16 21:09:18 |
+| 37 | [HongqingCao/GitDataV](https://github.com/HongqingCao/GitDataV) | 🔥 基于Vue框架构建的github数据可视化平台 | ⭐ 1596 | `axios` `vuejs` | 2026-12-16 09:16:29 |
+| 38 | [myide/see](https://github.com/myide/see) | 🔥 基于开源组件（Inception & SQLAdvisor & SOAR）的SQL审核\&SQL优化的Web平台 | ⭐ 1476 | `django` `inception` `mysql` `soar` `sqladvisor` | 2026-12-09 09:29:17 |
+| 39 | [KuangPF/mpvue-weui](https://github.com/KuangPF/mpvue-weui) | 🔥 用 vue 写小程序，基于 mpvue 框架重写 weui。 | ⭐ 1434 | `mpvue` `vue` `weui` `weui-wxss` `wxapp` | 2026-12-04 21:22:24 |
+| 40 | [TrilonIO/aspnetcore-Vue-starter](https://github.com/TrilonIO/aspnetcore-Vue-starter) | 🔥 *NEW* Asp.net Core & Vue.js (ES6) SPA Starter kit - Vuex, webpack, Web API, Docker, and more! By @TrilonIO | ⭐ 1192 | `aspnet` `aspnetcore` `dotnet-template` `ssr` `trilon` | 2026-12-16 23:26:19 |
+| 41 | [LeCoupa/vuedarkmode](https://github.com/LeCoupa/vuedarkmode) | 🔥 👩‍🎨👨‍🎨 A minimalist dark design system for Vue.js. Based components designed for the insomniacs who enjoy dark interfaces as much as we do. | ⭐ 1085 | `bootstrap` `components` `darkmode` `design-system` `nuxtjs` | 2026-11-26 04:03:56 |
+| 42 | [xunleif2e/vue-lazy-component](https://github.com/xunleif2e/vue-lazy-component) | 🔥 🐌 Vue.js 2.x 组件级懒加载方案-Vue.js 2.x component level lazy loading solution | ⭐ 1001 | `component` `lazyload` `plugin` `vue` | 2026-12-15 23:37:35 |
+| 43 | [alaboshu/alaweb](https://github.com/alaboshu/alaweb) | 🔥 一套 Vue 代码，多端可用(H5、小程序、苹果App、安卓App、头条等）。系统含150+页面，200+组件(5端通用)，30+元件(每个终端独立完成) | ⭐ 857 | `mpvue` `vue-native` `weapp` `wechat-app` `wechat-mini-program` | 2026-12-16 01:20:36 |
+| 44 | [lss5270/vue-admin-spa](https://github.com/lss5270/vue-admin-spa) | 🔥 基于vue2.0生态的后台管理系统模板（spa）。 a vue management system template based on ：vue2.0 + vue-router + vuex + element-ui +ES6+ webpack + npm。 | ⭐ 827 | `admin-system` `element-ui` `javascript` `vue` `vue-admin` | 2026-12-12 05:48:17 |
+| 45 | [wangl1989/mysiteforme](https://github.com/wangl1989/mysiteforme) | 🔥 mysiteforme权限管理系统是作者学习springBoot时基于springBoot开发的一套轻量级的系统脚手架，可以以此形成一套属于自己的系统后台 ，自动生成前后台基本代码；使用Spring Boot、Shiro、MyBatis、Layui等框架，包含：用户管理、角色管理、权限管理、资源管理、数据库管理、源码… | ⭐ 822 |  | 2026-12-01 02:34:40 |
+| 46 | [LucasLeandro1204/vue-content-loading](https://github.com/LucasLeandro1204/vue-content-loading) | 🔥 Vue component to easily build (or use presets) SVG loading cards Facebook like. | ⭐ 745 | `animation` `card` `cards` `facebook` `loading` | 2026-11-24 13:13:28 |
+| 47 | [qianzhaoy/vant--mobile-mall](https://github.com/qianzhaoy/vant--mobile-mall) | 🔥 基于有赞 vant 组件库的移动商城 | ⭐ 717 | `mobile-web` `vant` `vue` | 2026-12-15 23:37:35 |
+| 48 | [mohuishou/scuplus-wechat](https://github.com/mohuishou/scuplus-wechat) | 🔥 We川大小程序\[scuplus] 使用wepy开发的完善的校园综合小程序, 40+页面，前后端开源，包括成绩、课表、失物招领、图书馆、新闻资讯等等常见校园场景功能 | ⭐ 688 | `scu` `scuplus` `wechat` `wechat-app` `wechat-mini-program` | 2026-12-06 12:54:26 |
+| 49 | [EthVM/EthVM](https://github.com/EthVM/EthVM) | 🔥 :zap:EthVM: Open Source Processing Engine and Block Explorer for Ethereum :zap: | ⭐ 681 | `blockchain` `eth` `ethereum` `ethvm` `explorer` | 2026-12-16 21:09:18 |
+| 50 | [framework7io/framework7-vue](https://github.com/framework7io/framework7-vue) | Deprecated! Build full featured iOS & Android apps using Framework7 & Vue | ⭐ 669 | `android` `framework` `framework7` `ios` `material-design` | 2026-11-06 13:05:33 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -986,34 +987,34 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 🔥 LLM inference in C/C++ | ⭐ 139633 | `ggml` | 2026-12-18 03:07:12 |
-| 2 | [microsoft/terminal](https://github.com/microsoft/terminal) | 🔥 The new Windows Terminal and the original Windows console host, all in the same place! | ⭐ 105679 | `cmd` `command-line` `console` `contributions-welcome` `good-first-issue` | 2026-12-18 01:20:14 |
-| 3 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 🔥 ClickHouse® is a real-time analytics database management system | ⭐ 51586 | `ai` `analytics` `big-data` `clickhouse` `cloud-native` | 2026-12-18 02:53:50 |
-| 4 | [redis/RedisDesktopManager](https://github.com/redis/RedisDesktopManager) | 🔥  | ⭐ 23205 |  | 2026-12-16 09:14:10 |
-| 5 | [microsoft/CNTK](https://github.com/microsoft/CNTK) | 🔥 Microsoft Cognitive Toolkit (CNTK), an open source deep-learning toolkit | ⭐ 17582 | `c-plus-plus` `c-sharp` `cntk` `cognitive-toolkit` `deep-learning` | 2026-12-17 12:39:39 |
-| 6 | [USTC-Resource/USTC-Course](https://github.com/USTC-Resource/USTC-Course) | 🔥 :heart:中国科学技术大学课程资源 | ⭐ 16404 | `computer-science` `course` `share` `ustc` | 2026-12-18 03:08:05 |
-| 7 | [vnotex/vnote](https://github.com/vnotex/vnote) | 🔥 A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text. | ⭐ 13109 | `editor` `markdown` `mathjax` `mindmap` `note-taking` | 2026-12-18 01:13:25 |
-| 8 | [EOSIO/eos](https://github.com/EOSIO/eos) | 🔥 An open source smart contract platform | ⭐ 11156 | `eosio` | 2026-12-16 22:05:35 |
-| 9 | [BYVoid/OpenCC](https://github.com/BYVoid/OpenCC) | 🔥 Library for conversion between Traditional and Simplified Chinese | ⭐ 10165 | `chinese` `chinese-conversion` `chinese-translation` `simplified-chinese` `traditional-chinese` | 2026-12-17 20:14:34 |
-| 10 | [TarsCloud/Tars](https://github.com/TarsCloud/Tars) | 🔥 Tars is a high-performance RPC framework based on name service and Tars protocol, also integrated administration platform, and implemented hosting-service via … | ⭐ 10074 | `high-availability` `high-performance` `microservice` `rpc-framework` `tars` | 2026-12-15 02:40:16 |
-| 11 | [scylladb/seastar](https://github.com/scylladb/seastar) | 🔥 High performance server-side application framework | ⭐ 9474 | `aio` `async` `c-plus-plus` `dpdk` `seastar` | 2026-12-18 01:30:43 |
-| 12 | [BlueMatthew/WechatExporter](https://github.com/BlueMatthew/WechatExporter) | 🔥 Wechat Chat History Exporter 微信聊天记录导出备份程序 | ⭐ 8736 | `backup` `chat` `dump` `export` `friend` | 2026-12-17 10:19:53 |
-| 13 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 🔥 WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applications. | ⭐ 8720 | `cpp` `csharp` `desktop` `fluent-design` `uwp` | 2026-12-18 00:40:12 |
+| 1 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 🔥 LLM inference in C/C++ | ⭐ 139779 | `ggml` | 2026-12-19 02:56:31 |
+| 2 | [microsoft/terminal](https://github.com/microsoft/terminal) | 🔥 The new Windows Terminal and the original Windows console host, all in the same place! | ⭐ 105686 | `cmd` `command-line` `console` `contributions-welcome` `good-first-issue` | 2026-12-18 20:06:36 |
+| 3 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 🔥 ClickHouse® is a real-time analytics database management system | ⭐ 51600 | `ai` `analytics` `big-data` `clickhouse` `cloud-native` | 2026-12-19 02:06:12 |
+| 4 | [redis/RedisDesktopManager](https://github.com/redis/RedisDesktopManager) | 🔥  | ⭐ 23204 |  | 2026-12-18 08:14:54 |
+| 5 | [microsoft/CNTK](https://github.com/microsoft/CNTK) | 🔥 Microsoft Cognitive Toolkit (CNTK), an open source deep-learning toolkit | ⭐ 17581 | `c-plus-plus` `c-sharp` `cntk` `cognitive-toolkit` `deep-learning` | 2026-12-18 20:47:14 |
+| 6 | [USTC-Resource/USTC-Course](https://github.com/USTC-Resource/USTC-Course) | 🔥 :heart:中国科学技术大学课程资源 | ⭐ 16404 | `computer-science` `course` `share` `ustc` | 2026-12-18 09:15:51 |
+| 7 | [vnotex/vnote](https://github.com/vnotex/vnote) | 🔥 A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text. | ⭐ 13112 | `editor` `markdown` `mathjax` `mindmap` `note-taking` | 2026-12-18 16:55:45 |
+| 8 | [EOSIO/eos](https://github.com/EOSIO/eos) | 🔥 An open source smart contract platform | ⭐ 11155 | `eosio` | 2026-12-18 19:30:06 |
+| 9 | [BYVoid/OpenCC](https://github.com/BYVoid/OpenCC) | 🔥 Library for conversion between Traditional and Simplified Chinese | ⭐ 10166 | `chinese` `chinese-conversion` `chinese-translation` `simplified-chinese` `traditional-chinese` | 2026-12-18 07:13:00 |
+| 10 | [TarsCloud/Tars](https://github.com/TarsCloud/Tars) | 🔥 Tars is a high-performance RPC framework based on name service and Tars protocol, also integrated administration platform, and implemented hosting-service via … | ⭐ 10075 | `high-availability` `high-performance` `microservice` `rpc-framework` `tars` | 2026-12-18 12:20:09 |
+| 11 | [scylladb/seastar](https://github.com/scylladb/seastar) | 🔥 High performance server-side application framework | ⭐ 9477 | `aio` `async` `c-plus-plus` `dpdk` `seastar` | 2026-12-19 02:07:44 |
+| 12 | [BlueMatthew/WechatExporter](https://github.com/BlueMatthew/WechatExporter) | 🔥 Wechat Chat History Exporter 微信聊天记录导出备份程序 | ⭐ 8740 | `backup` `chat` `dump` `export` `friend` | 2026-12-18 18:54:38 |
+| 13 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 🔥 WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applications. | ⭐ 8724 | `cpp` `csharp` `desktop` `fluent-design` `uwp` | 2026-12-19 02:15:37 |
 | 14 | [sass/node-sass](https://github.com/sass/node-sass) | 🔥 :rainbow: Node.js bindings to libsass | ⭐ 8426 | `libsass` `node-sass` `sass-files` `scss` `scss-files` | 2026-12-16 23:24:18 |
-| 15 | [TigerVNC/tigervnc](https://github.com/TigerVNC/tigervnc) | 🔥 High performance, multi-platform VNC client and server | ⭐ 7855 |  | 2026-12-18 03:01:20 |
-| 16 | [weolar/miniblink49](https://github.com/weolar/miniblink49) | 🔥 a lighter, faster browser kernel of blink to integrate HTML UI in your app. 一个小巧、轻量的浏览器内核，用来取代wke和libcef | ⭐ 7845 | `blink` `chromium` `electron` `nodejs` | 2026-12-16 23:59:55 |
-| 17 | [idea4good/GuiLite](https://github.com/idea4good/GuiLite) | 🔥 ✔️The smallest header-only GUI library(4 KLOC) for all platforms | ⭐ 7788 | `c` `cpp` `cross-platform` `display` `docker` | 2026-12-16 10:54:05 |
+| 15 | [TigerVNC/tigervnc](https://github.com/TigerVNC/tigervnc) | 🔥 High performance, multi-platform VNC client and server | ⭐ 7857 |  | 2026-12-18 21:05:52 |
+| 16 | [weolar/miniblink49](https://github.com/weolar/miniblink49) | 🔥 a lighter, faster browser kernel of blink to integrate HTML UI in your app. 一个小巧、轻量的浏览器内核，用来取代wke和libcef | ⭐ 7844 | `blink` `chromium` `electron` `nodejs` | 2026-12-18 09:06:04 |
+| 17 | [idea4good/GuiLite](https://github.com/idea4good/GuiLite) | 🔥 ✔️The smallest header-only GUI library(4 KLOC) for all platforms | ⭐ 7789 | `c` `cpp` `cross-platform` `display` `docker` | 2026-12-18 09:20:22 |
 | 18 | [TonyChen56/WeChatRobot](https://github.com/TonyChen56/WeChatRobot) | 🔥 微信HOOK、微信机器人 wxhook，数据库解密 微信公众号采集 微信公众号爬虫，企业微信HOOK | ⭐ 7272 | `wechat` `wechatapi` `wechatrobot` `wxhook` | 2026-12-17 02:20:02 |
-| 19 | [zhongyang219/MusicPlayer2](https://github.com/zhongyang219/MusicPlayer2) | 🔥 MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BAS… | ⭐ 6839 |  | 2026-12-18 01:06:12 |
-| 20 | [lich0821/WeChatFerry](https://github.com/lich0821/WeChatFerry) | 🔥 微信机器人，可接入DeepSeek、Gemini、ChatGPT、ChatGLM、讯飞星火、Tigerbot等大模型。微信 hook WeChat Robot Hook. | ⭐ 6806 | `chatglm` `chatgpt` `gemini` `hook` `robot` | 2026-12-17 00:04:30 |
-| 21 | [jellyfin/jellyfin-desktop](https://github.com/jellyfin/jellyfin-desktop) | 🔥 Jellyfin Desktop Client | ⭐ 6185 | `jellyfin` `jellyfin-client` | 2026-12-17 20:21:02 |
+| 19 | [zhongyang219/MusicPlayer2](https://github.com/zhongyang219/MusicPlayer2) | 🔥 MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BAS… | ⭐ 6843 |  | 2026-12-19 01:59:21 |
+| 20 | [lich0821/WeChatFerry](https://github.com/lich0821/WeChatFerry) | 🔥 微信机器人，可接入DeepSeek、Gemini、ChatGPT、ChatGLM、讯飞星火、Tigerbot等大模型。微信 hook WeChat Robot Hook. | ⭐ 6807 | `chatglm` `chatgpt` `gemini` `hook` `robot` | 2026-12-19 02:28:51 |
+| 21 | [jellyfin/jellyfin-desktop](https://github.com/jellyfin/jellyfin-desktop) | 🔥 Jellyfin Desktop Client | ⭐ 6188 | `jellyfin` `jellyfin-client` | 2026-12-18 12:44:07 |
 | 22 | [tjanczuk/edge](https://github.com/tjanczuk/edge) | 🔥 Run .NET and Node.js code in-process on Windows, MacOS, and Linux | ⭐ 5422 |  | 2026-12-16 23:24:30 |
-| 23 | [kuroni/bongocat-osu](https://github.com/kuroni/bongocat-osu) | 🔥 An osu! Bongo Cat overlay | ⭐ 2457 |  | 2026-12-11 10:56:15 |
+| 23 | [kuroni/bongocat-osu](https://github.com/kuroni/bongocat-osu) | 🔥 An osu! Bongo Cat overlay | ⭐ 2456 |  | 2026-12-18 03:20:01 |
 | 24 | [Greedysky/TTKMusicPlayer](https://github.com/Greedysky/TTKMusicPlayer) | 🔥 TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux. | ⭐ 2454 | `amiga` `chiptune` `music-player` `qmmp` `qmmp-plugin` | 2026-12-16 23:59:15 |
 | 25 | [apache/kudu](https://github.com/apache/kudu) | 🔥 Mirror of Apache Kudu | ⭐ 1920 | `big-data` `cplusplus` `kudu` | 2026-11-28 23:02:44 |
-| 26 | [wh201906/SerialTest](https://github.com/wh201906/SerialTest) | 🔥 Data transceiver(monitor)/realtime plotter/shortcut/file transceiver over serial port/Bluetooth/network on Windows/Linux/Android/macOS | 跨平台串口/蓝牙/网络调试助手，带数据收发… | ⭐ 1680 | `android` `bluetooth` `bluetooth-le` `f-droid` `linux` | 2026-12-17 11:17:40 |
+| 26 | [wh201906/SerialTest](https://github.com/wh201906/SerialTest) | 🔥 Data transceiver(monitor)/realtime plotter/shortcut/file transceiver over serial port/Bluetooth/network on Windows/Linux/Android/macOS | 跨平台串口/蓝牙/网络调试助手，带数据收发… | ⭐ 1682 | `android` `bluetooth` `bluetooth-le` `f-droid` `linux` | 2026-12-18 12:55:22 |
 | 27 | [tojocky/node-printer](https://github.com/tojocky/node-printer) | 🔥 Native node.js printer | ⭐ 1571 |  | 2026-12-12 06:57:19 |
-| 28 | [JakubMelka/PDF4QT](https://github.com/JakubMelka/PDF4QT) | 🔥 PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools and a modern MIT-licensed C++/Qt PDF en… | ⭐ 1565 | `pdf` `pdf-editor` `pdf-viewer` | 2026-12-17 21:39:28 |
+| 28 | [JakubMelka/PDF4QT](https://github.com/JakubMelka/PDF4QT) | 🔥 PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools and a modern MIT-licensed C++/Qt PDF en… | ⭐ 1566 | `pdf` `pdf-editor` `pdf-viewer` | 2026-12-18 16:49:05 |
 | 29 | [cinience/RedisStudio](https://github.com/cinience/RedisStudio) | 🔥 RedisStudio Redis GUI client(tool) for windows | ⭐ 1537 |  | 2026-12-11 17:47:26 |
 | 30 | [tensor-compiler/taco](https://github.com/tensor-compiler/taco) | 🔥 The Tensor Algebra Compiler (taco) computes sparse tensor expressions on CPUs and GPUs | ⭐ 1383 | `code-generator` `library` `linear-algebra` `sparse` `tensor` | 2026-12-16 15:04:29 |
 | 31 | [dreamlayers/em-dosbox](https://github.com/dreamlayers/em-dosbox) | 🔥 An Emscripten port of DOSBox | ⭐ 1299 | `dos` `dosbox` `emscripten` `emulator` `emulators` | 2026-12-14 08:21:44 |
@@ -1040,18 +1041,18 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 🔥 翻墙-科学上网 | ⭐ 59229 | `brook` `daze` `fanqiang` `goflyway` `lightsocks` | 2026-12-18 03:08:26 |
-| 2 | [MetaCubeX/ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid) | 🔥 A rule-based tunnel for Android. | ⭐ 51646 |  | 2026-12-18 02:43:48 |
-| 3 | [gedoor/legado](https://github.com/gedoor/legado) | 🔥 Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。 | ⭐ 47413 |  | 2026-12-18 03:00:52 |
-| 4 | [alipay/SoloPi](https://github.com/alipay/SoloPi) | 🔥 SoloPi 自动化测试工具 | ⭐ 7054 | `adb` `android` `arkts` `automated-testing` `automation` | 2026-12-18 02:41:32 |
-| 5 | [jellyfin/jellyfin-androidtv](https://github.com/jellyfin/jellyfin-androidtv) | 🔥 Android TV Client for Jellyfin | ⭐ 4824 | `android` `android-tv` `java` `jellyfin` `kotlin` | 2026-12-17 18:59:14 |
-| 6 | [easybangumiorg/EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) | 🔥 纯纯看番，使用 Compose 开发的 Android 看番软件，支持多番剧源 | ⭐ 4113 | `acg` `android` `android-application` `bangumi` `cartoon` | 2026-12-17 12:39:35 |
-| 7 | [jellyfin/jellyfin-android](https://github.com/jellyfin/jellyfin-android) | 🔥 Android Client for Jellyfin | ⭐ 2927 | `android` `java` `jellyfin` `kotlin` | 2026-12-17 21:24:11 |
+| 1 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 🔥 翻墙-科学上网 | ⭐ 59268 | `brook` `daze` `fanqiang` `goflyway` `lightsocks` | 2026-12-19 02:56:54 |
+| 2 | [MetaCubeX/ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid) | 🔥 A rule-based tunnel for Android. | ⭐ 51738 |  | 2026-12-19 02:51:16 |
+| 3 | [gedoor/legado](https://github.com/gedoor/legado) | 🔥 Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。 | ⭐ 47418 |  | 2026-12-19 02:11:35 |
+| 4 | [alipay/SoloPi](https://github.com/alipay/SoloPi) | 🔥 SoloPi 自动化测试工具 | ⭐ 7090 | `adb` `android` `arkts` `automated-testing` `automation` | 2026-12-19 02:28:57 |
+| 5 | [jellyfin/jellyfin-androidtv](https://github.com/jellyfin/jellyfin-androidtv) | 🔥 Android TV Client for Jellyfin | ⭐ 4831 | `android` `android-tv` `java` `jellyfin` `kotlin` | 2026-12-19 02:41:05 |
+| 6 | [easybangumiorg/EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) | 🔥 纯纯看番，使用 Compose 开发的 Android 看番软件，支持多番剧源 | ⭐ 4114 | `acg` `android` `android-application` `bangumi` `cartoon` | 2026-12-18 19:07:30 |
+| 7 | [jellyfin/jellyfin-android](https://github.com/jellyfin/jellyfin-android) | 🔥 Android Client for Jellyfin | ⭐ 2930 | `android` `java` `jellyfin` `kotlin` | 2026-12-18 13:26:58 |
 | 8 | [caiyonglong/MusicLake](https://github.com/caiyonglong/MusicLake) | 🔥 MediaPlayer、Exoplayer音乐播放器，可播在线音乐，qq音乐，百度音乐，虾米音乐，网易云音乐，YouTuBe | ⭐ 2884 | `baidu` `exoplayer` `material-design` `meidaplayer` `music` | 2026-12-15 14:05:01 |
-| 9 | [gallonyin/worktool](https://github.com/gallonyin/worktool) | 🔥 一款安全稳定的Android无障碍服务工具，支持控制企微/微信来运行的无人值守群管理企业微信机器人 | ⭐ 2750 |  | 2026-12-18 01:46:28 |
+| 9 | [gallonyin/worktool](https://github.com/gallonyin/worktool) | 🔥 一款安全稳定的Android无障碍服务工具，支持控制企微/微信来运行的无人值守群管理企业微信机器人 | ⭐ 2751 |  | 2026-12-18 16:24:24 |
 | 10 | [ExpediaGroup/graphql-kotlin](https://github.com/ExpediaGroup/graphql-kotlin) | 🔥 Libraries for running GraphQL in Kotlin | ⭐ 1806 | `federation` `graphql` `graphql-client` `graphql-java` `graphql-plugin` | 2026-12-15 11:50:00 |
 | 11 | [orbit/orbit](https://github.com/orbit/orbit) | 🔥 Orbit - Virtual actor framework for building distributed systems | ⭐ 1729 | `actor-model` `actors` `distributed-actors` `distributed-systems` `grains` | 2026-12-16 16:57:39 |
-| 12 | [AutoAccountingOrg/AutoAccounting](https://github.com/AutoAccountingOrg/AutoAccounting) | 🔥 你的每一笔账单都值得记录！ | ⭐ 1034 |  | 2026-12-18 00:45:08 |
+| 12 | [AutoAccountingOrg/AutoAccounting](https://github.com/AutoAccountingOrg/AutoAccounting) | 🔥 你的每一笔账单都值得记录！ | ⭐ 1035 |  | 2026-12-18 17:53:23 |
 | 13 | [leavesczy/Monitor](https://github.com/leavesczy/Monitor) | 一个适用于 OkHttp / Retrofit 的可视化抓包工具 | ⭐ 309 | `network-monitoring` `okhttp-interceptor` `okttp-monitoring` | 2026-10-26 13:36:45 |
 | 14 | [hectorqin/reader-legado](https://github.com/hectorqin/reader-legado) | 🔥 Reader 使用的legado核心和其它开源库，欢迎大家提交pr | ⭐ 155 |  | 2026-12-09 09:08:07 |
 | 15 | [Ray-Eldath/Avalon](https://github.com/Ray-Eldath/Avalon) | :robot: A scalable multi-function group robot for QQ and Discord. 多功能、可扩展的群机器人，支持QQ和Discord。 | ⭐ 89 | `coolq` `coolq-http-api` `discord-bot` `java` `kotlin` | 2026-11-03 08:10:41 |
@@ -1071,7 +1072,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [jd-opensource/micro-app](https://github.com/jd-opensource/micro-app) | 🔥 A simple, efficient and powerful micro front-end framework. 一款简约、高效、功能强大的微前端框架 | ⭐ 6262 | `javascript` `micro-frontend` `microapp` `webcomponents` | 2026-12-17 05:41:44 |
+| 1 | [jd-opensource/micro-app](https://github.com/jd-opensource/micro-app) | 🔥 A simple, efficient and powerful micro front-end framework. 一款简约、高效、功能强大的微前端框架 | ⭐ 6263 | `javascript` `micro-frontend` `microapp` `webcomponents` | 2026-12-18 12:42:44 |
 | 2 | [nicejade/markdown-online-editor](https://github.com/nicejade/markdown-online-editor) | 🔥 📝 基于 Vue2、Vditor，所构建的在线 Markdown 编辑器，支持绘制流程图、甘特图、时序图、任务列表、echarts 图表、五线谱，以及 PPT 预览、视频音频解析、HTML 自动转换为 Markdown 等功能。https://www.niceshare.site | ⭐ 4000 | `editor` `flowchart` `gantt-diagram` `markdown` `sequence-diagram` | 2026-12-18 02:16:15 |
 | 3 | [miantiao-me/BroadcastChannel](https://github.com/miantiao-me/BroadcastChannel) | 🔥 Turn your Telegram Channel into a MicroBlog. | ⭐ 2094 | `astro` `blog` `hacktoberfest` `microblog` `telegram` | 2026-12-17 23:12:43 |
 | 4 | [smartping/smartping](https://github.com/smartping/smartping) | 🔥 综合性网络质量(PING)检测工具，支持正/反向PING绘图、互PING拓扑绘图与报警、全国PING延迟地图与在线检测工具等功能 | ⭐ 1896 | `echarts` `golang` `ping` | 2026-12-12 05:34:38 |
@@ -1107,7 +1108,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
 | 1 | [cnych/kubernetes-learning](https://github.com/cnych/kubernetes-learning) | 🔥 《从Docker到Kubernetes进阶课程》在线文档 | ⭐ 1859 | `course` `docker` `elasticsearch` `gitlab` `jenkins` | 2026-12-13 12:12:51 |
-| 2 | [paunin/PostDock](https://github.com/paunin/PostDock) | 🔥 PostDock - Postgres & Docker - Postgres streaming replication cluster for any docker environment | ⭐ 1125 | `cluster` `docker` `failover` `kubernetes` `pgpool` | 2026-11-19 19:59:58 |
+| 2 | [paunin/PostDock](https://github.com/paunin/PostDock) | 🔥 PostDock - Postgres & Docker - Postgres streaming replication cluster for any docker environment | ⭐ 1124 | `cluster` `docker` `failover` `kubernetes` `pgpool` | 2026-12-18 16:30:23 |
 | 3 | [RICwang/docker-wechat](https://github.com/RICwang/docker-wechat) | 🔥 在docker里运行wechat，可以通过web或者VNC访问wechat | ⭐ 1001 |  | 2026-12-14 23:37:25 |
 | 4 | [apache/skywalking-docker](https://github.com/apache/skywalking-docker) | 🔥 SkyWalking Docker file archive for all official releases | ⭐ 265 | `apm` `dapper` `distributed-tracing` `observability` `service-mesh` | 2026-11-24 02:41:09 |
 | 5 | [fabiocicerchia/nginx-lua](https://github.com/fabiocicerchia/nginx-lua) | Latest Nginx with LUA support based on AlmaLinux, Alpine Linux, Amazon Linux, Debian, Fedora, and Ubuntu. | ⭐ 228 | `container` `docker` `lua` `luajit` `nginx` | 2026-11-11 19:57:27 |
@@ -1133,10 +1134,10 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 🔥  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | ⭐ 121189 | `app` `apple` `application` `apps` `awesome` | 2026-12-18 02:34:19 |
-| 2 | [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | 🔥 Shadowsocks GUI client for mac OS | ⭐ 32860 | `hysteria2` `macos` `proxy` `proxy-client` `shadowsocks` | 2026-12-17 03:38:50 |
-| 3 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 🔥 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Tran… | ⭐ 15657 | `app` `baidu` `bing` `deepl` `dictionary` | 2026-12-18 02:23:36 |
-| 4 | [tw93/MiaoYan](https://github.com/tw93/MiaoYan) | 🔥 ⛷ A light, native Markdown notebook for Mac, iPhone and iPad. | ⭐ 8894 | `editor` `ios` `ipad` `latex` `local-first` | 2026-12-18 02:54:50 |
+| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 🔥  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | ⭐ 121272 | `app` `apple` `application` `apps` `awesome` | 2026-12-19 02:55:12 |
+| 2 | [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | 🔥 Shadowsocks GUI client for mac OS | ⭐ 32860 | `hysteria2` `macos` `proxy` `proxy-client` `shadowsocks` | 2026-12-19 01:23:00 |
+| 3 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 🔥 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Tran… | ⭐ 15672 | `app` `baidu` `bing` `deepl` `dictionary` | 2026-12-19 02:35:36 |
+| 4 | [tw93/MiaoYan](https://github.com/tw93/MiaoYan) | 🔥 ⛷ A light, native Markdown notebook for Mac, iPhone and iPad. | ⭐ 8895 | `editor` `ios` `ipad` `latex` `local-first` | 2026-12-18 12:59:39 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1144,26 +1145,25 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 <a id="language-44-61-72-74"></a>
 
-## Dart（14）
+## Dart（13）
 
-> 当前分类共 14 条，已全部展示。
+> 当前分类共 13 条，已全部展示。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 🔥 Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The l… | ⭐ 80609 | `blog` `confluence-alternative` `content-management` `content-services` `documentation` | 2026-12-18 02:16:22 |
-| 2 | [concord-net/FlClash](https://github.com/concord-net/FlClash) | 🔥 A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | ⭐ 70747 | `clash` `clash-meta` `flutter` `hysteria` `multi-platform` | 2026-12-18 03:08:07 |
-| 3 | [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 🔥 All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. | ⭐ 34073 | `desktop-app` `emby` `flutter` `javascript` `jellyfin` | 2026-12-18 02:34:49 |
-| 4 | [alibaba/flutter-go](https://github.com/alibaba/flutter-go) | 🔥 flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | ⭐ 23592 | `dart` `flutter` `flutter-demo` `flutter-doc` | 2026-12-17 08:23:01 |
-| 5 | [CarGuo/gsy\_github\_app\_flutter](https://github.com/CarGuo/gsy_github_app_flutter) | 🔥 Flutter 超完整的开源项目，功能丰富，适合学习和日常使用。GSYGithubApp 系列的优势：我们目前已经拥有 Flutter、Weex、ReactNative、Kotlin View、Kotlin Jetpack Compose ，Compose MultiPlatform，Harmony ArkUI 七个… | ⭐ 15519 | `android` `cross-platform` `dart` `dartlang` `flutter` | 2026-12-17 14:37:15 |
-| 6 | [simplezhli/flutter\_deer](https://github.com/simplezhli/flutter_deer) | 🔥 🦌 Flutter 练习项目(包括集成测试、可访问性测试)。内含完整UI设计图，更贴近真实项目的练习。Flutter practice project (including integration testing and accessibility testing). Contains complete UI de… | ⭐ 8629 | `amap` `android` `chart` `citypicker` `customview` | 2026-12-17 23:31:46 |
-| 7 | [OpenFlutter/Flutter-Notebook](https://github.com/OpenFlutter/Flutter-Notebook) | 🔥 FlutterDemo合集，今天你fu了吗 | ⭐ 7175 | `flutter` `flutter-demo` | 2026-12-17 07:58:57 |
-| 8 | [ComicSparks/jasmine](https://github.com/ComicSparks/jasmine) | 🔥 JM漫画全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux. | ⭐ 5756 | `acg` `comic` `cosplay` `flutter` `hentai` | 2026-12-18 02:22:23 |
-| 9 | [sass/dart-sass](https://github.com/sass/dart-sass) | 🔥 The reference implementation of Sass, written in Dart. | ⭐ 4245 | `css-preprocessor` `dart` `dart-sass` `sass` | 2026-12-17 22:42:35 |
-| 10 | [zino-hofmann/graphql-flutter](https://github.com/zino-hofmann/graphql-flutter) | 🔥 A GraphQL client for Flutter, bringing all the features from a modern GraphQL client to one easy to use package. | ⭐ 3264 | `client` `dart` `flutter` `graphql` | 2026-12-10 17:46:24 |
-| 11 | [shichunlei/flutter\_app](https://github.com/shichunlei/flutter_app) | 🔥 🔥🔥🔥本项目包括各种基本控件使用（Text、TextField、Icon、Image、Listview、Gridview、Picker、Stepper、Dialog、Slider、Row、Appbar、Sizebox、BottomSheet、Chip、Dismissible、FlutterLogo、Check、… | ⭐ 2688 | `api` `dart` `dialog` `douban-movie` `flutter` | 2026-12-17 00:01:08 |
-| 12 | [media-kit/media-kit](https://github.com/media-kit/media-kit) | 🔥 Cross-platform video player & audio player for Flutter & Dart. | ⭐ 1865 | `android` `audio` `audio-player` `c` `cpp` | 2026-12-17 02:33:43 |
-| 13 | [xiaojia21190/ZY\_Player\_flutter](https://github.com/xiaojia21190/ZY_Player_flutter) | 🔥 影视 漫画 小说 听书 | ⭐ 180 |  | 2026-12-01 11:18:36 |
-| 14 | [Im-Kevin/rare\_print](https://github.com/Im-Kevin/rare_print) | Flutter Print Lib | ⭐ 15 |  | 2024-11-21 08:44:59 |
+| 1 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 🔥 Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The l… | ⭐ 80636 | `blog` `confluence-alternative` `content-management` `content-services` `documentation` | 2026-12-19 02:34:41 |
+| 2 | [concord-net/FlClash](https://github.com/concord-net/FlClash) | 🔥 A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | ⭐ 71190 | `clash` `clash-meta` `flutter` `hysteria` `multi-platform` | 2026-12-19 02:51:16 |
+| 3 | [alibaba/flutter-go](https://github.com/alibaba/flutter-go) | 🔥 flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | ⭐ 23592 | `dart` `flutter` `flutter-demo` `flutter-doc` | 2026-12-18 11:27:21 |
+| 4 | [CarGuo/gsy\_github\_app\_flutter](https://github.com/CarGuo/gsy_github_app_flutter) | 🔥 Flutter 超完整的开源项目，功能丰富，适合学习和日常使用。GSYGithubApp 系列的优势：我们目前已经拥有 Flutter、Weex、ReactNative、Kotlin View、Kotlin Jetpack Compose ，Compose MultiPlatform，Harmony ArkUI 七个… | ⭐ 15520 | `android` `cross-platform` `dart` `dartlang` `flutter` | 2026-12-19 02:05:32 |
+| 5 | [simplezhli/flutter\_deer](https://github.com/simplezhli/flutter_deer) | 🔥 🦌 Flutter 练习项目(包括集成测试、可访问性测试)。内含完整UI设计图，更贴近真实项目的练习。Flutter practice project (including integration testing and accessibility testing). Contains complete UI de… | ⭐ 8632 | `amap` `android` `chart` `citypicker` `customview` | 2026-12-19 02:14:17 |
+| 6 | [OpenFlutter/Flutter-Notebook](https://github.com/OpenFlutter/Flutter-Notebook) | 🔥 FlutterDemo合集，今天你fu了吗 | ⭐ 7177 | `flutter` `flutter-demo` | 2026-12-19 00:39:17 |
+| 7 | [ComicSparks/jasmine](https://github.com/ComicSparks/jasmine) | 🔥 JM漫画全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux. | ⭐ 5773 | `acg` `comic` `cosplay` `flutter` `hentai` | 2026-12-19 00:51:32 |
+| 8 | [sass/dart-sass](https://github.com/sass/dart-sass) | 🔥 The reference implementation of Sass, written in Dart. | ⭐ 4245 | `css-preprocessor` `dart` `dart-sass` `sass` | 2026-12-17 22:42:35 |
+| 9 | [zino-hofmann/graphql-flutter](https://github.com/zino-hofmann/graphql-flutter) | 🔥 A GraphQL client for Flutter, bringing all the features from a modern GraphQL client to one easy to use package. | ⭐ 3265 | `client` `dart` `flutter` `graphql` | 2026-12-18 05:21:18 |
+| 10 | [shichunlei/flutter\_app](https://github.com/shichunlei/flutter_app) | 🔥 🔥🔥🔥本项目包括各种基本控件使用（Text、TextField、Icon、Image、Listview、Gridview、Picker、Stepper、Dialog、Slider、Row、Appbar、Sizebox、BottomSheet、Chip、Dismissible、FlutterLogo、Check、… | ⭐ 2689 | `api` `dart` `dialog` `douban-movie` `flutter` | 2026-12-18 05:23:22 |
+| 11 | [media-kit/media-kit](https://github.com/media-kit/media-kit) | 🔥 Cross-platform video player & audio player for Flutter & Dart. | ⭐ 1865 | `android` `audio` `audio-player` `c` `cpp` | 2026-12-17 02:33:43 |
+| 12 | [xiaojia21190/ZY\_Player\_flutter](https://github.com/xiaojia21190/ZY_Player_flutter) | 🔥 影视 漫画 小说 听书 | ⭐ 180 |  | 2026-12-01 11:18:36 |
+| 13 | [Im-Kevin/rare\_print](https://github.com/Im-Kevin/rare_print) | Flutter Print Lib | ⭐ 15 |  | 2024-11-21 08:44:59 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1177,7 +1177,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 🔥 User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | ⭐ 161386 | `ai` `llm` `llm-ui` `llm-webui` `llms` | 2026-12-18 03:05:51 |
+| 1 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 🔥 User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | ⭐ 161458 | `ai` `llm` `llm-ui` `llm-webui` `llms` | 2026-12-19 02:41:45 |
 | 2 | [NMTuan/maths](https://github.com/NMTuan/maths) | 🔥 加减法数学题生成器 | ⭐ 290 | `svelte` `unocss` `vite` | 2026-12-14 23:37:04 |
 
 [⬆ 返回分类目录](#-分类目录)
@@ -1192,14 +1192,14 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [dotnet/core](https://github.com/dotnet/core) | 🔥 .NET news, announcements, release notes, and more! | ⭐ 22074 | `dotnet` `dotnet-core` | 2026-12-17 04:27:33 |
+| 1 | [dotnet/core](https://github.com/dotnet/core) | 🔥 .NET news, announcements, release notes, and more! | ⭐ 22074 | `dotnet` `dotnet-core` | 2026-12-18 13:19:37 |
 | 2 | [dotnet/blazor](https://github.com/dotnet/blazor) | 🔥 Blazor moved to https://github.com/dotnet/aspnetcore | ⭐ 9234 |  | 2026-12-17 22:42:13 |
-| 3 | [jenkinsci/docker](https://github.com/jenkinsci/docker) | 🔥 Docker official jenkins repo | ⭐ 7723 | `docker` `hacktoberfest` `jenkins` | 2026-12-17 17:09:31 |
-| 4 | [k8gege/K8tools](https://github.com/k8gege/K8tools) | 🔥 K8工具集(内网渗透/提权工具/远程溢出/漏洞利用/端口扫描/密码破解/免杀/Exploit/RCE/LPE/0day/Shellcode/Payload/BypassUAC/OverFlow/WebShell/PenTest/hacking(Struts2/Zimbra/Weblogic/Tomcat/Apache… | ⭐ 6256 | `0day` `brute-force` `bypass` `crack` `database` | 2026-12-17 00:02:05 |
-| 5 | [denverdino/k8s-for-docker-desktop](https://github.com/denverdino/k8s-for-docker-desktop) | 🔥 为Docker Desktop for Mac/Windows开启Kubernetes和Istio。 | ⭐ 5025 | `china` `docker` `helm` `istio` `k8s` | 2026-12-16 01:47:26 |
+| 3 | [jenkinsci/docker](https://github.com/jenkinsci/docker) | 🔥 Docker official jenkins repo | ⭐ 7725 | `docker` `hacktoberfest` `jenkins` | 2026-12-18 14:29:35 |
+| 4 | [k8gege/K8tools](https://github.com/k8gege/K8tools) | 🔥 K8工具集(内网渗透/提权工具/远程溢出/漏洞利用/端口扫描/密码破解/免杀/Exploit/RCE/LPE/0day/Shellcode/Payload/BypassUAC/OverFlow/WebShell/PenTest/hacking(Struts2/Zimbra/Weblogic/Tomcat/Apache… | ⭐ 6257 | `0day` `brute-force` `bypass` `crack` `database` | 2026-12-18 20:05:34 |
+| 5 | [denverdino/k8s-for-docker-desktop](https://github.com/denverdino/k8s-for-docker-desktop) | 🔥 为Docker Desktop for Mac/Windows开启Kubernetes和Istio。 | ⭐ 5024 | `china` `docker` `helm` `istio` `k8s` | 2026-12-18 09:48:54 |
 | 6 | [FelixSelter/JEnv-for-Windows](https://github.com/FelixSelter/JEnv-for-Windows) | 🔥 Change your current Java version with one line | ⭐ 929 |  | 2026-12-15 19:40:28 |
 | 7 | [jenkinsci/docker-inbound-agent](https://github.com/jenkinsci/docker-inbound-agent) | 🔥 \[Deprecated & ingrated in docker-agent] Docker image for a Jenkins agent which can connect to Jenkins using TCP or Websocket protocols | ⭐ 475 | `agent` `docker` `docker-image` `hacktoberfest` `jenkins` | 2026-11-26 08:14:42 |
-| 8 | [pyenv-win/pyenv-win-venv](https://github.com/pyenv-win/pyenv-win-venv) | 🔥 A CLI to manage virtual envs with pyenv-win | ⭐ 125 |  | 2026-11-18 08:22:31 |
+| 8 | [pyenv-win/pyenv-win-venv](https://github.com/pyenv-win/pyenv-win-venv) | A CLI to manage virtual envs with pyenv-win | ⭐ 125 |  | 2026-11-18 08:22:31 |
 | 9 | [akkadotnet/Akka.DI.AutoFac](https://github.com/akkadotnet/Akka.DI.AutoFac) | Akka.NET integration plugin for AutoFac dependency injection library | ⭐ 13 | `akka` `autofac` `dependency-injection` | 2024-01-11 23:44:25 |
 | 10 | [enexure/Enexure.Sql.Dynamic](https://github.com/enexure/Enexure.Sql.Dynamic) | Dynamic Sql Generation | ⭐ 8 |  | 2018-02-07 14:54:41 |
 | 11 | [jijiechen/migrate-maven-artifact](https://github.com/jijiechen/migrate-maven-artifact) | Script tools for migrating artifacts across repositories | ⭐ 3 |  | 2026-10-26 09:45:47 |
@@ -1217,7 +1217,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [nvm-windows/nvm](https://github.com/nvm-windows/nvm) | 🔥 The Node.js version manager for Windows. | ⭐ 48338 | `install` `node` `node-js` `nodejs` `nvm` | 2026-12-18 01:59:09 |
+| 1 | [nvm-windows/nvm](https://github.com/nvm-windows/nvm) | 🔥 The Node.js version manager for Windows. | ⭐ 48347 | `install` `node` `node-js` `nodejs` `nvm` | 2026-12-19 02:38:43 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1245,7 +1245,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 🔥 PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 | ⭐ 2477 | `bilibili` `potplayer` `potplayer-extension` | 2026-12-17 01:04:25 |
+| 1 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 🔥 PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 | ⭐ 2477 | `bilibili` `potplayer` `potplayer-extension` | 2026-12-18 17:21:14 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1259,10 +1259,10 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [Kong/kong](https://github.com/Kong/kong) | 🔥 🦍 The API and AI Gateway | ⭐ 44504 | `ai` `ai-gateway` `api-gateway` `api-management` `apis` | 2026-12-18 00:49:38 |
-| 2 | [apache/apisix](https://github.com/apache/apisix) | 🔥 The Cloud-Native API Gateway and AI Gateway | ⭐ 17444 | `ai-gateway` `api` `api-gateway` `api-management` `apisix` | 2026-12-17 17:41:42 |
+| 1 | [Kong/kong](https://github.com/Kong/kong) | 🔥 🦍 The API and AI Gateway | ⭐ 44507 | `ai` `ai-gateway` `api-gateway` `api-management` `apis` | 2026-12-19 00:16:22 |
+| 2 | [apache/apisix](https://github.com/apache/apisix) | 🔥 The Cloud-Native API Gateway and AI Gateway | ⭐ 17451 | `ai-gateway` `api` `api-gateway` `api-management` `apisix` | 2026-12-19 02:47:53 |
 | 3 | [lsyncd/lsyncd](https://github.com/lsyncd/lsyncd) | 🔥 Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets | ⭐ 6077 |  | 2026-12-17 13:27:27 |
-| 4 | [alexazhou/VeryNginx](https://github.com/alexazhou/VeryNginx) | 🔥 A very powerful and friendly nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashboards. | ⭐ 5968 |  | 2026-12-14 19:23:20 |
+| 4 | [alexazhou/VeryNginx](https://github.com/alexazhou/VeryNginx) | 🔥 A very powerful and friendly nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashboards. | ⭐ 5968 |  | 2026-12-18 08:02:46 |
 | 5 | [orlabs/orange](https://github.com/orlabs/orange) | 🔥 OpenResty/Nginx Gateway for API Monitoring and Management. | ⭐ 2302 | `api` `gateway` `lor` `monitoring` `nginx` | 2026-12-11 09:49:39 |
 | 6 | [Tencent/LuaPanda](https://github.com/Tencent/LuaPanda) | 🔥 lua debug and code tools for VS Code | ⭐ 1375 | `debugger` `lua` `lua-debugger` `vscode-extension` | 2026-12-16 21:29:55 |
 | 7 | [threathunterX/nebula](https://github.com/threathunterX/nebula) | 🔥 \[已归档] Nebula 1.x —— 2019 年停止维护,依赖技术栈均已 EOL,请勿用于生产。新版本见 threathunterX/nebula2 | ⭐ 1092 | `anti-fraud` `archived` `business-security` `deprecated` `fraud-detection` | 2026-12-16 01:37:54 |
@@ -1282,8 +1282,8 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [penpot/penpot](https://github.com/penpot/penpot) | 🔥 Penpot: The open-source design platform for Product teams that need scalable collaboration. | ⭐ 63589 | `clojure` `clojurescript` `design` `prototyping` `ui` | 2026-12-18 00:39:54 |
-| 2 | [metabase/metabase](https://github.com/metabase/metabase) | 🔥 The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar\_chart: | ⭐ 50990 | `analytics` `bi` `business-intelligence` `businessintelligence` `clojure` | 2026-12-18 01:08:44 |
+| 1 | [penpot/penpot](https://github.com/penpot/penpot) | 🔥 Penpot: The open-source design platform for Product teams that need scalable collaboration. | ⭐ 63607 | `clojure` `clojurescript` `design` `prototyping` `ui` | 2026-12-19 02:36:04 |
+| 2 | [metabase/metabase](https://github.com/metabase/metabase) | 🔥 The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar\_chart: | ⭐ 51003 | `analytics` `bi` `business-intelligence` `businessintelligence` `clojure` | 2026-12-19 02:37:50 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1297,7 +1297,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [Tencent/weui-wxss](https://github.com/Tencent/weui-wxss) | 🔥 A UI library by WeChat official design team, includes the most useful widgets/modules. | ⭐ 15277 | `weui` `wxss` | 2026-12-14 13:40:47 |
+| 1 | [Tencent/weui-wxss](https://github.com/Tencent/weui-wxss) | 🔥 A UI library by WeChat official design team, includes the most useful widgets/modules. | ⭐ 15278 | `weui` `wxss` | 2026-12-18 03:11:39 |
 | 2 | [TalkingData/iview-weapp](https://github.com/TalkingData/iview-weapp) | 🔥 一套高质量的微信小程序 UI 组件库 | ⭐ 6606 | `components` `iview` `ui-design` `ui-kit` `weapp` | 2026-12-16 05:53:23 |
 | 3 | [util-core/Util.Generator](https://github.com/util-core/Util.Generator) | Util应用框架配套代码生成器 | ⭐ 36 |  | 2026-10-23 06:48:18 |
 
@@ -1328,10 +1328,10 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | 🔥 :globe\_with\_meridians: Jekyll is a blog-aware static site generator in Ruby | ⭐ 51834 | `blog-engine` `jekyll` `liquid` `markdown` `ruby` | 2026-12-18 02:03:34 |
-| 2 | [greatghoul/remote-working](https://github.com/greatghoul/remote-working) | 🔥 收集整理远程工作相关的资料 | ⭐ 11862 | `china` `freelancer` `remote-work` `remote-workers` `soho` | 2026-12-17 13:47:12 |
-| 3 | [github/gemoji](https://github.com/github/gemoji) | 🔥 Emoji images and names. | ⭐ 4534 | `emoji` `ruby` `rubygem` `unicode` | 2026-12-16 22:00:47 |
-| 4 | [cloudfoundry/bosh](https://github.com/cloudfoundry/bosh) | 🔥 Cloud Foundry BOSH is an open source tool chain for release engineering, deployment and lifecycle management of large scale distributed services. | ⭐ 2081 |  | 2026-12-14 12:34:31 |
+| 1 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | 🔥 :globe\_with\_meridians: Jekyll is a blog-aware static site generator in Ruby | ⭐ 51840 | `blog-engine` `jekyll` `liquid` `markdown` `ruby` | 2026-12-19 02:29:58 |
+| 2 | [greatghoul/remote-working](https://github.com/greatghoul/remote-working) | 🔥 收集整理远程工作相关的资料 | ⭐ 11861 | `china` `freelancer` `remote-work` `remote-workers` `soho` | 2026-12-18 08:39:38 |
+| 3 | [github/gemoji](https://github.com/github/gemoji) | 🔥 Emoji images and names. | ⭐ 4534 | `emoji` `ruby` `rubygem` `unicode` | 2026-12-18 11:38:40 |
+| 4 | [cloudfoundry/bosh](https://github.com/cloudfoundry/bosh) | 🔥 Cloud Foundry BOSH is an open source tool chain for release engineering, deployment and lifecycle management of large scale distributed services. | ⭐ 2082 |  | 2026-12-18 19:18:26 |
 | 5 | [ossf/best-practices-badge](https://github.com/ossf/best-practices-badge) | 🔥 🏆Open Source Security Foundation (OpenSSF) Best Practices Badge (formerly Core Infrastructure Initiative (CII) Best Practices Badge) | ⭐ 1387 | `badge` `best-practices` `floss` `foss` `open-source` | 2026-12-16 22:03:11 |
 | 6 | [tryzealot/zealot](https://github.com/tryzealot/zealot) | 🔥 Self-hosted Beta App Distribution for Android, iOS, macOS, Linux and Windows apps | 开源自部署移动应用、 macOS、Linux 和 Windows 应用分发平台，提供 iOS、Android SDK、fastlane 等丰富组件库 | ⭐ 1380 | `adhoc` `android` `appstoreconnect` `deployment` `distribution` | 2026-12-17 01:11:14 |
 | 7 | [soulteary/Home-Network-Note](https://github.com/soulteary/Home-Network-Note) | 🔥 🚧 持续更新 🚧 记录搭建兼顾学习娱乐的家用网络环境的过程，折腾过的一些软硬件小经验。 | ⭐ 1216 | `electric` `home` `home-network` `homelab` `nas` | 2026-12-17 00:53:22 |
@@ -1350,10 +1350,10 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 🔥 Master programming by recreating your favorite technologies from scratch. | ⭐ 569787 | `awesome-list` `free` `programming` `tutorial-code` `tutorial-exercises` | 2026-12-18 03:02:42 |
-| 2 | [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 🔥 Crack LeetCode, not only how, but also why. | ⭐ 136155 | `algorithms` `computer-science` `data-structures` `dynamic-programming` `dynamic-programming-algorithm` | 2026-12-17 21:39:31 |
-| 3 | [jaywcjlove/linux-command](https://github.com/jaywcjlove/linux-command) | 🔥 Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux | ⭐ 37424 | `bash` `chrome` `chrome-extension` `command-line` `gh-pages` | 2026-12-17 20:05:39 |
-| 4 | [jaywcjlove/handbook](https://github.com/jaywcjlove/handbook) | 🔥 放置我的笔记、搜集、摘录、实践，保持好奇心。看文需谨慎，后果很严重。 | ⭐ 4381 |  | 2026-12-17 01:54:49 |
+| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 🔥 Master programming by recreating your favorite technologies from scratch. | ⭐ 569932 | `awesome-list` `free` `programming` `tutorial-code` `tutorial-exercises` | 2026-12-19 02:55:52 |
+| 2 | [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 🔥 Crack LeetCode, not only how, but also why. | ⭐ 136156 | `algorithms` `computer-science` `data-structures` `dynamic-programming` `dynamic-programming-algorithm` | 2026-12-19 02:08:21 |
+| 3 | [jaywcjlove/linux-command](https://github.com/jaywcjlove/linux-command) | 🔥 Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux | ⭐ 37425 | `bash` `chrome` `chrome-extension` `command-line` `gh-pages` | 2026-12-18 13:38:15 |
+| 4 | [jaywcjlove/handbook](https://github.com/jaywcjlove/handbook) | 🔥 放置我的笔记、搜集、摘录、实践，保持好奇心。看文需谨慎，后果很严重。 | ⭐ 4382 |  | 2026-12-18 09:53:41 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1410,7 +1410,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [janeczku/calibre-web](https://github.com/janeczku/calibre-web) | 🔥 :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database | ⭐ 18703 | `calibre` `ebook` `ebook-manager` `epub` `mobi` | 2026-12-17 21:52:45 |
+| 1 | [janeczku/calibre-web](https://github.com/janeczku/calibre-web) | 🔥 :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database | ⭐ 18711 | `calibre` `ebook` `ebook-manager` `epub` `mobi` | 2026-12-18 16:46:38 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1424,7 +1424,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [h5bp/Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) | 🔥 A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore. | ⭐ 60816 | `css-questions` `front-end` `html-questions` `interview-questions` `interview-test` | 2026-12-17 11:48:26 |
+| 1 | [h5bp/Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) | 🔥 A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore. | ⭐ 60816 | `css-questions` `front-end` `html-questions` `interview-questions` `interview-test` | 2026-12-18 09:53:35 |
 | 2 | [duffn/dumb-password-rules](https://github.com/duffn/dumb-password-rules) | 🔥 A compilation of sites with dumb password rules. | ⭐ 3020 | `hacktoberfest` `passwords` `security` | 2026-12-04 08:18:53 |
 
 [⬆ 返回分类目录](#-分类目录)
@@ -1439,7 +1439,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [TencentCloud/TIMSDK](https://github.com/TencentCloud/TIMSDK) | 🔥 Free Chat SDK (IM SDK) — 1,000 MAU/month free forever with push notifications & no concurrency limits. Build in-app messaging with chat API, UIKit & send messa… | ⭐ 2756 | `android` `chat-api` `chat-sdk` `chat-ui-components` `chat-uikit` | 2026-12-17 20:29:39 |
+| 1 | [TencentCloud/TIMSDK](https://github.com/TencentCloud/TIMSDK) | 🔥 Free Chat SDK (IM SDK) — 1,000 MAU/month free forever with push notifications & no concurrency limits. Build in-app messaging with chat API, UIKit & send messa… | ⭐ 2756 | `android` `chat-api` `chat-sdk` `chat-ui-components` `chat-uikit` | 2026-12-19 01:24:44 |
 | 2 | [TKkk-iOSer/WeChatPlugin-iOS](https://github.com/TKkk-iOSer/WeChatPlugin-iOS) |  | ⭐ 1862 | `dylib` `ios` `theos` `tweak` `wechat` | 2026-09-24 09:49:12 |
 | 3 | [lefex/iWeChat](https://github.com/lefex/iWeChat) | 🔥 从 0 开始解刨一个 App，以微信为例 | ⭐ 1828 |  | 2026-11-30 09:50:48 |
 | 4 | [X140Yu/WEWTweak](https://github.com/X140Yu/WEWTweak) | 🥳 企业微信 Mac Tweak | ⭐ 88 |  | 2025-04-27 14:56:15 |
@@ -1485,7 +1485,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [yahoo/CMAK](https://github.com/yahoo/CMAK) | 🔥 CMAK is a tool for managing Apache Kafka clusters | ⭐ 11908 | `big-data` `cluster-management` `kafka` `scala` | 2026-12-17 05:53:34 |
+| 1 | [yahoo/CMAK](https://github.com/yahoo/CMAK) | 🔥 CMAK is a tool for managing Apache Kafka clusters | ⭐ 11907 | `big-data` `cluster-management` `kafka` `scala` | 2026-12-18 04:12:36 |
 | 2 | [kamon-io/Kamon](https://github.com/kamon-io/Kamon) | 🔥 Distributed Tracing, Metrics and Context Propagation for applications running on the JVM | ⭐ 1426 | `distributed-tracing` `java` `kamon` `metrics` `monitoring` | 2026-11-24 20:28:50 |
 | 3 | [mauricio/postgresql-async](https://github.com/mauricio/postgresql-async) | 🔥 Async, Netty based, database drivers for PostgreSQL and MySQL written in Scala | ⭐ 1417 |  | 2026-12-12 13:27:26 |
 
@@ -1515,7 +1515,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [ocaml/ocaml](https://github.com/ocaml/ocaml) | 🔥 The core OCaml system: compilers, runtime system, base libraries | ⭐ 6684 | `compiler` `functional-language` `ocaml` | 2026-12-17 21:19:02 |
+| 1 | [ocaml/ocaml](https://github.com/ocaml/ocaml) | 🔥 The core OCaml system: compilers, runtime system, base libraries | ⭐ 6684 | `compiler` `functional-language` `ocaml` | 2026-12-19 01:13:49 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1529,8 +1529,8 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [golang-standards/project-layout](https://github.com/golang-standards/project-layout) | 🔥 Standard Go Project Layout | ⭐ 56766 | `go` `golang` `project-structure` `project-template` `standards` | 2026-12-17 18:40:09 |
-| 2 | [zh-google-styleguide/zh-google-styleguide](https://github.com/zh-google-styleguide/zh-google-styleguide) | 🔥 Google 开源项目风格指南 (中文版) | ⭐ 10988 |  | 2026-12-17 18:51:36 |
+| 1 | [golang-standards/project-layout](https://github.com/golang-standards/project-layout) | 🔥 Standard Go Project Layout | ⭐ 56766 | `go` `golang` `project-structure` `project-template` `standards` | 2026-12-18 22:37:47 |
+| 2 | [zh-google-styleguide/zh-google-styleguide](https://github.com/zh-google-styleguide/zh-google-styleguide) | 🔥 Google 开源项目风格指南 (中文版) | ⭐ 10989 |  | 2026-12-18 09:35:58 |
 | 3 | [feiskyer/kubernetes-handbook](https://github.com/feiskyer/kubernetes-handbook) | 🔥 Kubernetes Handbook （Kubernetes指南） https://kubernetes.feisky.xyz | ⭐ 5529 | `books` `cloud-native` `containers` `docker` `gitbook` | 2026-12-15 23:37:34 |
 | 4 | [servicemesher/istio-handbook](https://github.com/servicemesher/istio-handbook) | 🔥 Istio服务网格进阶实战 | ⭐ 1757 | `gitbook` `istio` `service-mesh` | 2026-12-14 12:09:13 |
 | 5 | [servicemesher/envoy](https://github.com/servicemesher/envoy) | 🔥 Envoy proxy中文文档 - https://www.servicemesher.com/envoy/ | ⭐ 560 | `envoyproxy` `gitbook` `service-mesh` | 2026-12-04 21:23:04 |
@@ -1549,7 +1549,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [microsoft/MS-DOS](https://github.com/microsoft/MS-DOS) | 🔥 The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes | ⭐ 32249 | `ms-dos` | 2026-12-18 00:04:04 |
+| 1 | [microsoft/MS-DOS](https://github.com/microsoft/MS-DOS) | 🔥 The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes | ⭐ 32252 | `ms-dos` | 2026-12-18 16:29:51 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1563,9 +1563,9 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [phodal/github](https://github.com/phodal/github) | 🔥 GitHub 漫游指南- a Chinese ebook on how to build a good project on Github. Explore the users' behavior. Find some thing interest. | ⭐ 11420 | `book` `books` `github` `github-books` `open-source` | 2026-12-17 19:06:29 |
-| 2 | [huangyz0918/Hackintosh-Installer-University](https://github.com/huangyz0918/Hackintosh-Installer-University) | 🔥 Open source tutorial & information collector for hackintosh installation. | ⭐ 3974 | `apple` `apple-hardware` `bootloader` `clover` `hackintosh` | 2026-12-17 15:50:38 |
-| 3 | [studyzy/LearnEnglishBySubtitle](https://github.com/studyzy/LearnEnglishBySubtitle) | 🔥 深蓝英文字幕助手，是一款学习英语的辅助工具，可以通过记录用户的词汇量，然后对英文字幕中不认识的单词进行注释，做到摆脱中文字幕看懂美剧英剧。 | ⭐ 451 |  | 2026-12-17 05:03:48 |
+| 1 | [phodal/github](https://github.com/phodal/github) | 🔥 GitHub 漫游指南- a Chinese ebook on how to build a good project on Github. Explore the users' behavior. Find some thing interest. | ⭐ 11421 | `book` `books` `github` `github-books` `open-source` | 2026-12-18 17:53:19 |
+| 2 | [huangyz0918/Hackintosh-Installer-University](https://github.com/huangyz0918/Hackintosh-Installer-University) | 🔥 Open source tutorial & information collector for hackintosh installation. | ⭐ 3975 | `apple` `apple-hardware` `bootloader` `clover` `hackintosh` | 2026-12-18 09:42:28 |
+| 3 | [studyzy/LearnEnglishBySubtitle](https://github.com/studyzy/LearnEnglishBySubtitle) | 🔥 深蓝英文字幕助手，是一款学习英语的辅助工具，可以通过记录用户的词汇量，然后对英文字幕中不认识的单词进行注释，做到摆脱中文字幕看懂美剧英剧。 | ⭐ 452 |  | 2026-12-18 03:15:13 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1579,7 +1579,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 🔥 AdminLTE - Free admin dashboard template based on Bootstrap 5 | ⭐ 45719 | `admin` `admin-dashboard` `admin-dashboard-template` `admin-dashboard-ui` `admin-panel` | 2026-12-18 01:08:59 |
+| 1 | [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 🔥 AdminLTE - Free admin dashboard template based on Bootstrap 5 | ⭐ 45717 | `admin` `admin-dashboard` `admin-dashboard-template` `admin-dashboard-ui` `admin-panel` | 2026-12-19 02:54:58 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1623,8 +1623,8 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) | 🔥 Deploy a Production Ready Kubernetes Cluster | ⭐ 18899 | `ansible` `aws` `bare-metal` `gce` `hacktoberfest` | 2026-12-18 00:03:31 |
-| 2 | [easzlab/kubeasz](https://github.com/easzlab/kubeasz) | 🔥 使用Ansible脚本安装K8S集群，介绍组件交互原理，方便直接，不受国内网络环境影响 | ⭐ 11468 | `ansible` `calico` `cilium` `docker` `etcd` | 2026-12-15 23:37:35 |
+| 1 | [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) | 🔥 Deploy a Production Ready Kubernetes Cluster | ⭐ 18901 | `ansible` `aws` `bare-metal` `gce` `hacktoberfest` | 2026-12-18 14:55:54 |
+| 2 | [easzlab/kubeasz](https://github.com/easzlab/kubeasz) | 🔥 使用Ansible脚本安装K8S集群，介绍组件交互原理，方便直接，不受国内网络环境影响 | ⭐ 11468 | `ansible` `calico` `cilium` `docker` `etcd` | 2026-12-18 08:50:37 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1638,7 +1638,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [oracle-samples/db-sample-schemas](https://github.com/oracle-samples/db-sample-schemas) | 🔥 Oracle Database Sample Schemas | ⭐ 981 | `database` `oracle` `samples` `sql` | 2026-12-17 15:16:40 |
+| 1 | [oracle-samples/db-sample-schemas](https://github.com/oracle-samples/db-sample-schemas) | 🔥 Oracle Database Sample Schemas | ⭐ 982 | `database` `oracle` `samples` `sql` | 2026-12-18 11:29:50 |
 | 2 | [agebullhu/AgebullDesigner](https://github.com/agebullhu/AgebullDesigner) | 开源的模型设计与代码生成工具 | ⭐ 13 |  | 2019-09-29 13:38:18 |
 
 [⬆ 返回分类目录](#-分类目录)
@@ -1695,7 +1695,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [mdn/browser-compat-data](https://github.com/mdn/browser-compat-data) | 🔥 Browser compatibility data for Web technologies as displayed on MDN | ⭐ 5802 | `compat` `compatibility` `data` `dataset` `json` | 2026-12-18 02:25:38 |
+| 1 | [mdn/browser-compat-data](https://github.com/mdn/browser-compat-data) | 🔥 Browser compatibility data for Web technologies as displayed on MDN | ⭐ 5801 | `compat` `compatibility` `data` `dataset` `json` | 2026-12-18 14:23:46 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1723,7 +1723,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 🔥 OpenZeppelin Contracts is a library for secure smart contract development. | ⭐ 27396 | `ethereum` `evm` `security` `smart-contracts` `solidity` | 2026-12-17 20:33:57 |
+| 1 | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 🔥 OpenZeppelin Contracts is a library for secure smart contract development. | ⭐ 27399 | `ethereum` `evm` `security` `smart-contracts` `solidity` | 2026-12-18 17:39:01 |
 
 [⬆ 返回分类目录](#-分类目录)
 
@@ -1765,7 +1765,7 @@ README 按语言分类展示，每个分类最多展示 **50** 条。
 
 | No. | Repository | Description | Stars | Topics | Updated |
 |---:|---|---|---:|---|---|
-| 1 | [rootsongjc/kubernetes-handbook](https://github.com/rootsongjc/kubernetes-handbook) | 🔥 Kubernetes 架构与生态：从云原生到 AI 原生基础设施的构建指南 | ⭐ 11657 | `cloud-native` `cncf` `gitbook` `handbook` `istio` | 2026-12-17 00:53:52 |
+| 1 | [rootsongjc/kubernetes-handbook](https://github.com/rootsongjc/kubernetes-handbook) | 🔥 Kubernetes 架构与生态：从云原生到 AI 原生基础设施的构建指南 | ⭐ 11658 | `cloud-native` `cncf` `gitbook` `handbook` `istio` | 2026-12-18 09:55:40 |
 
 [⬆ 返回分类目录](#-分类目录)
 
